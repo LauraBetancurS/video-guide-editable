@@ -1,6 +1,6 @@
 // CARÁTULA — la tarjeta de inicio (caratula_inicio, fondo azul) y de cierre (caratula_final, papel).
 // "Aprendizaje X" en una tira de papel, "Insight Z" en una amarilla y el título con subrayado de marcador.
-// Los textos salen de CARATULA en video.config.ts: solo se cambian los números.
+// Los textos salen de CARATULA en video.config.ts: solo se cambian los números (o `tiras` para otros videos).
 import { CARATULA } from '../video.config';
 import { C, at, clamp, decor, doodle, ease, fit, float, hexA, inn, measureText, pop, pt, strokeTrim, tape, text, tornPaper } from './_kit';
 
@@ -13,12 +13,12 @@ export function caratula(c: CanvasRenderingContext2D, t: number, t0: number, onB
   // arriba: Foresight · Futuros Vivos + cliente
   const ki = inn(t, t0 + 0.1, 0.45);
   at(c, 960, 205, { a: ki, dy: (1 - ki) * -18 }, () => {
-    text(c, 'FORESIGHT  ·  FUTUROS VIVOS', 0, 0, { w: 800, size: 28, col: hexA(ink, 0.9), align: 'center', ls: 6 });
+    text(c, CARATULA.encabezado ?? 'FORESIGHT  ·  FUTUROS VIVOS', 0, 0, { w: 800, size: 28, col: hexA(ink, 0.9), align: 'center', ls: 6 });
     if (CARATULA.cliente) text(c, CARATULA.cliente, 0, 50, { w: 600, size: 26, col: hexA(ink, 0.7), align: 'center' });
   });
 
   // "Aprendizaje X"
-  const a = `Aprendizaje ${CARATULA.aprendizaje}`;
+  const a = CARATULA.tiras?.[0] ?? `Aprendizaje ${CARATULA.aprendizaje}`;
   const aW = measureText(c, a, 800, 104) + 150;
   at(c, 930, 430 + float(t, 0, 5, 1.1), { s: pop(t, t0 + 0.3), r: -0.035 }, () => {
     tornPaper(c, aW, 164, onBlue ? C.blanco : C.azul, 3, { tear: 9 });
@@ -27,7 +27,7 @@ export function caratula(c: CanvasRenderingContext2D, t: number, t0: number, onB
   });
 
   // "Insight Z"
-  const b = `Insight ${CARATULA.insight}`;
+  const b = CARATULA.tiras?.[1] ?? `Insight ${CARATULA.insight}`;
   const bW = measureText(c, b, 800, 104) + 150;
   at(c, 1010, 628 + float(t, 2, 5, 1.2), { s: pop(t, t0 + 0.6), r: 0.028 }, () => {
     tornPaper(c, bW, 164, C.amarillo, 5, { tear: 9 });

@@ -1,31 +1,56 @@
 # 👉 AQUÍ SE REEMPLAZA ESTE CONTENIDO
-# Video: Aprendizaje 5 · Insight 2 — La confianza evoluciona desde autenticar hacia gobernar la delegación
+# Video: INNLAB Foresight · PDG 2026-2 — Del exceso de información a la inteligencia estratégica
 #
 # Este archivo es la fuente de verdad del texto hablado.
 # - Una frase por línea, escrita EXACTAMENTE como la dice la voz.
-# - "## nombre" empieza una escena nueva (sirve para los tiempos provisionales y para leerlo fácil).
-# - Las líneas que empiezan con "#" y las vacías se ignoran; las etiquetas <break .../> también.
+# - "## nombre" empieza una escena nueva.
+# (El guion del video anterior, Aprendizaje 5 · Insight 2, quedó en guion/voz-a5-i2.txt.)
 
 ## gancho
-Imagina que le pides a un asistente de IA que te compre unos tiquetes.
-Sabes que es tu agente.
-Pero, ¿sabes hasta dónde puede gastar, con qué tarjeta y si debía preguntarte antes?
+Las empresas no necesitan más información.
+Necesitan saber qué hacer con ella.
 
 ## problema
-Identificar a un agente ya no es suficiente.
-Según Experian, en 2026 el fraude a través de agentes de IA es el riesgo número uno.
-Los deepfakes son el número dos.
-Y grandes comercios como Amazon ya están bloqueando a los agentes de terceros.
+Cada día surgen nuevas tecnologías, investigaciones, regulaciones y cambios sociales.
+Sin embargo, identificar cuáles de estas señales representan riesgos u oportunidades sigue siendo un proceso lento, complejo y altamente manual.
 
-## cambio
-El reto pasa de autenticar a gobernar la delegación.
-Eso quiere decir definir qué puede hacer el agente: hasta qué monto, en qué comercios, en qué horarios y cuándo debe escalarle la decisión a la persona.
-Y cada acción tiene que quedar registrada: qué pidió el usuario, qué interpretó el agente y qué ejecutó al final.
+## anticipar
+¿Qué pasaría si las organizaciones pudieran anticiparse al cambio, en lugar de simplemente reaccionar ante él?
 
-## implicacion
-Para bancos y comercios hay dos extremos que evitar: bloquear toda la automatización o permitirla sin control.
-Lo que se necesita son permisos granulares según el nivel de riesgo, y no listas binarias de "humano o bot".
+## solucion
+Así nace INNLAB Foresight, un sistema de vigilancia estratégica y prospectiva desarrollado desde el Centro de Innovación de la Universidad Icesi.
+Integramos inteligencia artificial, automatización y curaduría humana para transformar información dispersa en conocimiento estratégico accionable.
+
+## proceso
+Nuestro proceso comienza con la recopilación de información de fuentes académicas, patentes, noticias y reportes especializados.
+Identificamos, priorizamos y validamos señales emergentes, organizándolas en fichas de información llamadas scan cards.
+
+## patrones
+A partir de ellas, construimos patrones de cambio, escenarios futuros y oportunidades estratégicas, respaldadas por fuentes verificables.
+
+## tiempo
+Esta metodología nos permite reducir procesos tradicionales de hasta cuatro meses a aproximadamente un mes, manteniendo el criterio humano como garantía de rigor y calidad.
+
+## ecosistema
+Pero nuestra solución va más allá de un reporte.
+Diseñamos un ecosistema digital que conecta el descubrimiento, la adquisición y la consulta del conocimiento estratégico.
+
+## modalidades
+Ofrecemos dos modalidades: Radar Trimestral, con inteligencia estratégica por industria, y Foresight a Medida, que responde a los desafíos particulares de cada organización.
+
+## plataforma
+Desde la plataforma, los usuarios pueden acceder a sus reportes, explorar escenarios y consultar oportunidades.
+
+## resultados
+Durante el proyecto, desarrollamos reportes para Business Model Innovation, Agrotech y Fintech, aplicamos nuestra metodología en organizaciones como Bancóldex, Acesco y Banco de Occidente, e iniciamos un ejercicio para la Universidad del Quindío.
+
+## mejoras
+También optimizamos la producción editorial, incorporamos reportes ejecutivos de lectura rápida y desarrollamos herramientas de administración de la plataforma.
+
+## impacto
+Así, una metodología académica evoluciona hacia un servicio de inteligencia estratégica escalable, accesible y contextualizado para Colombia y Latinoamérica.
 
 ## cierre
-El agente confiable no será el que demuestre su identidad una sola vez.
-Será el que pueda probar, en cada acción, que actúa con un mandato vigente, limitado y revocable.
+Porque el futuro no se trata de predecirlo, sino de estar preparados para construirlo.
+INNLAB Foresight.
+Del conocimiento a la anticipación.
