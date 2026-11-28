@@ -124,6 +124,7 @@ La textura de papel se aplica sola a todo el cuadro cuando `STYLE = 'scrapbook'`
 ## Carátulas (automáticas)
 
 Todos los videos empiezan y terminan con la carátula **Aprendizaje X · Insight Z** (`caratula_inicio.ts` y `caratula_final.ts`). `timeline.ts` las agrega sola, en el silencio que pone `preparar_voz.py`. **No van en `SCENES`.** Para cambiar los números, edita `CARATULA` en `video.config.ts`.
+Para un video que no es de un insight (por ejemplo, el video del proyecto), pon `tiras: ['Texto 1', 'Texto 2']` en `CARATULA`: reemplaza las tiras "Aprendizaje X" e "Insight Z".
 
 ## Buenas prácticas
 

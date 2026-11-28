@@ -2,1144 +2,2108 @@
  "source": "align_vo.py (wav2vec2-base-960h CTC)",
  "lines": [
   {
-   "text": "Imagina que le pides a un asistente de IA que te compre unos tiquetes.",
+   "text": "Imagina un informe sobre el futuro de tu empresa.",
    "start": 3.26,
-   "end": 7.02,
+   "end": 5.94,
    "words": [
     {
      "w": "Imagina",
      "start": 3.26,
-     "end": 3.72
+     "end": 3.76
     },
     {
-     "w": "que",
-     "start": 3.72,
+     "w": "un",
+     "start": 3.76,
      "end": 3.86
     },
     {
-     "w": "le",
+     "w": "informe",
      "start": 3.86,
-     "end": 3.98
+     "end": 4.4
     },
     {
-     "w": "pides",
-     "start": 3.98,
-     "end": 4.28
+     "w": "sobre",
+     "start": 4.4,
+     "end": 4.62
     },
     {
-     "w": "a",
-     "start": 4.28,
-     "end": 4.34
+     "w": "el",
+     "start": 4.62,
+     "end": 4.74
     },
     {
-     "w": "un",
-     "start": 4.34,
-     "end": 4.52
-    },
-    {
-     "w": "asistente",
-     "start": 4.52,
-     "end": 5.12
+     "w": "futuro",
+     "start": 4.74,
+     "end": 5.22
     },
     {
      "w": "de",
-     "start": 5.12,
-     "end": 5.28
-    },
-    {
-     "w": "IA",
-     "start": 5.28,
-     "end": 5.64,
-     "syl": [
-      [
-       5.28,
-       5.46
-      ],
-      [
-       5.46,
-       5.64
-      ]
-     ]
-    },
-    {
-     "w": "que",
-     "start": 5.64,
-     "end": 5.78
-    },
-    {
-     "w": "te",
-     "start": 5.78,
-     "end": 5.85
-    },
-    {
-     "w": "compre",
-     "start": 5.94,
-     "end": 6.3
-    },
-    {
-     "w": "unos",
-     "start": 6.3,
-     "end": 6.5
-    },
-    {
-     "w": "tiquetes.",
-     "start": 6.5,
-     "end": 7.02
-    }
-   ]
-  },
-  {
-   "text": "Sabes que es tu agente.",
-   "start": 7.29,
-   "end": 8.43,
-   "words": [
-    {
-     "w": "Sabes",
-     "start": 7.29,
-     "end": 7.68
-    },
-    {
-     "w": "que",
-     "start": 7.68,
-     "end": 7.86
-    },
-    {
-     "w": "es",
-     "start": 7.86,
-     "end": 7.94
+     "start": 5.22,
+     "end": 5.34
     },
     {
      "w": "tu",
-     "start": 7.94,
-     "end": 8.1
+     "start": 5.34,
+     "end": 5.42
     },
     {
-     "w": "agente.",
-     "start": 8.1,
-     "end": 8.43
+     "w": "empresa.",
+     "start": 5.42,
+     "end": 5.94
     }
    ]
   },
   {
-   "text": "Pero, ¿sabes hasta dónde puede gastar, con qué tarjeta y si debía preguntarte antes?",
-   "start": 8.72,
-   "end": 14.45,
+   "text": "Riguroso. Profundo. Lleno de escenarios… y que casi nadie lee.",
+   "start": 6.31,
+   "end": 11.71,
    "words": [
     {
-     "w": "Pero,",
-     "start": 8.72,
-     "end": 9.24
+     "w": "Riguroso.",
+     "start": 6.31,
+     "end": 7.1
     },
     {
-     "w": "¿sabes",
-     "start": 9.24,
-     "end": 9.68
+     "w": "Profundo.",
+     "start": 7.32,
+     "end": 8.04
     },
     {
-     "w": "hasta",
-     "start": 9.68,
-     "end": 10.04
+     "w": "Lleno",
+     "start": 8.46,
+     "end": 8.78
     },
     {
-     "w": "dónde",
-     "start": 10.04,
-     "end": 10.43
+     "w": "de",
+     "start": 8.78,
+     "end": 8.92
     },
     {
-     "w": "puede",
-     "start": 10.43,
-     "end": 10.74
-    },
-    {
-     "w": "gastar,",
-     "start": 10.74,
-     "end": 11.22
-    },
-    {
-     "w": "con",
-     "start": 11.48,
-     "end": 11.73
-    },
-    {
-     "w": "qué",
-     "start": 11.73,
-     "end": 11.92
-    },
-    {
-     "w": "tarjeta",
-     "start": 11.92,
-     "end": 12.57
+     "w": "escenarios…",
+     "start": 8.92,
+     "end": 9.62
     },
     {
      "w": "y",
-     "start": 12.57,
-     "end": 12.78
+     "start": 9.99,
+     "end": 10.18
     },
     {
-     "w": "si",
-     "start": 12.78,
-     "end": 13.12
+     "w": "que",
+     "start": 10.18,
+     "end": 10.4
     },
     {
-     "w": "debía",
-     "start": 13.12,
-     "end": 13.42
+     "w": "casi",
+     "start": 10.4,
+     "end": 10.92
     },
     {
-     "w": "preguntarte",
-     "start": 13.42,
-     "end": 14.06
+     "w": "nadie",
+     "start": 10.92,
+     "end": 11.36
     },
     {
-     "w": "antes?",
-     "start": 14.06,
-     "end": 14.45
+     "w": "lee.",
+     "start": 11.36,
+     "end": 11.71
     }
    ]
   },
   {
-   "text": "Identificar a un agente ya no es suficiente.",
-   "start": 14.74,
-   "end": 17.19,
-   "words": [
-    {
-     "w": "Identificar",
-     "start": 14.74,
-     "end": 15.24
-    },
-    {
-     "w": "a",
-     "start": 15.24,
-     "end": 15.44
-    },
-    {
-     "w": "un",
-     "start": 15.44,
-     "end": 15.62
-    },
-    {
-     "w": "agente",
-     "start": 15.62,
-     "end": 16.18
-    },
-    {
-     "w": "ya",
-     "start": 16.18,
-     "end": 16.44
-    },
-    {
-     "w": "no",
-     "start": 16.44,
-     "end": 16.58
-    },
-    {
-     "w": "es",
-     "start": 16.58,
-     "end": 16.68
-    },
-    {
-     "w": "suficiente.",
-     "start": 16.68,
-     "end": 17.19
-    }
-   ]
-  },
-  {
-   "text": "Según Experian, en 2026 el fraude a través de agentes de IA es el riesgo número uno.",
-   "start": 17.67,
-   "end": 23.85,
-   "words": [
-    {
-     "w": "Según",
-     "start": 17.67,
-     "end": 18.04
-    },
-    {
-     "w": "Experian,",
-     "start": 18.04,
-     "end": 18.75
-    },
-    {
-     "w": "en",
-     "start": 18.75,
-     "end": 18.9
-    },
-    {
-     "w": "2026",
-     "start": 18.9,
-     "end": 20.04,
-     "syl": [
-      [
-       18.9,
-       19.1
-      ],
-      [
-       19.1,
-       19.32
-      ],
-      [
-       19.32,
-       20.04
-      ]
-     ]
-    },
-    {
-     "w": "el",
-     "start": 20.04,
-     "end": 20.21
-    },
-    {
-     "w": "fraude",
-     "start": 20.21,
-     "end": 20.66
-    },
-    {
-     "w": "a",
-     "start": 20.66,
-     "end": 20.72
-    },
-    {
-     "w": "través",
-     "start": 20.72,
-     "end": 21.08
-    },
-    {
-     "w": "de",
-     "start": 21.08,
-     "end": 21.24
-    },
-    {
-     "w": "agentes",
-     "start": 21.24,
-     "end": 21.62
-    },
-    {
-     "w": "de",
-     "start": 21.62,
-     "end": 21.78
-    },
-    {
-     "w": "IA",
-     "start": 21.78,
-     "end": 22.17,
-     "syl": [
-      [
-       21.78,
-       21.98
-      ],
-      [
-       21.98,
-       22.17
-      ]
-     ]
-    },
-    {
-     "w": "es",
-     "start": 22.17,
-     "end": 22.32
-    },
-    {
-     "w": "el",
-     "start": 22.32,
-     "end": 22.54
-    },
-    {
-     "w": "riesgo",
-     "start": 22.54,
-     "end": 23.08
-    },
-    {
-     "w": "número",
-     "start": 23.08,
-     "end": 23.64
-    },
-    {
-     "w": "uno.",
-     "start": 23.64,
-     "end": 23.85
-    }
-   ]
-  },
-  {
-   "text": "Los deepfakes son el número dos.",
-   "start": 24.13,
-   "end": 26.13,
-   "words": [
-    {
-     "w": "Los",
-     "start": 24.13,
-     "end": 24.34
-    },
-    {
-     "w": "deepfakes",
-     "start": 24.34,
-     "end": 25.01,
-     "syl": [
-      [
-       24.34,
-       24.51
-      ],
-      [
-       24.62,
-       25.01
-      ]
-     ]
-    },
-    {
-     "w": "son",
-     "start": 25.01,
-     "end": 25.3
-    },
-    {
-     "w": "el",
-     "start": 25.3,
-     "end": 25.44
-    },
-    {
-     "w": "número",
-     "start": 25.44,
-     "end": 25.8
-    },
-    {
-     "w": "dos.",
-     "start": 25.8,
-     "end": 26.13
-    }
-   ]
-  },
-  {
-   "text": "Y grandes comercios como Amazon ya están bloqueando a los agentes de terceros.",
-   "start": 26.32,
-   "end": 30.22,
-   "words": [
-    {
-     "w": "Y",
-     "start": 26.32,
-     "end": 26.48
-    },
-    {
-     "w": "grandes",
-     "start": 26.48,
-     "end": 26.9
-    },
-    {
-     "w": "comercios",
-     "start": 26.9,
-     "end": 27.38
-    },
-    {
-     "w": "como",
-     "start": 27.38,
-     "end": 27.72
-    },
-    {
-     "w": "Amazon",
-     "start": 27.72,
-     "end": 28.18
-    },
-    {
-     "w": "ya",
-     "start": 28.18,
-     "end": 28.38
-    },
-    {
-     "w": "están",
-     "start": 28.38,
-     "end": 28.64
-    },
-    {
-     "w": "bloqueando",
-     "start": 28.64,
-     "end": 29.12
-    },
-    {
-     "w": "a",
-     "start": 29.12,
-     "end": 29.2
-    },
-    {
-     "w": "los",
-     "start": 29.2,
-     "end": 29.36
-    },
-    {
-     "w": "agentes",
-     "start": 29.36,
-     "end": 29.76
-    },
-    {
-     "w": "de",
-     "start": 29.76,
-     "end": 29.88
-    },
-    {
-     "w": "terceros.",
-     "start": 29.88,
-     "end": 30.22
-    }
-   ]
-  },
-  {
-   "text": "El reto pasa de autenticar a gobernar la delegación.",
-   "start": 30.8,
-   "end": 34.14,
-   "words": [
-    {
-     "w": "El",
-     "start": 30.8,
-     "end": 31.0
-    },
-    {
-     "w": "reto",
-     "start": 31.0,
-     "end": 31.3
-    },
-    {
-     "w": "pasa",
-     "start": 31.3,
-     "end": 31.6
-    },
-    {
-     "w": "de",
-     "start": 31.6,
-     "end": 31.72
-    },
-    {
-     "w": "autenticar",
-     "start": 31.72,
-     "end": 32.45
-    },
-    {
-     "w": "a",
-     "start": 32.56,
-     "end": 32.74
-    },
-    {
-     "w": "gobernar",
-     "start": 32.74,
-     "end": 33.18
-    },
-    {
-     "w": "la",
-     "start": 33.18,
-     "end": 33.34
-    },
-    {
-     "w": "delegación.",
-     "start": 33.34,
-     "end": 34.14
-    }
-   ]
-  },
-  {
-   "text": "Eso quiere decir definir qué puede hacer el agente: hasta qué monto, en qué comercios, en qué horarios y cuándo debe escalarle la decisión a la persona.",
-   "start": 34.47,
-   "end": 43.78,
+   "text": "Eso pasa en ACH, el operador que conecta a los bancos para que el dinero se mueva en Colombia.",
+   "start": 12.12,
+   "end": 17.89,
    "words": [
     {
      "w": "Eso",
-     "start": 34.47,
-     "end": 34.7
+     "start": 12.12,
+     "end": 12.44
     },
     {
-     "w": "quiere",
-     "start": 34.7,
-     "end": 34.96
+     "w": "pasa",
+     "start": 12.44,
+     "end": 12.76
     },
     {
-     "w": "decir",
-     "start": 34.96,
-     "end": 35.34
+     "w": "en",
+     "start": 12.76,
+     "end": 13.04
     },
     {
-     "w": "definir",
-     "start": 35.34,
-     "end": 35.82
-    },
-    {
-     "w": "qué",
-     "start": 35.98,
-     "end": 36.14
-    },
-    {
-     "w": "puede",
-     "start": 36.14,
-     "end": 36.46
-    },
-    {
-     "w": "hacer",
-     "start": 36.46,
-     "end": 36.72
+     "w": "ACH,",
+     "start": 13.04,
+     "end": 13.85,
+     "syl": [
+      [
+       13.04,
+       13.26
+      ],
+      [
+       13.26,
+       13.48
+      ],
+      [
+       13.48,
+       13.85
+      ]
+     ]
     },
     {
      "w": "el",
-     "start": 36.72,
-     "end": 36.86
+     "start": 14.04,
+     "end": 14.18
     },
     {
-     "w": "agente:",
-     "start": 36.86,
-     "end": 37.16
+     "w": "operador",
+     "start": 14.18,
+     "end": 14.62
     },
     {
-     "w": "hasta",
-     "start": 37.55,
-     "end": 37.9
+     "w": "que",
+     "start": 14.62,
+     "end": 14.76
     },
     {
-     "w": "qué",
-     "start": 37.9,
-     "end": 38.12
-    },
-    {
-     "w": "monto,",
-     "start": 38.12,
-     "end": 38.6
-    },
-    {
-     "w": "en",
-     "start": 38.7,
-     "end": 38.92
-    },
-    {
-     "w": "qué",
-     "start": 38.92,
-     "end": 39.11
-    },
-    {
-     "w": "comercios,",
-     "start": 39.11,
-     "end": 39.77
-    },
-    {
-     "w": "en",
-     "start": 39.87,
-     "end": 40.1
-    },
-    {
-     "w": "qué",
-     "start": 40.1,
-     "end": 40.32
-    },
-    {
-     "w": "horarios",
-     "start": 40.32,
-     "end": 40.77
-    },
-    {
-     "w": "y",
-     "start": 41.04,
-     "end": 41.13
-    },
-    {
-     "w": "cuándo",
-     "start": 41.24,
-     "end": 41.68
-    },
-    {
-     "w": "debe",
-     "start": 41.68,
-     "end": 41.9
-    },
-    {
-     "w": "escalarle",
-     "start": 41.9,
-     "end": 42.46
-    },
-    {
-     "w": "la",
-     "start": 42.46,
-     "end": 42.6
-    },
-    {
-     "w": "decisión",
-     "start": 42.6,
-     "end": 43.12
+     "w": "conecta",
+     "start": 14.76,
+     "end": 15.18
     },
     {
      "w": "a",
-     "start": 43.12,
-     "end": 43.2
+     "start": 15.18,
+     "end": 15.22
     },
     {
-     "w": "la",
-     "start": 43.2,
-     "end": 43.3
-    },
-    {
-     "w": "persona.",
-     "start": 43.3,
-     "end": 43.78
-    }
-   ]
-  },
-  {
-   "text": "Y cada acción tiene que quedar registrada: qué pidió el usuario, qué interpretó el agente y qué ejecutó al final.",
-   "start": 44.02,
-   "end": 51.02,
-   "words": [
-    {
-     "w": "Y",
-     "start": 44.02,
-     "end": 44.11
-    },
-    {
-     "w": "cada",
-     "start": 44.24,
-     "end": 44.54
-    },
-    {
-     "w": "acción",
-     "start": 44.54,
-     "end": 45.08
-    },
-    {
-     "w": "tiene",
-     "start": 45.08,
-     "end": 45.4
-    },
-    {
-     "w": "que",
-     "start": 45.4,
-     "end": 45.54
-    },
-    {
-     "w": "quedar",
-     "start": 45.54,
-     "end": 45.9
-    },
-    {
-     "w": "registrada:",
-     "start": 45.9,
-     "end": 46.5
-    },
-    {
-     "w": "qué",
-     "start": 46.8,
-     "end": 47.0
-    },
-    {
-     "w": "pidió",
-     "start": 47.0,
-     "end": 47.26
-    },
-    {
-     "w": "el",
-     "start": 47.26,
-     "end": 47.4
-    },
-    {
-     "w": "usuario,",
-     "start": 47.4,
-     "end": 47.93
-    },
-    {
-     "w": "qué",
-     "start": 48.16,
-     "end": 48.28
-    },
-    {
-     "w": "interpretó",
-     "start": 48.28,
-     "end": 48.86
-    },
-    {
-     "w": "el",
-     "start": 48.86,
-     "end": 49.0
-    },
-    {
-     "w": "agente",
-     "start": 49.0,
-     "end": 49.58
-    },
-    {
-     "w": "y",
-     "start": 49.58,
-     "end": 49.6
-    },
-    {
-     "w": "qué",
-     "start": 49.84,
-     "end": 50.06
-    },
-    {
-     "w": "ejecutó",
-     "start": 50.06,
-     "end": 50.56
-    },
-    {
-     "w": "al",
-     "start": 50.56,
-     "end": 50.66
-    },
-    {
-     "w": "final.",
-     "start": 50.66,
-     "end": 51.02
-    }
-   ]
-  },
-  {
-   "text": "Para bancos y comercios hay dos extremos que evitar: bloquear toda la automatización o permitirla sin control.",
-   "start": 51.4,
-   "end": 57.92,
-   "words": [
-    {
-     "w": "Para",
-     "start": 51.4,
-     "end": 51.68
+     "w": "los",
+     "start": 15.22,
+     "end": 15.42
     },
     {
      "w": "bancos",
-     "start": 51.68,
-     "end": 52.02
+     "start": 15.42,
+     "end": 15.86
     },
     {
-     "w": "y",
-     "start": 52.02,
-     "end": 52.1
-    },
-    {
-     "w": "comercios",
-     "start": 52.1,
-     "end": 52.69
-    },
-    {
-     "w": "hay",
-     "start": 52.69,
-     "end": 52.92
-    },
-    {
-     "w": "dos",
-     "start": 52.92,
-     "end": 53.22
-    },
-    {
-     "w": "extremos",
-     "start": 53.22,
-     "end": 53.68
+     "w": "para",
+     "start": 15.86,
+     "end": 16.08
     },
     {
      "w": "que",
-     "start": 53.68,
-     "end": 53.82
+     "start": 16.08,
+     "end": 16.22
     },
     {
-     "w": "evitar:",
-     "start": 53.82,
-     "end": 54.15
+     "w": "el",
+     "start": 16.22,
+     "end": 16.32
     },
     {
-     "w": "bloquear",
-     "start": 54.47,
-     "end": 54.99
-    },
-    {
-     "w": "toda",
-     "start": 55.14,
-     "end": 55.34
-    },
-    {
-     "w": "la",
-     "start": 55.34,
-     "end": 55.48
-    },
-    {
-     "w": "automatización",
-     "start": 55.48,
-     "end": 56.46
-    },
-    {
-     "w": "o",
-     "start": 56.61,
-     "end": 56.72
-    },
-    {
-     "w": "permitirla",
-     "start": 56.72,
-     "end": 57.36
-    },
-    {
-     "w": "sin",
-     "start": 57.36,
-     "end": 57.52
-    },
-    {
-     "w": "control.",
-     "start": 57.52,
-     "end": 57.92
-    }
-   ]
-  },
-  {
-   "text": "Lo que se necesita son permisos granulares según el nivel de riesgo, y no listas binarias de \"humano o bot\".",
-   "start": 58.3,
-   "end": 64.9,
-   "words": [
-    {
-     "w": "Lo",
-     "start": 58.3,
-     "end": 58.44
-    },
-    {
-     "w": "que",
-     "start": 58.44,
-     "end": 58.56
+     "w": "dinero",
+     "start": 16.32,
+     "end": 16.74
     },
     {
      "w": "se",
-     "start": 58.56,
-     "end": 58.68
+     "start": 16.74,
+     "end": 16.96
     },
     {
-     "w": "necesita",
-     "start": 58.68,
-     "end": 59.28
-    },
-    {
-     "w": "son",
-     "start": 59.28,
-     "end": 59.44
-    },
-    {
-     "w": "permisos",
-     "start": 59.44,
-     "end": 60.0
-    },
-    {
-     "w": "granulares",
-     "start": 60.0,
-     "end": 60.78
-    },
-    {
-     "w": "según",
-     "start": 60.78,
-     "end": 61.2
-    },
-    {
-     "w": "el",
-     "start": 61.2,
-     "end": 61.3
-    },
-    {
-     "w": "nivel",
-     "start": 61.3,
-     "end": 61.6
-    },
-    {
-     "w": "de",
-     "start": 61.6,
-     "end": 61.76
-    },
-    {
-     "w": "riesgo,",
-     "start": 61.76,
-     "end": 62.15
-    },
-    {
-     "w": "y",
-     "start": 62.42,
-     "end": 62.58
-    },
-    {
-     "w": "no",
-     "start": 62.58,
-     "end": 62.78
-    },
-    {
-     "w": "listas",
-     "start": 62.78,
-     "end": 63.14
-    },
-    {
-     "w": "binarias",
-     "start": 63.14,
-     "end": 63.66
-    },
-    {
-     "w": "de",
-     "start": 63.66,
-     "end": 63.94
-    },
-    {
-     "w": "\"humano",
-     "start": 63.94,
-     "end": 64.47
-    },
-    {
-     "w": "o",
-     "start": 64.57,
-     "end": 64.72
-    },
-    {
-     "w": "bot\".",
-     "start": 64.72,
-     "end": 64.9
-    }
-   ]
-  },
-  {
-   "text": "El agente confiable no será el que demuestre su identidad una sola vez.",
-   "start": 65.34,
-   "end": 69.26,
-   "words": [
-    {
-     "w": "El",
-     "start": 65.34,
-     "end": 65.48
-    },
-    {
-     "w": "agente",
-     "start": 65.48,
-     "end": 65.86
-    },
-    {
-     "w": "confiable",
-     "start": 65.86,
-     "end": 66.58
-    },
-    {
-     "w": "no",
-     "start": 66.58,
-     "end": 66.76
-    },
-    {
-     "w": "será",
-     "start": 66.76,
-     "end": 66.94
-    },
-    {
-     "w": "el",
-     "start": 66.94,
-     "end": 67.06
-    },
-    {
-     "w": "que",
-     "start": 67.06,
-     "end": 67.28
-    },
-    {
-     "w": "demuestre",
-     "start": 67.28,
-     "end": 67.68
-    },
-    {
-     "w": "su",
-     "start": 67.68,
-     "end": 67.76
-    },
-    {
-     "w": "identidad",
-     "start": 67.76,
-     "end": 68.42
-    },
-    {
-     "w": "una",
-     "start": 68.42,
-     "end": 68.72
-    },
-    {
-     "w": "sola",
-     "start": 68.72,
-     "end": 68.98
-    },
-    {
-     "w": "vez.",
-     "start": 68.98,
-     "end": 69.26
-    }
-   ]
-  },
-  {
-   "text": "Será el que pueda probar, en cada acción, que actúa con un mandato vigente, limitado y revocable.",
-   "start": 69.45,
-   "end": 75.76,
-   "words": [
-    {
-     "w": "Será",
-     "start": 69.45,
-     "end": 69.66
-    },
-    {
-     "w": "el",
-     "start": 69.66,
-     "end": 69.8
-    },
-    {
-     "w": "que",
-     "start": 69.8,
-     "end": 69.96
-    },
-    {
-     "w": "pueda",
-     "start": 69.96,
-     "end": 70.26
-    },
-    {
-     "w": "probar,",
-     "start": 70.26,
-     "end": 70.64
+     "w": "mueva",
+     "start": 16.96,
+     "end": 17.28
     },
     {
      "w": "en",
-     "start": 70.84,
-     "end": 71.02
+     "start": 17.28,
+     "end": 17.36
     },
     {
-     "w": "cada",
-     "start": 71.12,
-     "end": 71.44
+     "w": "Colombia.",
+     "start": 17.36,
+     "end": 17.89
+    }
+   ]
+  },
+  {
+   "text": "Los pagos inmediatos y Bre-B están cambiando su juego.",
+   "start": 18.26,
+   "end": 21.64,
+   "words": [
+    {
+     "w": "Los",
+     "start": 18.26,
+     "end": 18.48
     },
     {
-     "w": "acción,",
-     "start": 71.44,
-     "end": 71.91
+     "w": "pagos",
+     "start": 18.48,
+     "end": 18.8
     },
     {
-     "w": "que",
-     "start": 72.16,
-     "end": 72.32
-    },
-    {
-     "w": "actúa",
-     "start": 72.32,
-     "end": 72.64
-    },
-    {
-     "w": "con",
-     "start": 72.64,
-     "end": 72.8
-    },
-    {
-     "w": "un",
-     "start": 72.8,
-     "end": 72.92
-    },
-    {
-     "w": "mandato",
-     "start": 72.92,
-     "end": 73.38
-    },
-    {
-     "w": "vigente,",
-     "start": 73.38,
-     "end": 74.08
-    },
-    {
-     "w": "limitado",
-     "start": 74.18,
-     "end": 74.97
+     "w": "inmediatos",
+     "start": 18.8,
+     "end": 19.48
     },
     {
      "w": "y",
-     "start": 74.97,
-     "end": 75.14
+     "start": 19.48,
+     "end": 19.6
     },
     {
-     "w": "revocable.",
-     "start": 75.14,
-     "end": 75.76
+     "w": "Bre-B",
+     "start": 19.6,
+     "end": 20.11,
+     "syl": [
+      [
+       19.6,
+       19.82
+      ],
+      [
+       19.82,
+       20.11
+      ]
+     ]
+    },
+    {
+     "w": "están",
+     "start": 20.11,
+     "end": 20.52
+    },
+    {
+     "w": "cambiando",
+     "start": 20.52,
+     "end": 21.12
+    },
+    {
+     "w": "su",
+     "start": 21.12,
+     "end": 21.28
+    },
+    {
+     "w": "juego.",
+     "start": 21.28,
+     "end": 21.64
+    }
+   ]
+  },
+  {
+   "text": "Pero de sus cerca de ciento cincuenta colaboradores, el informe de foresight llega, sobre todo, a unos quince líderes.",
+   "start": 21.94,
+   "end": 28.68,
+   "words": [
+    {
+     "w": "Pero",
+     "start": 21.94,
+     "end": 22.18
+    },
+    {
+     "w": "de",
+     "start": 22.18,
+     "end": 22.28
+    },
+    {
+     "w": "sus",
+     "start": 22.28,
+     "end": 22.44
+    },
+    {
+     "w": "cerca",
+     "start": 22.44,
+     "end": 22.78
+    },
+    {
+     "w": "de",
+     "start": 22.78,
+     "end": 22.94
+    },
+    {
+     "w": "ciento",
+     "start": 22.94,
+     "end": 23.32
+    },
+    {
+     "w": "cincuenta",
+     "start": 23.32,
+     "end": 23.86
+    },
+    {
+     "w": "colaboradores,",
+     "start": 23.86,
+     "end": 24.64
+    },
+    {
+     "w": "el",
+     "start": 24.86,
+     "end": 25.0
+    },
+    {
+     "w": "informe",
+     "start": 25.0,
+     "end": 25.42
+    },
+    {
+     "w": "de",
+     "start": 25.42,
+     "end": 25.56
+    },
+    {
+     "w": "foresight",
+     "start": 25.56,
+     "end": 26.08
+    },
+    {
+     "w": "llega,",
+     "start": 26.08,
+     "end": 26.6
+    },
+    {
+     "w": "sobre",
+     "start": 26.6,
+     "end": 26.9
+    },
+    {
+     "w": "todo,",
+     "start": 26.9,
+     "end": 27.34
+    },
+    {
+     "w": "a",
+     "start": 27.34,
+     "end": 27.46
+    },
+    {
+     "w": "unos",
+     "start": 27.46,
+     "end": 27.78
+    },
+    {
+     "w": "quince",
+     "start": 27.78,
+     "end": 28.2
+    },
+    {
+     "w": "líderes.",
+     "start": 28.2,
+     "end": 28.68
+    }
+   ]
+  },
+  {
+   "text": "Y un futuro que solo leen quince personas no transforma a ciento cincuenta.",
+   "start": 29.0,
+   "end": 33.37,
+   "words": [
+    {
+     "w": "Y",
+     "start": 29.0,
+     "end": 29.12
+    },
+    {
+     "w": "un",
+     "start": 29.12,
+     "end": 29.22
+    },
+    {
+     "w": "futuro",
+     "start": 29.22,
+     "end": 29.64
+    },
+    {
+     "w": "que",
+     "start": 29.64,
+     "end": 29.84
+    },
+    {
+     "w": "solo",
+     "start": 29.84,
+     "end": 30.18
+    },
+    {
+     "w": "leen",
+     "start": 30.18,
+     "end": 30.49
+    },
+    {
+     "w": "quince",
+     "start": 30.49,
+     "end": 30.86
+    },
+    {
+     "w": "personas",
+     "start": 30.86,
+     "end": 31.52
+    },
+    {
+     "w": "no",
+     "start": 31.52,
+     "end": 31.76
+    },
+    {
+     "w": "transforma",
+     "start": 31.76,
+     "end": 32.42
+    },
+    {
+     "w": "a",
+     "start": 32.42,
+     "end": 32.48
+    },
+    {
+     "w": "ciento",
+     "start": 32.48,
+     "end": 32.8
+    },
+    {
+     "w": "cincuenta.",
+     "start": 32.8,
+     "end": 33.37
+    }
+   ]
+  },
+  {
+   "text": "A esa distancia la llamamos la brecha de última milla del foresight.",
+   "start": 33.71,
+   "end": 37.54,
+   "words": [
+    {
+     "w": "A",
+     "start": 33.71,
+     "end": 33.88
+    },
+    {
+     "w": "esa",
+     "start": 33.88,
+     "end": 34.1
+    },
+    {
+     "w": "distancia",
+     "start": 34.1,
+     "end": 34.68
+    },
+    {
+     "w": "la",
+     "start": 34.68,
+     "end": 34.8
+    },
+    {
+     "w": "llamamos",
+     "start": 34.8,
+     "end": 35.34
+    },
+    {
+     "w": "la",
+     "start": 35.34,
+     "end": 35.56
+    },
+    {
+     "w": "brecha",
+     "start": 35.56,
+     "end": 35.96
+    },
+    {
+     "w": "de",
+     "start": 35.96,
+     "end": 36.16
+    },
+    {
+     "w": "última",
+     "start": 36.16,
+     "end": 36.56
+    },
+    {
+     "w": "milla",
+     "start": 36.56,
+     "end": 36.86
+    },
+    {
+     "w": "del",
+     "start": 36.86,
+     "end": 37.08
+    },
+    {
+     "w": "foresight.",
+     "start": 37.08,
+     "end": 37.54
+    }
+   ]
+  },
+  {
+   "text": "Para cerrarla nace Futuros Vivos, una célula de InnLab, en la Universidad Icesi.",
+   "start": 38.02,
+   "end": 43.32,
+   "words": [
+    {
+     "w": "Para",
+     "start": 38.02,
+     "end": 38.24
+    },
+    {
+     "w": "cerrarla",
+     "start": 38.24,
+     "end": 38.9
+    },
+    {
+     "w": "nace",
+     "start": 38.9,
+     "end": 39.32
+    },
+    {
+     "w": "Futuros",
+     "start": 39.32,
+     "end": 39.92
+    },
+    {
+     "w": "Vivos,",
+     "start": 39.92,
+     "end": 40.35
+    },
+    {
+     "w": "una",
+     "start": 40.6,
+     "end": 40.86
+    },
+    {
+     "w": "célula",
+     "start": 40.86,
+     "end": 41.26
+    },
+    {
+     "w": "de",
+     "start": 41.26,
+     "end": 41.44
+    },
+    {
+     "w": "InnLab,",
+     "start": 41.44,
+     "end": 42.02,
+     "syl": [
+      [
+       41.44,
+       41.68
+      ],
+      [
+       41.68,
+       42.02
+      ]
+     ]
+    },
+    {
+     "w": "en",
+     "start": 42.02,
+     "end": 42.1
+    },
+    {
+     "w": "la",
+     "start": 42.1,
+     "end": 42.2
+    },
+    {
+     "w": "Universidad",
+     "start": 42.2,
+     "end": 42.84
+    },
+    {
+     "w": "Icesi.",
+     "start": 42.84,
+     "end": 43.32
+    }
+   ]
+  },
+  {
+   "text": "No escribe el informe: parte de él.",
+   "start": 43.63,
+   "end": 46.1,
+   "words": [
+    {
+     "w": "No",
+     "start": 43.63,
+     "end": 43.84
+    },
+    {
+     "w": "escribe",
+     "start": 43.84,
+     "end": 44.3
+    },
+    {
+     "w": "el",
+     "start": 44.3,
+     "end": 44.44
+    },
+    {
+     "w": "informe:",
+     "start": 44.44,
+     "end": 44.97
+    },
+    {
+     "w": "parte",
+     "start": 45.32,
+     "end": 45.72
+    },
+    {
+     "w": "de",
+     "start": 45.72,
+     "end": 45.86
+    },
+    {
+     "w": "él.",
+     "start": 45.86,
+     "end": 46.1
+    }
+   ]
+  },
+  {
+   "text": "Y lo convierte en futuros que se pueden vivir, ver y discutir. De dos maneras.",
+   "start": 46.38,
+   "end": 51.51,
+   "words": [
+    {
+     "w": "Y",
+     "start": 46.38,
+     "end": 46.41
+    },
+    {
+     "w": "lo",
+     "start": 46.41,
+     "end": 46.62
+    },
+    {
+     "w": "convierte",
+     "start": 46.62,
+     "end": 47.12
+    },
+    {
+     "w": "en",
+     "start": 47.12,
+     "end": 47.24
+    },
+    {
+     "w": "futuros",
+     "start": 47.24,
+     "end": 47.74
+    },
+    {
+     "w": "que",
+     "start": 47.74,
+     "end": 47.86
+    },
+    {
+     "w": "se",
+     "start": 47.86,
+     "end": 48.02
+    },
+    {
+     "w": "pueden",
+     "start": 48.02,
+     "end": 48.34
+    },
+    {
+     "w": "vivir,",
+     "start": 48.34,
+     "end": 48.86
+    },
+    {
+     "w": "ver",
+     "start": 49.0,
+     "end": 49.4
+    },
+    {
+     "w": "y",
+     "start": 49.53,
+     "end": 49.64
+    },
+    {
+     "w": "discutir.",
+     "start": 49.64,
+     "end": 50.26
+    },
+    {
+     "w": "De",
+     "start": 50.58,
+     "end": 50.78
+    },
+    {
+     "w": "dos",
+     "start": 50.78,
+     "end": 51.0
+    },
+    {
+     "w": "maneras.",
+     "start": 51.0,
+     "end": 51.51
+    }
+   ]
+  },
+  {
+   "text": "La primera: experiencias vivas, con un método propio llamado STAGE.",
+   "start": 51.87,
+   "end": 56.41,
+   "words": [
+    {
+     "w": "La",
+     "start": 51.87,
+     "end": 52.04
+    },
+    {
+     "w": "primera:",
+     "start": 52.04,
+     "end": 52.49
+    },
+    {
+     "w": "experiencias",
+     "start": 52.79,
+     "end": 53.62
+    },
+    {
+     "w": "vivas,",
+     "start": 53.62,
+     "end": 54.09
+    },
+    {
+     "w": "con",
+     "start": 54.24,
+     "end": 54.44
+    },
+    {
+     "w": "un",
+     "start": 54.44,
+     "end": 54.52
+    },
+    {
+     "w": "método",
+     "start": 54.52,
+     "end": 54.92
+    },
+    {
+     "w": "propio",
+     "start": 54.92,
+     "end": 55.32
+    },
+    {
+     "w": "llamado",
+     "start": 55.32,
+     "end": 55.79
+    },
+    {
+     "w": "STAGE.",
+     "start": 55.79,
+     "end": 56.41
+    }
+   ]
+  },
+  {
+   "text": "Cinco fases: plantear el escenario, armar grupos que mezclan niveles, vivir el futuro en escena, aterrizarlo en compromisos… y evaluar, en la misma sesión.",
+   "start": 56.73,
+   "end": 66.64,
+   "words": [
+    {
+     "w": "Cinco",
+     "start": 56.73,
+     "end": 57.2
+    },
+    {
+     "w": "fases:",
+     "start": 57.2,
+     "end": 57.68
+    },
+    {
+     "w": "plantear",
+     "start": 57.94,
+     "end": 58.38
+    },
+    {
+     "w": "el",
+     "start": 58.38,
+     "end": 58.48
+    },
+    {
+     "w": "escenario,",
+     "start": 58.48,
+     "end": 59.1
+    },
+    {
+     "w": "armar",
+     "start": 59.26,
+     "end": 59.62
+    },
+    {
+     "w": "grupos",
+     "start": 59.62,
+     "end": 60.0
+    },
+    {
+     "w": "que",
+     "start": 60.0,
+     "end": 60.14
+    },
+    {
+     "w": "mezclan",
+     "start": 60.14,
+     "end": 60.52
+    },
+    {
+     "w": "niveles,",
+     "start": 60.52,
+     "end": 61.06
+    },
+    {
+     "w": "vivir",
+     "start": 61.27,
+     "end": 61.62
+    },
+    {
+     "w": "el",
+     "start": 61.62,
+     "end": 61.72
+    },
+    {
+     "w": "futuro",
+     "start": 61.72,
+     "end": 62.18
+    },
+    {
+     "w": "en",
+     "start": 62.18,
+     "end": 62.3
+    },
+    {
+     "w": "escena,",
+     "start": 62.3,
+     "end": 62.77
+    },
+    {
+     "w": "aterrizarlo",
+     "start": 62.99,
+     "end": 63.66
+    },
+    {
+     "w": "en",
+     "start": 63.66,
+     "end": 63.76
+    },
+    {
+     "w": "compromisos…",
+     "start": 63.76,
+     "end": 64.51
+    },
+    {
+     "w": "y",
+     "start": 64.7,
+     "end": 64.86
+    },
+    {
+     "w": "evaluar,",
+     "start": 64.86,
+     "end": 65.38
+    },
+    {
+     "w": "en",
+     "start": 65.56,
+     "end": 65.72
+    },
+    {
+     "w": "la",
+     "start": 65.72,
+     "end": 65.88
+    },
+    {
+     "w": "misma",
+     "start": 65.88,
+     "end": 66.2
+    },
+    {
+     "w": "sesión.",
+     "start": 66.2,
+     "end": 66.64
+    }
+   ]
+  },
+  {
+   "text": "Lo aplicamos al Escenario 4: una crisis de confianza en los pagos digitales, en 2028.",
+   "start": 67.07,
+   "end": 72.75,
+   "words": [
+    {
+     "w": "Lo",
+     "start": 67.07,
+     "end": 67.18
+    },
+    {
+     "w": "aplicamos",
+     "start": 67.18,
+     "end": 67.74
+    },
+    {
+     "w": "al",
+     "start": 67.74,
+     "end": 67.86
+    },
+    {
+     "w": "Escenario",
+     "start": 67.86,
+     "end": 68.41
+    },
+    {
+     "w": "4:",
+     "start": 68.41,
+     "end": 68.86
+    },
+    {
+     "w": "una",
+     "start": 69.11,
+     "end": 69.38
+    },
+    {
+     "w": "crisis",
+     "start": 69.38,
+     "end": 69.74
+    },
+    {
+     "w": "de",
+     "start": 69.74,
+     "end": 69.86
+    },
+    {
+     "w": "confianza",
+     "start": 69.86,
+     "end": 70.42
+    },
+    {
+     "w": "en",
+     "start": 70.42,
+     "end": 70.52
+    },
+    {
+     "w": "los",
+     "start": 70.52,
+     "end": 70.7
+    },
+    {
+     "w": "pagos",
+     "start": 70.7,
+     "end": 71.02
+    },
+    {
+     "w": "digitales,",
+     "start": 71.02,
+     "end": 71.66
+    },
+    {
+     "w": "en",
+     "start": 71.66,
+     "end": 71.8
+    },
+    {
+     "w": "2028.",
+     "start": 71.8,
+     "end": 72.75,
+     "syl": [
+      [
+       71.8,
+       72.0
+      ],
+      [
+       72.0,
+       72.18
+      ],
+      [
+       72.18,
+       72.75
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Carlos ve su pago congelado, sin explicación.",
+   "start": 73.09,
+   "end": 75.73,
+   "words": [
+    {
+     "w": "Carlos",
+     "start": 73.09,
+     "end": 73.5
+    },
+    {
+     "w": "ve",
+     "start": 73.5,
+     "end": 73.64
+    },
+    {
+     "w": "su",
+     "start": 73.64,
+     "end": 73.78
+    },
+    {
+     "w": "pago",
+     "start": 73.78,
+     "end": 74.06
+    },
+    {
+     "w": "congelado,",
+     "start": 74.06,
+     "end": 74.8
+    },
+    {
+     "w": "sin",
+     "start": 74.8,
+     "end": 75.04
+    },
+    {
+     "w": "explicación.",
+     "start": 75.04,
+     "end": 75.73
+    }
+   ]
+  },
+  {
+   "text": "Seis personajes, como el banco, el regulador o una cooperativa, chocan entre sí.",
+   "start": 76.05,
+   "end": 81.02,
+   "words": [
+    {
+     "w": "Seis",
+     "start": 76.05,
+     "end": 76.42
+    },
+    {
+     "w": "personajes,",
+     "start": 76.42,
+     "end": 77.22
+    },
+    {
+     "w": "como",
+     "start": 77.22,
+     "end": 77.42
+    },
+    {
+     "w": "el",
+     "start": 77.42,
+     "end": 77.54
+    },
+    {
+     "w": "banco,",
+     "start": 77.54,
+     "end": 78.07
+    },
+    {
+     "w": "el",
+     "start": 78.07,
+     "end": 78.26
+    },
+    {
+     "w": "regulador",
+     "start": 78.26,
+     "end": 78.84
+    },
+    {
+     "w": "o",
+     "start": 78.84,
+     "end": 78.92
+    },
+    {
+     "w": "una",
+     "start": 78.92,
+     "end": 79.28
+    },
+    {
+     "w": "cooperativa,",
+     "start": 79.28,
+     "end": 80.04
+    },
+    {
+     "w": "chocan",
+     "start": 80.15,
+     "end": 80.52
+    },
+    {
+     "w": "entre",
+     "start": 80.52,
+     "end": 80.8
+    },
+    {
+     "w": "sí.",
+     "start": 80.8,
+     "end": 81.02
+    }
+   ]
+  },
+  {
+   "text": "Y cualquiera puede detener la escena y proponer otra salida.",
+   "start": 81.32,
+   "end": 84.73,
+   "words": [
+    {
+     "w": "Y",
+     "start": 81.32,
+     "end": 81.46
+    },
+    {
+     "w": "cualquiera",
+     "start": 81.46,
+     "end": 82.05
+    },
+    {
+     "w": "puede",
+     "start": 82.05,
+     "end": 82.34
+    },
+    {
+     "w": "detener",
+     "start": 82.34,
+     "end": 82.74
+    },
+    {
+     "w": "la",
+     "start": 82.74,
+     "end": 82.84
+    },
+    {
+     "w": "escena",
+     "start": 82.84,
+     "end": 83.28
+    },
+    {
+     "w": "y",
+     "start": 83.28,
+     "end": 83.4
+    },
+    {
+     "w": "proponer",
+     "start": 83.4,
+     "end": 83.94
+    },
+    {
+     "w": "otra",
+     "start": 83.94,
+     "end": 84.26
+    },
+    {
+     "w": "salida.",
+     "start": 84.26,
+     "end": 84.73
+    }
+   ]
+  },
+  {
+   "text": "Aquí nadie actúa su cargo: todos asumen un rol nuevo.",
+   "start": 85.07,
+   "end": 88.73,
+   "words": [
+    {
+     "w": "Aquí",
+     "start": 85.07,
+     "end": 85.52
+    },
+    {
+     "w": "nadie",
+     "start": 85.52,
+     "end": 85.86
+    },
+    {
+     "w": "actúa",
+     "start": 85.86,
+     "end": 86.24
+    },
+    {
+     "w": "su",
+     "start": 86.24,
+     "end": 86.4
+    },
+    {
+     "w": "cargo:",
+     "start": 86.4,
+     "end": 86.77
+    },
+    {
+     "w": "todos",
+     "start": 87.04,
+     "end": 87.46
+    },
+    {
+     "w": "asumen",
+     "start": 87.46,
+     "end": 87.94
+    },
+    {
+     "w": "un",
+     "start": 87.94,
+     "end": 88.08
+    },
+    {
+     "w": "rol",
+     "start": 88.08,
+     "end": 88.3
+    },
+    {
+     "w": "nuevo.",
+     "start": 88.3,
+     "end": 88.73
+    }
+   ]
+  },
+  {
+   "text": "La segunda: Future Media.",
+   "start": 89.24,
+   "end": 91.14,
+   "words": [
+    {
+     "w": "La",
+     "start": 89.24,
+     "end": 89.42
+    },
+    {
+     "w": "segunda:",
+     "start": 89.42,
+     "end": 89.94
+    },
+    {
+     "w": "Future",
+     "start": 90.17,
+     "end": 90.72
+    },
+    {
+     "w": "Media.",
+     "start": 90.72,
+     "end": 91.14
+    }
+   ]
+  },
+  {
+   "text": "Videos cortos sobre los insights y las tendencias del informe, para quienes no pueden estar en la sala.",
+   "start": 91.44,
+   "end": 96.64,
+   "words": [
+    {
+     "w": "Videos",
+     "start": 91.44,
+     "end": 91.9
+    },
+    {
+     "w": "cortos",
+     "start": 91.9,
+     "end": 92.28
+    },
+    {
+     "w": "sobre",
+     "start": 92.28,
+     "end": 92.54
+    },
+    {
+     "w": "los",
+     "start": 92.54,
+     "end": 92.75
+    },
+    {
+     "w": "insights",
+     "start": 92.75,
+     "end": 93.27
+    },
+    {
+     "w": "y",
+     "start": 93.27,
+     "end": 93.36
+    },
+    {
+     "w": "las",
+     "start": 93.36,
+     "end": 93.5
+    },
+    {
+     "w": "tendencias",
+     "start": 93.5,
+     "end": 94.08
+    },
+    {
+     "w": "del",
+     "start": 94.08,
+     "end": 94.22
+    },
+    {
+     "w": "informe,",
+     "start": 94.22,
+     "end": 94.74
+    },
+    {
+     "w": "para",
+     "start": 94.74,
+     "end": 94.96
+    },
+    {
+     "w": "quienes",
+     "start": 94.96,
+     "end": 95.3
+    },
+    {
+     "w": "no",
+     "start": 95.3,
+     "end": 95.42
+    },
+    {
+     "w": "pueden",
+     "start": 95.42,
+     "end": 95.8
+    },
+    {
+     "w": "estar",
+     "start": 95.8,
+     "end": 96.08
+    },
+    {
+     "w": "en",
+     "start": 96.08,
+     "end": 96.18
+    },
+    {
+     "w": "la",
+     "start": 96.18,
+     "end": 96.32
+    },
+    {
+     "w": "sala.",
+     "start": 96.32,
+     "end": 96.64
+    }
+   ]
+  },
+  {
+   "text": "Los producimos con una plantilla en código que sincroniza animación y voz, palabra por palabra, y que ya pueden usar otras células de InnLab.",
+   "start": 96.98,
+   "end": 105.11,
+   "words": [
+    {
+     "w": "Los",
+     "start": 96.98,
+     "end": 97.16
+    },
+    {
+     "w": "producimos",
+     "start": 97.16,
+     "end": 97.76
+    },
+    {
+     "w": "con",
+     "start": 97.76,
+     "end": 97.92
+    },
+    {
+     "w": "una",
+     "start": 97.92,
+     "end": 98.08
+    },
+    {
+     "w": "plantilla",
+     "start": 98.08,
+     "end": 98.58
+    },
+    {
+     "w": "en",
+     "start": 98.58,
+     "end": 98.74
+    },
+    {
+     "w": "código",
+     "start": 98.74,
+     "end": 99.16
+    },
+    {
+     "w": "que",
+     "start": 99.16,
+     "end": 99.28
+    },
+    {
+     "w": "sincroniza",
+     "start": 99.28,
+     "end": 99.92
+    },
+    {
+     "w": "animación",
+     "start": 99.92,
+     "end": 100.62
+    },
+    {
+     "w": "y",
+     "start": 100.62,
+     "end": 100.74
+    },
+    {
+     "w": "voz,",
+     "start": 100.74,
+     "end": 101.06
+    },
+    {
+     "w": "palabra",
+     "start": 101.22,
+     "end": 101.76
+    },
+    {
+     "w": "por",
+     "start": 101.76,
+     "end": 101.96
+    },
+    {
+     "w": "palabra,",
+     "start": 101.96,
+     "end": 102.42
+    },
+    {
+     "w": "y",
+     "start": 102.64,
+     "end": 102.74
+    },
+    {
+     "w": "que",
+     "start": 102.74,
+     "end": 102.88
+    },
+    {
+     "w": "ya",
+     "start": 102.88,
+     "end": 103.02
+    },
+    {
+     "w": "pueden",
+     "start": 103.02,
+     "end": 103.38
+    },
+    {
+     "w": "usar",
+     "start": 103.38,
+     "end": 103.74
+    },
+    {
+     "w": "otras",
+     "start": 103.74,
+     "end": 104.1
+    },
+    {
+     "w": "células",
+     "start": 104.1,
+     "end": 104.54
+    },
+    {
+     "w": "de",
+     "start": 104.54,
+     "end": 104.7
+    },
+    {
+     "w": "InnLab.",
+     "start": 104.7,
+     "end": 105.11,
+     "syl": [
+      [
+       104.7,
+       104.84
+      ],
+      [
+       104.84,
+       105.11
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "text": "¿El resultado de este semestre?",
+   "start": 105.56,
+   "end": 107.14,
+   "words": [
+    {
+     "w": "¿El",
+     "start": 105.56,
+     "end": 105.72
+    },
+    {
+     "w": "resultado",
+     "start": 105.72,
+     "end": 106.3
+    },
+    {
+     "w": "de",
+     "start": 106.3,
+     "end": 106.44
+    },
+    {
+     "w": "este",
+     "start": 106.44,
+     "end": 106.64
+    },
+    {
+     "w": "semestre?",
+     "start": 106.64,
+     "end": 107.14
+    }
+   ]
+  },
+  {
+   "text": "Un método diseñado, su aplicación a un escenario real, un protocolo de validación con tres instrumentos, una biblioteca de videos y una plantilla con su tutorial.",
+   "start": 107.47,
+   "end": 117.0,
+   "words": [
+    {
+     "w": "Un",
+     "start": 107.47,
+     "end": 107.66
+    },
+    {
+     "w": "método",
+     "start": 107.66,
+     "end": 108.06
+    },
+    {
+     "w": "diseñado,",
+     "start": 108.06,
+     "end": 108.69
+    },
+    {
+     "w": "su",
+     "start": 108.87,
+     "end": 109.0
+    },
+    {
+     "w": "aplicación",
+     "start": 109.0,
+     "end": 109.62
+    },
+    {
+     "w": "a",
+     "start": 109.62,
+     "end": 109.72
+    },
+    {
+     "w": "un",
+     "start": 109.72,
+     "end": 109.84
+    },
+    {
+     "w": "escenario",
+     "start": 109.84,
+     "end": 110.36
+    },
+    {
+     "w": "real,",
+     "start": 110.36,
+     "end": 110.73
+    },
+    {
+     "w": "un",
+     "start": 110.99,
+     "end": 111.12
+    },
+    {
+     "w": "protocolo",
+     "start": 111.12,
+     "end": 111.7
+    },
+    {
+     "w": "de",
+     "start": 111.7,
+     "end": 111.8
+    },
+    {
+     "w": "validación",
+     "start": 111.8,
+     "end": 112.44
+    },
+    {
+     "w": "con",
+     "start": 112.44,
+     "end": 112.66
+    },
+    {
+     "w": "tres",
+     "start": 112.66,
+     "end": 112.92
+    },
+    {
+     "w": "instrumentos,",
+     "start": 112.92,
+     "end": 113.67
+    },
+    {
+     "w": "una",
+     "start": 113.88,
+     "end": 114.1
+    },
+    {
+     "w": "biblioteca",
+     "start": 114.1,
+     "end": 114.64
+    },
+    {
+     "w": "de",
+     "start": 114.64,
+     "end": 114.76
+    },
+    {
+     "w": "videos",
+     "start": 114.76,
+     "end": 115.29
+    },
+    {
+     "w": "y",
+     "start": 115.29,
+     "end": 115.38
+    },
+    {
+     "w": "una",
+     "start": 115.38,
+     "end": 115.62
+    },
+    {
+     "w": "plantilla",
+     "start": 115.62,
+     "end": 116.16
+    },
+    {
+     "w": "con",
+     "start": 116.16,
+     "end": 116.32
+    },
+    {
+     "w": "su",
+     "start": 116.32,
+     "end": 116.44
+    },
+    {
+     "w": "tutorial.",
+     "start": 116.44,
+     "end": 117.0
+    }
+   ]
+  },
+  {
+   "text": "Además, una primera muestra ante ejecutivos de ACH en Bogotá, que despertó interés.",
+   "start": 117.31,
+   "end": 122.72,
+   "words": [
+    {
+     "w": "Además,",
+     "start": 117.31,
+     "end": 117.81
+    },
+    {
+     "w": "una",
+     "start": 117.99,
+     "end": 118.25
+    },
+    {
+     "w": "primera",
+     "start": 118.25,
+     "end": 118.72
+    },
+    {
+     "w": "muestra",
+     "start": 118.72,
+     "end": 119.1
+    },
+    {
+     "w": "ante",
+     "start": 119.1,
+     "end": 119.38
+    },
+    {
+     "w": "ejecutivos",
+     "start": 119.38,
+     "end": 120.02
+    },
+    {
+     "w": "de",
+     "start": 120.02,
+     "end": 120.19
+    },
+    {
+     "w": "ACH",
+     "start": 120.19,
+     "end": 120.8,
+     "syl": [
+      [
+       120.19,
+       120.36
+      ],
+      [
+       120.36,
+       120.58
+      ],
+      [
+       120.58,
+       120.8
+      ]
+     ]
+    },
+    {
+     "w": "en",
+     "start": 120.8,
+     "end": 120.9
+    },
+    {
+     "w": "Bogotá,",
+     "start": 120.9,
+     "end": 121.48
+    },
+    {
+     "w": "que",
+     "start": 121.48,
+     "end": 121.64
+    },
+    {
+     "w": "despertó",
+     "start": 121.64,
+     "end": 122.16
+    },
+    {
+     "w": "interés.",
+     "start": 122.16,
+     "end": 122.72
+    }
+   ]
+  },
+  {
+   "text": "Lo decimos claro: STAGE aún no está validado.",
+   "start": 123.14,
+   "end": 126.29,
+   "words": [
+    {
+     "w": "Lo",
+     "start": 123.14,
+     "end": 123.3
+    },
+    {
+     "w": "decimos",
+     "start": 123.3,
+     "end": 123.76
+    },
+    {
+     "w": "claro:",
+     "start": 123.76,
+     "end": 124.1
+    },
+    {
+     "w": "STAGE",
+     "start": 124.37,
+     "end": 124.93
+    },
+    {
+     "w": "aún",
+     "start": 124.93,
+     "end": 125.3
+    },
+    {
+     "w": "no",
+     "start": 125.3,
+     "end": 125.44
+    },
+    {
+     "w": "está",
+     "start": 125.44,
+     "end": 125.74
+    },
+    {
+     "w": "validado.",
+     "start": 125.74,
+     "end": 126.29
+    }
+   ]
+  },
+  {
+   "text": "En el primer semestre de 2027 lo pondremos a prueba con personas de todos los niveles de ACH, y contaremos los resultados, sean los que sean.",
+   "start": 126.6,
+   "end": 135.52,
+   "words": [
+    {
+     "w": "En",
+     "start": 126.6,
+     "end": 126.74
+    },
+    {
+     "w": "el",
+     "start": 126.74,
+     "end": 126.84
+    },
+    {
+     "w": "primer",
+     "start": 126.84,
+     "end": 127.12
+    },
+    {
+     "w": "semestre",
+     "start": 127.12,
+     "end": 127.64
+    },
+    {
+     "w": "de",
+     "start": 127.64,
+     "end": 127.78
+    },
+    {
+     "w": "2027",
+     "start": 127.78,
+     "end": 128.8,
+     "syl": [
+      [
+       127.78,
+       127.92
+      ],
+      [
+       127.92,
+       128.08
+      ],
+      [
+       128.08,
+       128.8
+      ]
+     ]
+    },
+    {
+     "w": "lo",
+     "start": 128.8,
+     "end": 128.92
+    },
+    {
+     "w": "pondremos",
+     "start": 128.92,
+     "end": 129.4
+    },
+    {
+     "w": "a",
+     "start": 129.4,
+     "end": 129.48
+    },
+    {
+     "w": "prueba",
+     "start": 129.48,
+     "end": 129.83
+    },
+    {
+     "w": "con",
+     "start": 129.83,
+     "end": 129.98
+    },
+    {
+     "w": "personas",
+     "start": 129.98,
+     "end": 130.5
+    },
+    {
+     "w": "de",
+     "start": 130.5,
+     "end": 130.68
+    },
+    {
+     "w": "todos",
+     "start": 130.68,
+     "end": 131.08
+    },
+    {
+     "w": "los",
+     "start": 131.08,
+     "end": 131.24
+    },
+    {
+     "w": "niveles",
+     "start": 131.24,
+     "end": 131.7
+    },
+    {
+     "w": "de",
+     "start": 131.7,
+     "end": 131.88
+    },
+    {
+     "w": "ACH,",
+     "start": 131.88,
+     "end": 132.48,
+     "syl": [
+      [
+       131.88,
+       131.98
+      ],
+      [
+       131.98,
+       132.18
+      ],
+      [
+       132.18,
+       132.48
+      ]
+     ]
+    },
+    {
+     "w": "y",
+     "start": 132.71,
+     "end": 132.82
+    },
+    {
+     "w": "contaremos",
+     "start": 132.82,
+     "end": 133.38
+    },
+    {
+     "w": "los",
+     "start": 133.38,
+     "end": 133.54
+    },
+    {
+     "w": "resultados,",
+     "start": 133.54,
+     "end": 134.23
+    },
+    {
+     "w": "sean",
+     "start": 134.41,
+     "end": 134.84
+    },
+    {
+     "w": "los",
+     "start": 134.84,
+     "end": 135.02
+    },
+    {
+     "w": "que",
+     "start": 135.02,
+     "end": 135.16
+    },
+    {
+     "w": "sean.",
+     "start": 135.16,
+     "end": 135.52
+    }
+   ]
+  },
+  {
+   "text": "Porque el futuro de una organización no debería solo leerse.",
+   "start": 135.86,
+   "end": 139.29,
+   "words": [
+    {
+     "w": "Porque",
+     "start": 135.86,
+     "end": 136.12
+    },
+    {
+     "w": "el",
+     "start": 136.12,
+     "end": 136.26
+    },
+    {
+     "w": "futuro",
+     "start": 136.26,
+     "end": 136.66
+    },
+    {
+     "w": "de",
+     "start": 136.66,
+     "end": 136.78
+    },
+    {
+     "w": "una",
+     "start": 136.78,
+     "end": 136.92
+    },
+    {
+     "w": "organización",
+     "start": 136.92,
+     "end": 137.72
+    },
+    {
+     "w": "no",
+     "start": 137.72,
+     "end": 137.94
+    },
+    {
+     "w": "debería",
+     "start": 137.94,
+     "end": 138.48
+    },
+    {
+     "w": "solo",
+     "start": 138.48,
+     "end": 138.8
+    },
+    {
+     "w": "leerse.",
+     "start": 138.8,
+     "end": 139.29
+    }
+   ]
+  },
+  {
+   "text": "Debería ensayarse, entre todos, antes de que llegue.",
+   "start": 139.54,
+   "end": 143.09,
+   "words": [
+    {
+     "w": "Debería",
+     "start": 139.54,
+     "end": 140.08
+    },
+    {
+     "w": "ensayarse,",
+     "start": 140.08,
+     "end": 140.88
+    },
+    {
+     "w": "entre",
+     "start": 141.05,
+     "end": 141.42
+    },
+    {
+     "w": "todos,",
+     "start": 141.42,
+     "end": 141.88
+    },
+    {
+     "w": "antes",
+     "start": 142.11,
+     "end": 142.48
+    },
+    {
+     "w": "de",
+     "start": 142.48,
+     "end": 142.6
+    },
+    {
+     "w": "que",
+     "start": 142.6,
+     "end": 142.72
+    },
+    {
+     "w": "llegue.",
+     "start": 142.72,
+     "end": 143.09
+    }
+   ]
+  },
+  {
+   "text": "¿Qué futuro quieres ensayar primero?",
+   "start": 143.54,
+   "end": 145.52,
+   "words": [
+    {
+     "w": "¿Qué",
+     "start": 143.54,
+     "end": 143.7
+    },
+    {
+     "w": "futuro",
+     "start": 143.7,
+     "end": 144.2
+    },
+    {
+     "w": "quieres",
+     "start": 144.2,
+     "end": 144.58
+    },
+    {
+     "w": "ensayar",
+     "start": 144.58,
+     "end": 145.04
+    },
+    {
+     "w": "primero?",
+     "start": 145.04,
+     "end": 145.52
     }
    ]
   }
