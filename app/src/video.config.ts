@@ -13,7 +13,7 @@
 export const CARATULA: { aprendizaje: string; insight: string; titulo: string; cliente: string; tiras?: [string, string] } = {
   aprendizaje: '',
   insight: '',
-  tiras: ['Futuros Vivos', 'Proyecto de Grado I'],
+  tiras: ['InnLab', 'Futuros Vivos'],
   /** Título del video (debajo de los números). */
   titulo: 'El futuro no se lee, se ensaya',
   /** Línea pequeña de arriba: cliente y trimestre, o el proyecto. */
