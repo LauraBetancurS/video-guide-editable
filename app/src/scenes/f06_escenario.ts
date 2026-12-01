@@ -1,9 +1,9 @@
 // 👉 AQUÍ SE REEMPLAZA ESTE CONTENIDO
-// ESCENA 6 — STAGE aplicado: el Escenario 4 (fondo azul)
-// Voz: "Lo aplicamos al Escenario 4: una crisis de confianza en los pagos digitales, en 2028. Carlos ve su pago
+// ESCENA 6 — STAGE aplicado a un futuro posible (fondo azul)
+// Voz: "Lo aplicamos a uno de los futuros posibles del informe: una crisis de confianza en los pagos digitales, en 2028. Carlos ve su pago
 // congelado, sin explicación. Seis personajes, como el banco, el regulador o una cooperativa, chocan entre sí.
 // Y cualquiera puede detener la escena y proponer otra salida. Aquí nadie actúa su cargo: todos asumen un rol nuevo."
-// Parte 1: tira "Escenario 4 · 2028" y "crisis de confianza". Andrés es Carlos: mira su celular, el pago se
+// Parte 1: tira "Un futuro posible · 2028" y "crisis de confianza". Andrés es Carlos: mira su celular, el pago se
 // congela (hielo) y queda "sin explicación". Parte 2: seis tarjetas de personajes en círculo que chocan; cae la
 // señal de ALTO, la escena se congela y una flecha marca "otra salida". Parte 3: el gafete del cargo se tacha
 // y aparece la máscara: "un rol nuevo".
@@ -31,10 +31,10 @@ export default class F06 extends Plate {
   override async load() { await this.andres.load(); }
 
   override setup() {
-    const S = this.S, L1 = 'Lo aplicamos al Escenario', L2 = 'Carlos ve su pago', L3 = 'Seis personajes', L4 = 'Y cualquiera puede', L5 = 'Aquí nadie actúa';
+    const S = this.S, L1 = 'Lo aplicamos a uno de', L2 = 'Carlos ve su pago', L3 = 'Seis personajes', L4 = 'Y cualquiera puede', L5 = 'Aquí nadie actúa';
     this.prevBg = C.blanco;
     this.crisis = spoken(S, L1, 'una', 'digitales,');
-    this.tEsc = S.word(L1, 'Escenario').start;
+    this.tEsc = S.word(L1, 'futuros').start;
     this.tAnio = S.word(L1, '2028').start;
     this.tCrisis = S.word(L1, 'crisis').start;
     this.tCarlos = S.word(L2, 'Carlos').start;
@@ -69,10 +69,10 @@ export default class F06 extends Plate {
     const p1 = outk(t, this.tSeis - 0.15, 0.35);
     if (p1 > 0) {
       c.save(); c.globalAlpha *= p1;
-      // tira "Escenario 4 · 2028"
+      // tira "Un futuro posible · 2028"
       at(c, 960, 140 + float(t, 0, 4, 1.2), { s: pop(t, this.tEsc - 0.05, 0.45), r: -0.02 }, () => {
-        tornPaper(c, 560, 110, C.amarillo, 61, { tear: 8 });
-        text(c, t > this.tAnio ? 'Escenario 4  ·  2028' : 'Escenario 4', 0, 20, { w: 800, size: 58, col: C.azul, align: 'center' });
+        tornPaper(c, 820, 110, C.amarillo, 61, { tear: 8 });
+        text(c, t > this.tAnio ? 'Un futuro posible  ·  2028' : 'Un futuro posible', 0, 19, { w: 800, size: 54, col: C.azul, align: 'center' });
       });
       kinetic(c, t, this.crisis, 960, 270, { w: 700, size: 50, col: C.blanco, align: 'center' });
       // Andrés es Carlos

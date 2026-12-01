@@ -46,7 +46,7 @@ export const SCENES: { file: string; from?: string }[] = [
   { file: 'f03_brecha', from: 'Y un futuro que solo leen' },
   { file: 'f04_futuros', from: 'Para cerrarla nace' },
   { file: 'f05_stage', from: 'La primera: experiencias' },
-  { file: 'f06_escenario', from: 'Lo aplicamos al Escenario' },
+  { file: 'f06_escenario', from: 'Lo aplicamos a uno de' },
   { file: 'f07_media', from: 'La segunda: Future' },
   { file: 'f08_resultados', from: 'El resultado de este semestre' },
   { file: 'f09_validacion', from: 'Lo decimos claro' },
