@@ -48,6 +48,9 @@ SPOKEN = {
     "IA": ["I", "A"],
     "2026": ["DOS", "MIL", "VEINTISEIS"],
     "deepfakes": ["DIP", "FEIKS"],
+    "CREG": ["CREG"],
+    "FactorUno": ["FACTOR", "UNO"],
+    "FactorUno.": ["FACTOR", "UNO"],
 }
 
 

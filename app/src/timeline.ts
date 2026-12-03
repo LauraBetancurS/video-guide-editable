@@ -7,7 +7,7 @@ import type { TimelineEntry } from './engine/engine';
 import type { SceneClass } from './engine/scene';
 import type { Lyrics } from './engine/lyrics';
 import type { AudioData } from './engine/audio';
-import { SCENES } from './video.config';
+import { SCENES, TRANSICION } from './video.config';
 
 /** Mínimo de silencio inicial para mostrar la carátula, y duración de la carátula final (segundos). */
 const CARATULA_MIN = 1.5, CARATULA_FINAL = 3.6;
@@ -20,8 +20,8 @@ const scene = (name: string) => () => {
 
 export function makeTimeline(ly: Lyrics, au: AudioData): TimelineEntry[] {
   /** Corte en la pausa antes de la línea que contiene q: 0.18 s antes de su primera palabra (menos si la pausa es corta). */
-  const cut = (q: string) => {
-    const l = ly.get(q);
+  const cut = (q: string, nth = 0) => {
+    const l = ly.get(q, nth);
     const prev = ly.lines[l.i - 1];
     const gap = prev ? l.start - prev.end : 1;
     return l.start - Math.min(0.18, Math.max(0.04, gap * 0.45));
@@ -35,10 +35,12 @@ export function makeTimeline(ly: Lyrics, au: AudioData): TimelineEntry[] {
   const tEnd = au.duration - CARATULA_FINAL >= last.end + 1 ? au.duration - CARATULA_FINAL : au.duration;
   if (tEnd === au.duration) console.warn('[carátula] falta silencio al final: corre analysis/preparar_voz.py');
 
-  const starts = SCENES.map((s, i) => (i === 0 || !s.from ? t0 : cut(s.from)));
-  const body = SCENES.map((s, i) => ({ id: s.file, load: scene(s.file), start: starts[i]!, end: i + 1 < SCENES.length ? starts[i + 1]! : tEnd }));
+  const starts = SCENES.map((s, i) => (i === 0 || !s.from ? t0 : cut(s.from, s.nth)));
+  // TRANSICION > 0: cada escena se alarga un poco y el motor funde una con la siguiente (crossfade)
+  const X = TRANSICION;
+  const body = SCENES.map((s, i) => ({ id: s.file, load: scene(s.file), start: starts[i]!, end: Math.min(au.duration, (i + 1 < SCENES.length ? starts[i + 1]! : tEnd) + X) }));
   return [
-    ...(t0 > 0 ? [{ id: 'caratula_inicio', load: scene('caratula_inicio'), start: 0, end: t0 }] : []),
+    ...(t0 > 0 ? [{ id: 'caratula_inicio', load: scene('caratula_inicio'), start: 0, end: t0 + X }] : []),
     ...body,
     ...(tEnd < au.duration ? [{ id: 'caratula_final', load: scene('caratula_final'), start: tEnd, end: au.duration }] : []),
   ];

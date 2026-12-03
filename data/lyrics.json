@@ -2,12 +2,12 @@
  "source": "align_vo.py (wav2vec2-base-960h CTC)",
  "lines": [
   {
-   "text": "Imagina que le pides a un asistente de IA que te compre unos tiquetes.",
+   "text": "¿Sabía que su factura de energía puede traer un cobro que nadie le ha explicado?",
    "start": 3.26,
-   "end": 7.02,
+   "end": 7.63,
    "words": [
     {
-     "w": "Imagina",
+     "w": "¿Sabía",
      "start": 3.26,
      "end": 3.72
     },
@@ -17,1129 +17,1266 @@
      "end": 3.86
     },
     {
-     "w": "le",
+     "w": "su",
      "start": 3.86,
-     "end": 3.98
+     "end": 4.0
     },
     {
-     "w": "pides",
-     "start": 3.98,
-     "end": 4.28
+     "w": "factura",
+     "start": 4.0,
+     "end": 4.44
     },
     {
-     "w": "a",
-     "start": 4.28,
-     "end": 4.34
-    },
-    {
-     "w": "un",
-     "start": 4.34,
+     "w": "de",
+     "start": 4.44,
      "end": 4.52
     },
     {
-     "w": "asistente",
+     "w": "energía",
      "start": 4.52,
-     "end": 5.12
-    },
-    {
-     "w": "de",
-     "start": 5.12,
-     "end": 5.28
-    },
-    {
-     "w": "IA",
-     "start": 5.28,
-     "end": 5.64,
-     "syl": [
-      [
-       5.28,
-       5.46
-      ],
-      [
-       5.46,
-       5.64
-      ]
-     ]
-    },
-    {
-     "w": "que",
-     "start": 5.64,
-     "end": 5.78
-    },
-    {
-     "w": "te",
-     "start": 5.78,
-     "end": 5.85
-    },
-    {
-     "w": "compre",
-     "start": 5.94,
-     "end": 6.3
-    },
-    {
-     "w": "unos",
-     "start": 6.3,
-     "end": 6.5
-    },
-    {
-     "w": "tiquetes.",
-     "start": 6.5,
-     "end": 7.02
-    }
-   ]
-  },
-  {
-   "text": "Sabes que es tu agente.",
-   "start": 7.29,
-   "end": 8.43,
-   "words": [
-    {
-     "w": "Sabes",
-     "start": 7.29,
-     "end": 7.68
-    },
-    {
-     "w": "que",
-     "start": 7.68,
-     "end": 7.86
-    },
-    {
-     "w": "es",
-     "start": 7.86,
-     "end": 7.94
-    },
-    {
-     "w": "tu",
-     "start": 7.94,
-     "end": 8.1
-    },
-    {
-     "w": "agente.",
-     "start": 8.1,
-     "end": 8.43
-    }
-   ]
-  },
-  {
-   "text": "Pero, ¿sabes hasta dónde puede gastar, con qué tarjeta y si debía preguntarte antes?",
-   "start": 8.72,
-   "end": 14.45,
-   "words": [
-    {
-     "w": "Pero,",
-     "start": 8.72,
-     "end": 9.24
-    },
-    {
-     "w": "¿sabes",
-     "start": 9.24,
-     "end": 9.68
-    },
-    {
-     "w": "hasta",
-     "start": 9.68,
-     "end": 10.04
-    },
-    {
-     "w": "dónde",
-     "start": 10.04,
-     "end": 10.43
+     "end": 5.1
     },
     {
      "w": "puede",
-     "start": 10.43,
-     "end": 10.74
+     "start": 5.1,
+     "end": 5.38
     },
     {
-     "w": "gastar,",
-     "start": 10.74,
-     "end": 11.22
-    },
-    {
-     "w": "con",
-     "start": 11.48,
-     "end": 11.73
-    },
-    {
-     "w": "qué",
-     "start": 11.73,
-     "end": 11.92
-    },
-    {
-     "w": "tarjeta",
-     "start": 11.92,
-     "end": 12.57
-    },
-    {
-     "w": "y",
-     "start": 12.57,
-     "end": 12.78
-    },
-    {
-     "w": "si",
-     "start": 12.78,
-     "end": 13.12
-    },
-    {
-     "w": "debía",
-     "start": 13.12,
-     "end": 13.42
-    },
-    {
-     "w": "preguntarte",
-     "start": 13.42,
-     "end": 14.06
-    },
-    {
-     "w": "antes?",
-     "start": 14.06,
-     "end": 14.45
-    }
-   ]
-  },
-  {
-   "text": "Identificar a un agente ya no es suficiente.",
-   "start": 14.74,
-   "end": 17.19,
-   "words": [
-    {
-     "w": "Identificar",
-     "start": 14.74,
-     "end": 15.24
-    },
-    {
-     "w": "a",
-     "start": 15.24,
-     "end": 15.44
+     "w": "traer",
+     "start": 5.38,
+     "end": 5.62
     },
     {
      "w": "un",
-     "start": 15.44,
-     "end": 15.62
+     "start": 5.62,
+     "end": 5.8
     },
     {
-     "w": "agente",
-     "start": 15.62,
-     "end": 16.18
+     "w": "cobro",
+     "start": 5.8,
+     "end": 6.14
     },
     {
-     "w": "ya",
-     "start": 16.18,
-     "end": 16.44
+     "w": "que",
+     "start": 6.14,
+     "end": 6.44
     },
     {
-     "w": "no",
-     "start": 16.44,
-     "end": 16.58
+     "w": "nadie",
+     "start": 6.44,
+     "end": 6.84
     },
     {
-     "w": "es",
-     "start": 16.58,
-     "end": 16.68
+     "w": "le",
+     "start": 6.84,
+     "end": 6.94
     },
     {
-     "w": "suficiente.",
-     "start": 16.68,
-     "end": 17.19
+     "w": "ha",
+     "start": 6.94,
+     "end": 7.06
+    },
+    {
+     "w": "explicado?",
+     "start": 7.06,
+     "end": 7.63
     }
    ]
   },
   {
-   "text": "Según Experian, en 2026 el fraude a través de agentes de IA es el riesgo número uno.",
-   "start": 17.67,
-   "end": 23.85,
+   "text": "Se llama energía reactiva.",
+   "start": 8.01,
+   "end": 9.86,
    "words": [
     {
-     "w": "Según",
-     "start": 17.67,
-     "end": 18.04
+     "w": "Se",
+     "start": 8.01,
+     "end": 8.22
     },
     {
-     "w": "Experian,",
-     "start": 18.04,
-     "end": 18.75
+     "w": "llama",
+     "start": 8.22,
+     "end": 8.59
     },
     {
-     "w": "en",
-     "start": 18.75,
-     "end": 18.9
+     "w": "energía",
+     "start": 8.59,
+     "end": 9.16
     },
     {
-     "w": "2026",
-     "start": 18.9,
-     "end": 20.04,
-     "syl": [
-      [
-       18.9,
-       19.1
-      ],
-      [
-       19.1,
-       19.32
-      ],
-      [
-       19.32,
-       20.04
-      ]
-     ]
-    },
-    {
-     "w": "el",
-     "start": 20.04,
-     "end": 20.21
-    },
-    {
-     "w": "fraude",
-     "start": 20.21,
-     "end": 20.66
-    },
-    {
-     "w": "a",
-     "start": 20.66,
-     "end": 20.72
-    },
-    {
-     "w": "través",
-     "start": 20.72,
-     "end": 21.08
-    },
-    {
-     "w": "de",
-     "start": 21.08,
-     "end": 21.24
-    },
-    {
-     "w": "agentes",
-     "start": 21.24,
-     "end": 21.62
-    },
-    {
-     "w": "de",
-     "start": 21.62,
-     "end": 21.78
-    },
-    {
-     "w": "IA",
-     "start": 21.78,
-     "end": 22.17,
-     "syl": [
-      [
-       21.78,
-       21.98
-      ],
-      [
-       21.98,
-       22.17
-      ]
-     ]
-    },
-    {
-     "w": "es",
-     "start": 22.17,
-     "end": 22.32
-    },
-    {
-     "w": "el",
-     "start": 22.32,
-     "end": 22.54
-    },
-    {
-     "w": "riesgo",
-     "start": 22.54,
-     "end": 23.08
-    },
-    {
-     "w": "número",
-     "start": 23.08,
-     "end": 23.64
-    },
-    {
-     "w": "uno.",
-     "start": 23.64,
-     "end": 23.85
+     "w": "reactiva.",
+     "start": 9.16,
+     "end": 9.86
     }
    ]
   },
   {
-   "text": "Los deepfakes son el número dos.",
-   "start": 24.13,
-   "end": 26.13,
+   "text": "La generan los motores, los compresores y los hornos de su planta.",
+   "start": 10.14,
+   "end": 13.78,
    "words": [
     {
-     "w": "Los",
-     "start": 24.13,
-     "end": 24.34
+     "w": "La",
+     "start": 10.14,
+     "end": 10.3
     },
     {
-     "w": "deepfakes",
-     "start": 24.34,
-     "end": 25.01,
-     "syl": [
-      [
-       24.34,
-       24.51
-      ],
-      [
-       24.62,
-       25.01
-      ]
-     ]
-    },
-    {
-     "w": "son",
-     "start": 25.01,
-     "end": 25.3
-    },
-    {
-     "w": "el",
-     "start": 25.3,
-     "end": 25.44
-    },
-    {
-     "w": "número",
-     "start": 25.44,
-     "end": 25.8
-    },
-    {
-     "w": "dos.",
-     "start": 25.8,
-     "end": 26.13
-    }
-   ]
-  },
-  {
-   "text": "Y grandes comercios como Amazon ya están bloqueando a los agentes de terceros.",
-   "start": 26.32,
-   "end": 30.22,
-   "words": [
-    {
-     "w": "Y",
-     "start": 26.32,
-     "end": 26.48
-    },
-    {
-     "w": "grandes",
-     "start": 26.48,
-     "end": 26.9
-    },
-    {
-     "w": "comercios",
-     "start": 26.9,
-     "end": 27.38
-    },
-    {
-     "w": "como",
-     "start": 27.38,
-     "end": 27.72
-    },
-    {
-     "w": "Amazon",
-     "start": 27.72,
-     "end": 28.18
-    },
-    {
-     "w": "ya",
-     "start": 28.18,
-     "end": 28.38
-    },
-    {
-     "w": "están",
-     "start": 28.38,
-     "end": 28.64
-    },
-    {
-     "w": "bloqueando",
-     "start": 28.64,
-     "end": 29.12
-    },
-    {
-     "w": "a",
-     "start": 29.12,
-     "end": 29.2
+     "w": "generan",
+     "start": 10.3,
+     "end": 10.68
     },
     {
      "w": "los",
-     "start": 29.2,
-     "end": 29.36
+     "start": 10.68,
+     "end": 10.84
     },
     {
-     "w": "agentes",
-     "start": 29.36,
-     "end": 29.76
+     "w": "motores,",
+     "start": 10.84,
+     "end": 11.49
     },
     {
-     "w": "de",
-     "start": 29.76,
-     "end": 29.88
+     "w": "los",
+     "start": 11.49,
+     "end": 11.68
     },
     {
-     "w": "terceros.",
-     "start": 29.88,
-     "end": 30.22
-    }
-   ]
-  },
-  {
-   "text": "El reto pasa de autenticar a gobernar la delegación.",
-   "start": 30.8,
-   "end": 34.14,
-   "words": [
-    {
-     "w": "El",
-     "start": 30.8,
-     "end": 31.0
-    },
-    {
-     "w": "reto",
-     "start": 31.0,
-     "end": 31.3
-    },
-    {
-     "w": "pasa",
-     "start": 31.3,
-     "end": 31.6
-    },
-    {
-     "w": "de",
-     "start": 31.6,
-     "end": 31.72
-    },
-    {
-     "w": "autenticar",
-     "start": 31.72,
-     "end": 32.45
-    },
-    {
-     "w": "a",
-     "start": 32.56,
-     "end": 32.74
-    },
-    {
-     "w": "gobernar",
-     "start": 32.74,
-     "end": 33.18
-    },
-    {
-     "w": "la",
-     "start": 33.18,
-     "end": 33.34
-    },
-    {
-     "w": "delegación.",
-     "start": 33.34,
-     "end": 34.14
-    }
-   ]
-  },
-  {
-   "text": "Eso quiere decir definir qué puede hacer el agente: hasta qué monto, en qué comercios, en qué horarios y cuándo debe escalarle la decisión a la persona.",
-   "start": 34.47,
-   "end": 43.78,
-   "words": [
-    {
-     "w": "Eso",
-     "start": 34.47,
-     "end": 34.7
-    },
-    {
-     "w": "quiere",
-     "start": 34.7,
-     "end": 34.96
-    },
-    {
-     "w": "decir",
-     "start": 34.96,
-     "end": 35.34
-    },
-    {
-     "w": "definir",
-     "start": 35.34,
-     "end": 35.82
-    },
-    {
-     "w": "qué",
-     "start": 35.98,
-     "end": 36.14
-    },
-    {
-     "w": "puede",
-     "start": 36.14,
-     "end": 36.46
-    },
-    {
-     "w": "hacer",
-     "start": 36.46,
-     "end": 36.72
-    },
-    {
-     "w": "el",
-     "start": 36.72,
-     "end": 36.86
-    },
-    {
-     "w": "agente:",
-     "start": 36.86,
-     "end": 37.16
-    },
-    {
-     "w": "hasta",
-     "start": 37.55,
-     "end": 37.9
-    },
-    {
-     "w": "qué",
-     "start": 37.9,
-     "end": 38.12
-    },
-    {
-     "w": "monto,",
-     "start": 38.12,
-     "end": 38.6
-    },
-    {
-     "w": "en",
-     "start": 38.7,
-     "end": 38.92
-    },
-    {
-     "w": "qué",
-     "start": 38.92,
-     "end": 39.11
-    },
-    {
-     "w": "comercios,",
-     "start": 39.11,
-     "end": 39.77
-    },
-    {
-     "w": "en",
-     "start": 39.87,
-     "end": 40.1
-    },
-    {
-     "w": "qué",
-     "start": 40.1,
-     "end": 40.32
-    },
-    {
-     "w": "horarios",
-     "start": 40.32,
-     "end": 40.77
+     "w": "compresores",
+     "start": 11.68,
+     "end": 12.44
     },
     {
      "w": "y",
-     "start": 41.04,
-     "end": 41.13
+     "start": 12.44,
+     "end": 12.56
     },
     {
-     "w": "cuándo",
-     "start": 41.24,
-     "end": 41.68
+     "w": "los",
+     "start": 12.56,
+     "end": 12.8
     },
     {
-     "w": "debe",
-     "start": 41.68,
-     "end": 41.9
-    },
-    {
-     "w": "escalarle",
-     "start": 41.9,
-     "end": 42.46
-    },
-    {
-     "w": "la",
-     "start": 42.46,
-     "end": 42.6
-    },
-    {
-     "w": "decisión",
-     "start": 42.6,
-     "end": 43.12
-    },
-    {
-     "w": "a",
-     "start": 43.12,
-     "end": 43.2
-    },
-    {
-     "w": "la",
-     "start": 43.2,
-     "end": 43.3
-    },
-    {
-     "w": "persona.",
-     "start": 43.3,
-     "end": 43.78
-    }
-   ]
-  },
-  {
-   "text": "Y cada acción tiene que quedar registrada: qué pidió el usuario, qué interpretó el agente y qué ejecutó al final.",
-   "start": 44.02,
-   "end": 51.02,
-   "words": [
-    {
-     "w": "Y",
-     "start": 44.02,
-     "end": 44.11
-    },
-    {
-     "w": "cada",
-     "start": 44.24,
-     "end": 44.54
-    },
-    {
-     "w": "acción",
-     "start": 44.54,
-     "end": 45.08
-    },
-    {
-     "w": "tiene",
-     "start": 45.08,
-     "end": 45.4
-    },
-    {
-     "w": "que",
-     "start": 45.4,
-     "end": 45.54
-    },
-    {
-     "w": "quedar",
-     "start": 45.54,
-     "end": 45.9
-    },
-    {
-     "w": "registrada:",
-     "start": 45.9,
-     "end": 46.5
-    },
-    {
-     "w": "qué",
-     "start": 46.8,
-     "end": 47.0
-    },
-    {
-     "w": "pidió",
-     "start": 47.0,
-     "end": 47.26
-    },
-    {
-     "w": "el",
-     "start": 47.26,
-     "end": 47.4
-    },
-    {
-     "w": "usuario,",
-     "start": 47.4,
-     "end": 47.93
-    },
-    {
-     "w": "qué",
-     "start": 48.16,
-     "end": 48.28
-    },
-    {
-     "w": "interpretó",
-     "start": 48.28,
-     "end": 48.86
-    },
-    {
-     "w": "el",
-     "start": 48.86,
-     "end": 49.0
-    },
-    {
-     "w": "agente",
-     "start": 49.0,
-     "end": 49.58
-    },
-    {
-     "w": "y",
-     "start": 49.58,
-     "end": 49.6
-    },
-    {
-     "w": "qué",
-     "start": 49.84,
-     "end": 50.06
-    },
-    {
-     "w": "ejecutó",
-     "start": 50.06,
-     "end": 50.56
-    },
-    {
-     "w": "al",
-     "start": 50.56,
-     "end": 50.66
-    },
-    {
-     "w": "final.",
-     "start": 50.66,
-     "end": 51.02
-    }
-   ]
-  },
-  {
-   "text": "Para bancos y comercios hay dos extremos que evitar: bloquear toda la automatización o permitirla sin control.",
-   "start": 51.4,
-   "end": 57.92,
-   "words": [
-    {
-     "w": "Para",
-     "start": 51.4,
-     "end": 51.68
-    },
-    {
-     "w": "bancos",
-     "start": 51.68,
-     "end": 52.02
-    },
-    {
-     "w": "y",
-     "start": 52.02,
-     "end": 52.1
-    },
-    {
-     "w": "comercios",
-     "start": 52.1,
-     "end": 52.69
-    },
-    {
-     "w": "hay",
-     "start": 52.69,
-     "end": 52.92
-    },
-    {
-     "w": "dos",
-     "start": 52.92,
-     "end": 53.22
-    },
-    {
-     "w": "extremos",
-     "start": 53.22,
-     "end": 53.68
-    },
-    {
-     "w": "que",
-     "start": 53.68,
-     "end": 53.82
-    },
-    {
-     "w": "evitar:",
-     "start": 53.82,
-     "end": 54.15
-    },
-    {
-     "w": "bloquear",
-     "start": 54.47,
-     "end": 54.99
-    },
-    {
-     "w": "toda",
-     "start": 55.14,
-     "end": 55.34
-    },
-    {
-     "w": "la",
-     "start": 55.34,
-     "end": 55.48
-    },
-    {
-     "w": "automatización",
-     "start": 55.48,
-     "end": 56.46
-    },
-    {
-     "w": "o",
-     "start": 56.61,
-     "end": 56.72
-    },
-    {
-     "w": "permitirla",
-     "start": 56.72,
-     "end": 57.36
-    },
-    {
-     "w": "sin",
-     "start": 57.36,
-     "end": 57.52
-    },
-    {
-     "w": "control.",
-     "start": 57.52,
-     "end": 57.92
-    }
-   ]
-  },
-  {
-   "text": "Lo que se necesita son permisos granulares según el nivel de riesgo, y no listas binarias de \"humano o bot\".",
-   "start": 58.3,
-   "end": 64.9,
-   "words": [
-    {
-     "w": "Lo",
-     "start": 58.3,
-     "end": 58.44
-    },
-    {
-     "w": "que",
-     "start": 58.44,
-     "end": 58.56
-    },
-    {
-     "w": "se",
-     "start": 58.56,
-     "end": 58.68
-    },
-    {
-     "w": "necesita",
-     "start": 58.68,
-     "end": 59.28
-    },
-    {
-     "w": "son",
-     "start": 59.28,
-     "end": 59.44
-    },
-    {
-     "w": "permisos",
-     "start": 59.44,
-     "end": 60.0
-    },
-    {
-     "w": "granulares",
-     "start": 60.0,
-     "end": 60.78
-    },
-    {
-     "w": "según",
-     "start": 60.78,
-     "end": 61.2
-    },
-    {
-     "w": "el",
-     "start": 61.2,
-     "end": 61.3
-    },
-    {
-     "w": "nivel",
-     "start": 61.3,
-     "end": 61.6
+     "w": "hornos",
+     "start": 12.8,
+     "end": 13.12
     },
     {
      "w": "de",
-     "start": 61.6,
-     "end": 61.76
-    },
-    {
-     "w": "riesgo,",
-     "start": 61.76,
-     "end": 62.15
-    },
-    {
-     "w": "y",
-     "start": 62.42,
-     "end": 62.58
-    },
-    {
-     "w": "no",
-     "start": 62.58,
-     "end": 62.78
-    },
-    {
-     "w": "listas",
-     "start": 62.78,
-     "end": 63.14
-    },
-    {
-     "w": "binarias",
-     "start": 63.14,
-     "end": 63.66
-    },
-    {
-     "w": "de",
-     "start": 63.66,
-     "end": 63.94
-    },
-    {
-     "w": "\"humano",
-     "start": 63.94,
-     "end": 64.47
-    },
-    {
-     "w": "o",
-     "start": 64.57,
-     "end": 64.72
-    },
-    {
-     "w": "bot\".",
-     "start": 64.72,
-     "end": 64.9
-    }
-   ]
-  },
-  {
-   "text": "El agente confiable no será el que demuestre su identidad una sola vez.",
-   "start": 65.34,
-   "end": 69.26,
-   "words": [
-    {
-     "w": "El",
-     "start": 65.34,
-     "end": 65.48
-    },
-    {
-     "w": "agente",
-     "start": 65.48,
-     "end": 65.86
-    },
-    {
-     "w": "confiable",
-     "start": 65.86,
-     "end": 66.58
-    },
-    {
-     "w": "no",
-     "start": 66.58,
-     "end": 66.76
-    },
-    {
-     "w": "será",
-     "start": 66.76,
-     "end": 66.94
-    },
-    {
-     "w": "el",
-     "start": 66.94,
-     "end": 67.06
-    },
-    {
-     "w": "que",
-     "start": 67.06,
-     "end": 67.28
-    },
-    {
-     "w": "demuestre",
-     "start": 67.28,
-     "end": 67.68
+     "start": 13.12,
+     "end": 13.24
     },
     {
      "w": "su",
-     "start": 67.68,
-     "end": 67.76
+     "start": 13.24,
+     "end": 13.36
     },
     {
-     "w": "identidad",
-     "start": 67.76,
-     "end": 68.42
-    },
-    {
-     "w": "una",
-     "start": 68.42,
-     "end": 68.72
-    },
-    {
-     "w": "sola",
-     "start": 68.72,
-     "end": 68.98
-    },
-    {
-     "w": "vez.",
-     "start": 68.98,
-     "end": 69.26
+     "w": "planta.",
+     "start": 13.36,
+     "end": 13.78
     }
    ]
   },
   {
-   "text": "Será el que pueda probar, en cada acción, que actúa con un mandato vigente, limitado y revocable.",
-   "start": 69.45,
-   "end": 75.76,
+   "text": "No hace trabajo útil, pero se paga.",
+   "start": 14.06,
+   "end": 16.32,
    "words": [
     {
-     "w": "Será",
-     "start": 69.45,
-     "end": 69.66
+     "w": "No",
+     "start": 14.06,
+     "end": 14.34
     },
     {
-     "w": "el",
-     "start": 69.66,
-     "end": 69.8
+     "w": "hace",
+     "start": 14.34,
+     "end": 14.56
     },
     {
-     "w": "que",
-     "start": 69.8,
-     "end": 69.96
+     "w": "trabajo",
+     "start": 14.56,
+     "end": 15.1
     },
     {
-     "w": "pueda",
-     "start": 69.96,
-     "end": 70.26
+     "w": "útil,",
+     "start": 15.1,
+     "end": 15.37
     },
     {
-     "w": "probar,",
-     "start": 70.26,
-     "end": 70.64
+     "w": "pero",
+     "start": 15.5,
+     "end": 15.78
     },
     {
-     "w": "en",
-     "start": 70.84,
-     "end": 71.02
+     "w": "se",
+     "start": 15.78,
+     "end": 15.94
+    },
+    {
+     "w": "paga.",
+     "start": 15.94,
+     "end": 16.32
+    }
+   ]
+  },
+  {
+   "text": "Desde la resolución CREG cero quince de dos mil dieciocho, cada hora en que la reactiva pasa del cincuenta por ciento de la energía activa, ese exceso se cobra.",
+   "start": 16.65,
+   "end": 25.9,
+   "words": [
+    {
+     "w": "Desde",
+     "start": 16.65,
+     "end": 16.92
+    },
+    {
+     "w": "la",
+     "start": 16.92,
+     "end": 17.04
+    },
+    {
+     "w": "resolución",
+     "start": 17.04,
+     "end": 17.72
+    },
+    {
+     "w": "CREG",
+     "start": 17.72,
+     "end": 18.08
+    },
+    {
+     "w": "cero",
+     "start": 18.08,
+     "end": 18.4
+    },
+    {
+     "w": "quince",
+     "start": 18.4,
+     "end": 18.8
+    },
+    {
+     "w": "de",
+     "start": 18.8,
+     "end": 18.92
+    },
+    {
+     "w": "dos",
+     "start": 18.92,
+     "end": 19.1
+    },
+    {
+     "w": "mil",
+     "start": 19.1,
+     "end": 19.24
+    },
+    {
+     "w": "dieciocho,",
+     "start": 19.24,
+     "end": 19.85
     },
     {
      "w": "cada",
-     "start": 71.12,
-     "end": 71.44
+     "start": 20.04,
+     "end": 20.36
     },
     {
-     "w": "acción,",
-     "start": 71.44,
-     "end": 71.91
+     "w": "hora",
+     "start": 20.36,
+     "end": 20.6
+    },
+    {
+     "w": "en",
+     "start": 20.6,
+     "end": 20.72
     },
     {
      "w": "que",
-     "start": 72.16,
-     "end": 72.32
+     "start": 20.72,
+     "end": 20.84
     },
     {
-     "w": "actúa",
-     "start": 72.32,
-     "end": 72.64
+     "w": "la",
+     "start": 20.84,
+     "end": 21.02
     },
     {
-     "w": "con",
-     "start": 72.64,
-     "end": 72.8
+     "w": "reactiva",
+     "start": 21.02,
+     "end": 21.54
     },
     {
-     "w": "un",
-     "start": 72.8,
-     "end": 72.92
+     "w": "pasa",
+     "start": 21.54,
+     "end": 21.84
     },
     {
-     "w": "mandato",
-     "start": 72.92,
-     "end": 73.38
+     "w": "del",
+     "start": 21.84,
+     "end": 22.0
     },
     {
-     "w": "vigente,",
-     "start": 73.38,
-     "end": 74.08
+     "w": "cincuenta",
+     "start": 22.0,
+     "end": 22.64
     },
     {
-     "w": "limitado",
-     "start": 74.18,
-     "end": 74.97
+     "w": "por",
+     "start": 22.64,
+     "end": 22.84
+    },
+    {
+     "w": "ciento",
+     "start": 22.84,
+     "end": 23.2
+    },
+    {
+     "w": "de",
+     "start": 23.2,
+     "end": 23.32
+    },
+    {
+     "w": "la",
+     "start": 23.32,
+     "end": 23.38
+    },
+    {
+     "w": "energía",
+     "start": 23.38,
+     "end": 23.76
+    },
+    {
+     "w": "activa,",
+     "start": 23.76,
+     "end": 24.22
+    },
+    {
+     "w": "ese",
+     "start": 24.44,
+     "end": 24.78
+    },
+    {
+     "w": "exceso",
+     "start": 24.78,
+     "end": 25.3
+    },
+    {
+     "w": "se",
+     "start": 25.3,
+     "end": 25.51
+    },
+    {
+     "w": "cobra.",
+     "start": 25.51,
+     "end": 25.9
+    }
+   ]
+  },
+  {
+   "text": "Y si se repite, el cobro se puede multiplicar hasta por doce.",
+   "start": 26.19,
+   "end": 30.01,
+   "words": [
+    {
+     "w": "Y",
+     "start": 26.19,
+     "end": 26.28
+    },
+    {
+     "w": "si",
+     "start": 26.28,
+     "end": 26.42
+    },
+    {
+     "w": "se",
+     "start": 26.42,
+     "end": 26.56
+    },
+    {
+     "w": "repite,",
+     "start": 26.56,
+     "end": 27.05
+    },
+    {
+     "w": "el",
+     "start": 27.24,
+     "end": 27.45
+    },
+    {
+     "w": "cobro",
+     "start": 27.45,
+     "end": 27.76
+    },
+    {
+     "w": "se",
+     "start": 27.76,
+     "end": 27.92
+    },
+    {
+     "w": "puede",
+     "start": 27.92,
+     "end": 28.18
+    },
+    {
+     "w": "multiplicar",
+     "start": 28.18,
+     "end": 28.9
+    },
+    {
+     "w": "hasta",
+     "start": 28.9,
+     "end": 29.28
+    },
+    {
+     "w": "por",
+     "start": 29.28,
+     "end": 29.58
+    },
+    {
+     "w": "doce.",
+     "start": 29.58,
+     "end": 30.01
+    }
+   ]
+  },
+  {
+   "text": "Una planta mediana en Cali puede estar pagando más de ocho millones de pesos al mes.",
+   "start": 30.36,
+   "end": 35.06,
+   "words": [
+    {
+     "w": "Una",
+     "start": 30.36,
+     "end": 30.58
+    },
+    {
+     "w": "planta",
+     "start": 30.58,
+     "end": 30.9
+    },
+    {
+     "w": "mediana",
+     "start": 30.9,
+     "end": 31.3
+    },
+    {
+     "w": "en",
+     "start": 31.3,
+     "end": 31.44
+    },
+    {
+     "w": "Cali",
+     "start": 31.44,
+     "end": 31.8
+    },
+    {
+     "w": "puede",
+     "start": 31.8,
+     "end": 32.06
+    },
+    {
+     "w": "estar",
+     "start": 32.06,
+     "end": 32.3
+    },
+    {
+     "w": "pagando",
+     "start": 32.3,
+     "end": 32.74
+    },
+    {
+     "w": "más",
+     "start": 32.74,
+     "end": 32.94
+    },
+    {
+     "w": "de",
+     "start": 32.94,
+     "end": 33.08
+    },
+    {
+     "w": "ocho",
+     "start": 33.18,
+     "end": 33.56
+    },
+    {
+     "w": "millones",
+     "start": 33.56,
+     "end": 34.08
+    },
+    {
+     "w": "de",
+     "start": 34.08,
+     "end": 34.26
+    },
+    {
+     "w": "pesos",
+     "start": 34.26,
+     "end": 34.62
+    },
+    {
+     "w": "al",
+     "start": 34.62,
+     "end": 34.74
+    },
+    {
+     "w": "mes.",
+     "start": 34.74,
+     "end": 35.06
+    }
+   ]
+  },
+  {
+   "text": "Todos los meses.",
+   "start": 35.46,
+   "end": 36.62,
+   "words": [
+    {
+     "w": "Todos",
+     "start": 35.46,
+     "end": 35.92
+    },
+    {
+     "w": "los",
+     "start": 35.92,
+     "end": 36.16
+    },
+    {
+     "w": "meses.",
+     "start": 36.16,
+     "end": 36.62
+    }
+   ]
+  },
+  {
+   "text": "Casi sin saberlo.",
+   "start": 37.05,
+   "end": 38.08,
+   "words": [
+    {
+     "w": "Casi",
+     "start": 37.05,
+     "end": 37.36
+    },
+    {
+     "w": "sin",
+     "start": 37.36,
+     "end": 37.52
+    },
+    {
+     "w": "saberlo.",
+     "start": 37.52,
+     "end": 38.08
+    }
+   ]
+  },
+  {
+   "text": "Somos FactorUno.",
+   "start": 38.49,
+   "end": 39.87,
+   "words": [
+    {
+     "w": "Somos",
+     "start": 38.49,
+     "end": 39.08
+    },
+    {
+     "w": "FactorUno.",
+     "start": 39.08,
+     "end": 39.87,
+     "syl": [
+      [
+       39.08,
+       39.58
+      ],
+      [
+       39.58,
+       39.87
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Encontramos ese cobro y lo eliminamos.",
+   "start": 40.09,
+   "end": 42.44,
+   "words": [
+    {
+     "w": "Encontramos",
+     "start": 40.09,
+     "end": 40.8
+    },
+    {
+     "w": "ese",
+     "start": 40.8,
+     "end": 41.02
+    },
+    {
+     "w": "cobro",
+     "start": 41.02,
+     "end": 41.45
     },
     {
      "w": "y",
-     "start": 74.97,
-     "end": 75.14
+     "start": 41.45,
+     "end": 41.6
     },
     {
-     "w": "revocable.",
-     "start": 75.14,
+     "w": "lo",
+     "start": 41.6,
+     "end": 41.7
+    },
+    {
+     "w": "eliminamos.",
+     "start": 41.7,
+     "end": 42.44
+    }
+   ]
+  },
+  {
+   "text": "Usted sube sus últimas cinco facturas y en minutos sabe cuánto paga y cuánto ahorraría.",
+   "start": 42.77,
+   "end": 47.97,
+   "words": [
+    {
+     "w": "Usted",
+     "start": 42.77,
+     "end": 43.14
+    },
+    {
+     "w": "sube",
+     "start": 43.14,
+     "end": 43.4
+    },
+    {
+     "w": "sus",
+     "start": 43.4,
+     "end": 43.64
+    },
+    {
+     "w": "últimas",
+     "start": 43.64,
+     "end": 44.04
+    },
+    {
+     "w": "cinco",
+     "start": 44.04,
+     "end": 44.38
+    },
+    {
+     "w": "facturas",
+     "start": 44.38,
+     "end": 44.92
+    },
+    {
+     "w": "y",
+     "start": 44.92,
+     "end": 44.96
+    },
+    {
+     "w": "en",
+     "start": 45.1,
+     "end": 45.32
+    },
+    {
+     "w": "minutos",
+     "start": 45.32,
+     "end": 45.74
+    },
+    {
+     "w": "sabe",
+     "start": 45.74,
+     "end": 46.1
+    },
+    {
+     "w": "cuánto",
+     "start": 46.1,
+     "end": 46.5
+    },
+    {
+     "w": "paga",
+     "start": 46.5,
+     "end": 46.92
+    },
+    {
+     "w": "y",
+     "start": 46.92,
+     "end": 47.08
+    },
+    {
+     "w": "cuánto",
+     "start": 47.08,
+     "end": 47.4
+    },
+    {
+     "w": "ahorraría.",
+     "start": 47.4,
+     "end": 47.97
+    }
+   ]
+  },
+  {
+   "text": "Si le conviene, un ingeniero visita su planta e instalamos el banco de condensadores exacto.",
+   "start": 48.23,
+   "end": 53.62,
+   "words": [
+    {
+     "w": "Si",
+     "start": 48.23,
+     "end": 48.4
+    },
+    {
+     "w": "le",
+     "start": 48.4,
+     "end": 48.5
+    },
+    {
+     "w": "conviene,",
+     "start": 48.5,
+     "end": 48.97
+    },
+    {
+     "w": "un",
+     "start": 49.17,
+     "end": 49.3
+    },
+    {
+     "w": "ingeniero",
+     "start": 49.3,
+     "end": 49.82
+    },
+    {
+     "w": "visita",
+     "start": 49.82,
+     "end": 50.22
+    },
+    {
+     "w": "su",
+     "start": 50.22,
+     "end": 50.37
+    },
+    {
+     "w": "planta",
+     "start": 50.37,
+     "end": 50.82
+    },
+    {
+     "w": "e",
+     "start": 50.82,
+     "end": 50.92
+    },
+    {
+     "w": "instalamos",
+     "start": 50.92,
+     "end": 51.54
+    },
+    {
+     "w": "el",
+     "start": 51.54,
+     "end": 51.7
+    },
+    {
+     "w": "banco",
+     "start": 51.7,
+     "end": 52.02
+    },
+    {
+     "w": "de",
+     "start": 52.02,
+     "end": 52.14
+    },
+    {
+     "w": "condensadores",
+     "start": 52.14,
+     "end": 52.95
+    },
+    {
+     "w": "exacto.",
+     "start": 52.95,
+     "end": 53.62
+    }
+   ]
+  },
+  {
+   "text": "Sin inversión inicial: el equipo se paga con el mismo ahorro.",
+   "start": 53.85,
+   "end": 57.54,
+   "words": [
+    {
+     "w": "Sin",
+     "start": 53.85,
+     "end": 54.18
+    },
+    {
+     "w": "inversión",
+     "start": 54.18,
+     "end": 54.66
+    },
+    {
+     "w": "inicial:",
+     "start": 54.66,
+     "end": 55.2
+    },
+    {
+     "w": "el",
+     "start": 55.42,
+     "end": 55.58
+    },
+    {
+     "w": "equipo",
+     "start": 55.58,
+     "end": 55.94
+    },
+    {
+     "w": "se",
+     "start": 55.94,
+     "end": 56.08
+    },
+    {
+     "w": "paga",
+     "start": 56.08,
+     "end": 56.4
+    },
+    {
+     "w": "con",
+     "start": 56.4,
+     "end": 56.6
+    },
+    {
+     "w": "el",
+     "start": 56.6,
+     "end": 56.78
+    },
+    {
+     "w": "mismo",
+     "start": 56.78,
+     "end": 57.14
+    },
+    {
+     "w": "ahorro.",
+     "start": 57.14,
+     "end": 57.54
+    }
+   ]
+  },
+  {
+   "text": "Mientras lo paga, su empresa ya se queda con una parte de ese ahorro.",
+   "start": 57.82,
+   "end": 61.57,
+   "words": [
+    {
+     "w": "Mientras",
+     "start": 57.82,
+     "end": 58.18
+    },
+    {
+     "w": "lo",
+     "start": 58.18,
+     "end": 58.3
+    },
+    {
+     "w": "paga,",
+     "start": 58.3,
+     "end": 58.64
+    },
+    {
+     "w": "su",
+     "start": 58.8,
+     "end": 58.94
+    },
+    {
+     "w": "empresa",
+     "start": 58.94,
+     "end": 59.52
+    },
+    {
+     "w": "ya",
+     "start": 59.52,
+     "end": 59.64
+    },
+    {
+     "w": "se",
+     "start": 59.64,
+     "end": 59.78
+    },
+    {
+     "w": "queda",
+     "start": 59.78,
+     "end": 60.08
+    },
+    {
+     "w": "con",
+     "start": 60.08,
+     "end": 60.26
+    },
+    {
+     "w": "una",
+     "start": 60.26,
+     "end": 60.46
+    },
+    {
+     "w": "parte",
+     "start": 60.46,
+     "end": 60.84
+    },
+    {
+     "w": "de",
+     "start": 60.84,
+     "end": 61.0
+    },
+    {
+     "w": "ese",
+     "start": 61.0,
+     "end": 61.14
+    },
+    {
+     "w": "ahorro.",
+     "start": 61.14,
+     "end": 61.57
+    }
+   ]
+  },
+  {
+   "text": "Y el banco es suyo desde el primer día.",
+   "start": 61.8,
+   "end": 64.03,
+   "words": [
+    {
+     "w": "Y",
+     "start": 61.8,
+     "end": 61.92
+    },
+    {
+     "w": "el",
+     "start": 61.92,
+     "end": 62.04
+    },
+    {
+     "w": "banco",
+     "start": 62.04,
+     "end": 62.32
+    },
+    {
+     "w": "es",
+     "start": 62.32,
+     "end": 62.46
+    },
+    {
+     "w": "suyo",
+     "start": 62.46,
+     "end": 62.84
+    },
+    {
+     "w": "desde",
+     "start": 62.84,
+     "end": 63.18
+    },
+    {
+     "w": "el",
+     "start": 63.18,
+     "end": 63.26
+    },
+    {
+     "w": "primer",
+     "start": 63.26,
+     "end": 63.74
+    },
+    {
+     "w": "día.",
+     "start": 63.74,
+     "end": 64.03
+    }
+   ]
+  },
+  {
+   "text": "Después vigilamos su factor de potencia hora a hora y le avisamos antes de que el cobro vuelva.",
+   "start": 64.34,
+   "end": 69.85,
+   "words": [
+    {
+     "w": "Después",
+     "start": 64.34,
+     "end": 64.95
+    },
+    {
+     "w": "vigilamos",
+     "start": 64.95,
+     "end": 65.48
+    },
+    {
+     "w": "su",
+     "start": 65.48,
+     "end": 65.62
+    },
+    {
+     "w": "factor",
+     "start": 65.62,
+     "end": 66.0
+    },
+    {
+     "w": "de",
+     "start": 66.0,
+     "end": 66.1
+    },
+    {
+     "w": "potencia",
+     "start": 66.1,
+     "end": 66.67
+    },
+    {
+     "w": "hora",
+     "start": 66.78,
+     "end": 67.08
+    },
+    {
+     "w": "a",
+     "start": 67.08,
+     "end": 67.14
+    },
+    {
+     "w": "hora",
+     "start": 67.14,
+     "end": 67.51
+    },
+    {
+     "w": "y",
+     "start": 67.66,
+     "end": 67.76
+    },
+    {
+     "w": "le",
+     "start": 67.76,
+     "end": 67.84
+    },
+    {
+     "w": "avisamos",
+     "start": 67.84,
+     "end": 68.38
+    },
+    {
+     "w": "antes",
+     "start": 68.38,
+     "end": 68.74
+    },
+    {
+     "w": "de",
+     "start": 68.74,
+     "end": 68.88
+    },
+    {
+     "w": "que",
+     "start": 68.88,
+     "end": 68.98
+    },
+    {
+     "w": "el",
+     "start": 68.98,
+     "end": 69.13
+    },
+    {
+     "w": "cobro",
+     "start": 69.13,
+     "end": 69.5
+    },
+    {
+     "w": "vuelva.",
+     "start": 69.5,
+     "end": 69.85
+    }
+   ]
+  },
+  {
+   "text": "Si vuelve por una falla nuestra, lo pagamos nosotros.",
+   "start": 70.14,
+   "end": 73.24,
+   "words": [
+    {
+     "w": "Si",
+     "start": 70.14,
+     "end": 70.4
+    },
+    {
+     "w": "vuelve",
+     "start": 70.4,
+     "end": 70.72
+    },
+    {
+     "w": "por",
+     "start": 70.72,
+     "end": 70.88
+    },
+    {
+     "w": "una",
+     "start": 70.88,
+     "end": 71.06
+    },
+    {
+     "w": "falla",
+     "start": 71.06,
+     "end": 71.3
+    },
+    {
+     "w": "nuestra,",
+     "start": 71.3,
+     "end": 71.77
+    },
+    {
+     "w": "lo",
+     "start": 71.89,
+     "end": 72.12
+    },
+    {
+     "w": "pagamos",
+     "start": 72.12,
+     "end": 72.62
+    },
+    {
+     "w": "nosotros.",
+     "start": 72.62,
+     "end": 73.24
+    }
+   ]
+  },
+  {
+   "text": "FactorUno.",
+   "start": 73.54,
+   "end": 74.42,
+   "words": [
+    {
+     "w": "FactorUno.",
+     "start": 73.54,
+     "end": 74.42,
+     "syl": [
+      [
+       73.54,
+       74.1
+      ],
+      [
+       74.1,
+       74.42
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Lo que medimos es lo que usted deja de pagar.",
+   "start": 74.65,
+   "end": 77.22,
+   "words": [
+    {
+     "w": "Lo",
+     "start": 74.65,
+     "end": 74.8
+    },
+    {
+     "w": "que",
+     "start": 74.8,
+     "end": 74.94
+    },
+    {
+     "w": "medimos",
+     "start": 74.94,
+     "end": 75.47
+    },
+    {
+     "w": "es",
+     "start": 75.47,
+     "end": 75.64
+    },
+    {
+     "w": "lo",
+     "start": 75.64,
      "end": 75.76
+    },
+    {
+     "w": "que",
+     "start": 75.76,
+     "end": 75.96
+    },
+    {
+     "w": "usted",
+     "start": 75.96,
+     "end": 76.34
+    },
+    {
+     "w": "deja",
+     "start": 76.34,
+     "end": 76.68
+    },
+    {
+     "w": "de",
+     "start": 76.68,
+     "end": 76.82
+    },
+    {
+     "w": "pagar.",
+     "start": 76.82,
+     "end": 77.22
+    }
+   ]
+  },
+  {
+   "text": "¿Cuánto está perdiendo su empresa?",
+   "start": 77.5,
+   "end": 79.06,
+   "words": [
+    {
+     "w": "¿Cuánto",
+     "start": 77.5,
+     "end": 77.82
+    },
+    {
+     "w": "está",
+     "start": 77.82,
+     "end": 77.98
+    },
+    {
+     "w": "perdiendo",
+     "start": 77.98,
+     "end": 78.48
+    },
+    {
+     "w": "su",
+     "start": 78.48,
+     "end": 78.56
+    },
+    {
+     "w": "empresa?",
+     "start": 78.56,
+     "end": 79.06
+    }
+   ]
+  },
+  {
+   "text": "Haga hoy su diagnóstico gratis.",
+   "start": 79.39,
+   "end": 81.3,
+   "words": [
+    {
+     "w": "Haga",
+     "start": 79.39,
+     "end": 79.72
+    },
+    {
+     "w": "hoy",
+     "start": 79.72,
+     "end": 79.94
+    },
+    {
+     "w": "su",
+     "start": 79.94,
+     "end": 80.12
+    },
+    {
+     "w": "diagnóstico",
+     "start": 80.12,
+     "end": 80.76
+    },
+    {
+     "w": "gratis.",
+     "start": 80.76,
+     "end": 81.3
     }
    ]
   }
