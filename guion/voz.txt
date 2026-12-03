@@ -1,47 +1,37 @@
 # 👉 AQUÍ SE REEMPLAZA ESTE CONTENIDO
-# Video: FactorUno — El cobro que nadie le explicó (Equipo 3 · Tanque de Pensamiento en Energía, Icesi 2026)
+# Video: Así funciona Lumbre (video demo)
 #
 # Este archivo es la fuente de verdad del texto hablado.
 # - Una frase por línea, escrita EXACTAMENTE como la dice la voz.
 # - "## nombre" empieza una escena nueva (sirve para los tiempos provisionales y para leerlo fácil).
 # - Las líneas que empiezan con "#" y las vacías se ignoran; las etiquetas <break .../> también.
 
-## factura
-¿Sabía que su factura de energía puede traer un cobro que nadie le ha explicado?
+## problema
+En comunidades como Arusí, en el Chocó, la electricidad llega apenas unas horas durante la noche.
+Pero la vida no puede ponerse en pausa.
 
-## reactiva
-Se llama energía reactiva.
-La generan los motores, los compresores y los hornos de su planta.
-No hace trabajo útil, pero se paga.
+## presentacion
+Por eso nace Lumbre.
 
-## norma
-Desde la resolución CREG cero quince de dos mil dieciocho, cada hora en que la reactiva pasa del cincuenta por ciento de la energía activa, ese exceso se cobra.
-Y si se repite, el cobro se puede multiplicar hasta por doce.
+## generacion
+Nuestras estaciones comunitarias capturan y almacenan energía solar para recargar baterías portátiles.
 
-## cifra
-Una planta mediana en Cali puede estar pagando más de ocho millones de pesos al mes.
-Todos los meses.
-Casi sin saberlo.
+## recoger
+Cada mañana, las familias recogen una batería cargada por solo dos mil pesos, a través de un custodio de su propia comunidad.
 
-## diagnostico
-Somos FactorUno.
-Encontramos ese cobro y lo eliminamos.
-Usted sube sus últimas cinco facturas y en minutos sabe cuánto paga y cuánto ahorraría.
+## hogar
+Durante el día, pueden cargar sus celulares, encender luces, utilizar radios e incluso alimentar computadores portátiles compatibles.
 
-## instalacion
-Si le conviene, un ingeniero visita su planta e instalamos el banco de condensadores exacto.
-Sin inversión inicial: el equipo se paga con el mismo ahorro.
+## devolucion
+En la noche, cuando regresa la electricidad, devuelven la batería a la estación, donde se recarga con la energía solar almacenada durante el día.
 
-## ahorro
-Mientras lo paga, su empresa ya se queda con una parte de ese ahorro.
-Y el banco es suyo desde el primer día.
+## ciclo
+Y así, el ciclo vuelve a comenzar.
 
-## monitoreo
-Después vigilamos su factor de potencia hora a hora y le avisamos antes de que el cobro vuelva.
-Si vuelve por una falla nuestra, lo pagamos nosotros.
+## valor
+Sin comprar paneles.
+Sin grandes inversiones.
 
 ## cierre
-FactorUno.
-Lo que medimos es lo que usted deja de pagar.
-¿Cuánto está perdiendo su empresa?
-Haga hoy su diagnóstico gratis.
+Lumbre.
+Energía que se comparte, oportunidades que se encienden.

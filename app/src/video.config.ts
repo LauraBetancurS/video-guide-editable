@@ -7,8 +7,9 @@
 /**
  * MARCA: 'icesi' = videos de Foresight (carátula "Aprendizaje X · Insight Z", identidad Icesi);
  * 'factoruno' = video del emprendimiento FactorUno (carátulas y estilo de su landing, ver _fu.ts).
+ * 'lumbre' = video de Lumbre: el mismo diseño de FactorUno con su paleta (lima, cian y naranja sobre negro y blanco).
  */
-export const MARCA: 'icesi' | 'factoruno' = 'factoruno';
+export const MARCA: 'icesi' | 'factoruno' | 'lumbre' = 'lumbre';
 
 // 👉 AQUÍ SE REEMPLAZA ESTE CONTENIDO → los números del aprendizaje y del insight, y el título.
 /**
@@ -20,17 +21,19 @@ export const CARATULA = {
   aprendizaje: '',
   insight: '',
   /** Título del video. */
-  titulo: 'El cobro que nadie le explicó',
+  titulo: 'Así funciona Lumbre',
   /** Línea pequeña de arriba: cliente y trimestre, o el proyecto. */
-  cliente: 'Equipo 3 · Tanque de Pensamiento en Energía',
+  cliente: 'Tanque de Pensamiento en Energía',
 };
 
-// 👉 AQUÍ SE REEMPLAZA ESTE CONTENIDO → datos de FactorUno que salen en pantalla.
+// 👉 AQUÍ SE REEMPLAZA ESTE CONTENIDO → datos de la marca que salen en pantalla (FactorUno o Lumbre).
 export const FACTORUNO = {
-  /** Dirección de la web que sale en el cierre. ⚠️ Cámbiala por la real. */
-  web: 'factoruno.co',
+  /** Nombre de la marca (logo de reemplazo mientras no esté el archivo del logo). */
+  nombre: 'Lumbre',
+  /** Dirección de la web que sale en el cierre ('' = no se muestra). */
+  web: '',
   /** Crédito pequeño del cierre. */
-  credito: 'Equipo 3 · Tanque de Pensamiento en Energía · Universidad Icesi, 2026',
+  credito: 'Tanque de Pensamiento en Energía · Universidad Icesi, 2026',
 };
 
 // 👉 AQUÍ SE REEMPLAZA ESTE CONTENIDO → cliente, trimestre, tendencia/aprendizaje e insight.
@@ -57,13 +60,13 @@ export const LOGOS: { file: string; height: number }[] = [
  * `nth` = si ese pedazo aparece en varias frases, cuál usar (0 = la primera, 1 = la segunda…).
  */
 export const SCENES: { file: string; from?: string; nth?: number }[] = [
-  { file: 'f1_factura' },
-  { file: 'f2_reactiva', from: 'Se llama energía reactiva' },
-  { file: 'f3_norma', from: 'Desde la resolución' },
-  { file: 'f4_cifra', from: 'Una planta mediana' },
-  { file: 'f5_diagnostico', from: 'Somos FactorUno' },
-  { file: 'f6_instalacion', from: 'Si le conviene' },
-  { file: 'f7_ahorro', from: 'Mientras lo paga' },
-  { file: 'f8_monitoreo', from: 'Después vigilamos' },
-  { file: 'f9_cierre', from: 'FactorUno.', nth: 1 },
+  { file: 'l1_problema' },
+  { file: 'l2_lumbre', from: 'Por eso nace Lumbre' },
+  { file: 'l3_solar', from: 'Nuestras estaciones comunitarias' },
+  { file: 'l4_recoger', from: 'Cada mañana' },
+  { file: 'l5_hogar', from: 'Durante el día' },
+  { file: 'l6_devolucion', from: 'En la noche, cuando regresa' },
+  { file: 'l7_ciclo', from: 'el ciclo vuelve a comenzar' },
+  { file: 'l8_valor', from: 'Sin comprar paneles' },
+  { file: 'l9_cierre', from: 'Lumbre.', nth: 1 },
 ];

@@ -10,9 +10,9 @@ import { caratulaFU, loadIcesiDark } from './_caratula_fu';
 
 export default class CaratulaFinal extends FuPlate {
   override async load() { await loadIcesiDark(); }
-  override setup() { if (MARCA !== 'factoruno') this.prevBg = C.azul; }
+  override setup() { if (MARCA === 'icesi') this.prevBg = C.azul; }
   draw(c: CanvasRenderingContext2D, t: number, _f: Frame): PostOverrides {
-    if (MARCA === 'factoruno') caratulaFU(c, t, this.ctx.start, this.ctx.end, false);
+    if (MARCA !== 'icesi') caratulaFU(c, t, this.ctx.start, this.ctx.end, false);
     else caratula(c, t, this.ctx.start + 0.25, false);
     return {};
   }

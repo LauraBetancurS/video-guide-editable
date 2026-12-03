@@ -1,7 +1,7 @@
 // CARÁTULA FACTORUNO — inicio: la pantalla de carga de la landing (anillo con arco lima que se llena,
 // porcentaje al centro) con el logo y el título; cierre: fondo hueso, título con la segunda mitad en gris,
 // crédito y logo de Icesi. Los textos salen de CARATULA y FACTORUNO en video.config.ts.
-import { CARATULA, FACTORUNO, LOGOS } from '../video.config';
+import { CARATULA, FACTORUNO, LOGOS, MARCA } from '../video.config';
 import { loadImage, tinted } from './_kit';
 import { F, blurText, clamp, corners, drift, ein, fe, ft, hline, loader, logoFU, rings, rise, rgba, runs, stagger, tag } from './_fu';
 
@@ -38,11 +38,11 @@ export function caratulaFU(c: CanvasRenderingContext2D, t: number, t0: number, t
   c.fillStyle = F.hueso; c.fillRect(0, 0, 1920, 1080);
   rings(c, 1620, 560, t, { alpha: 0.9 * ein(t, t0, 1), col: F.carbon, R: [200, 290, 380, 480, 600] });
   rise(c, t, t0 + 0.05, () => logoFU(c, 96, 96, 60, { dark: true }), { dy: 20 });
-  rise(c, t, t0 + 0.2, () => runs(c, [{ s: `${a} `, col: F.carbon }, { s: b, col: F.grisResalte }], 96, 520 + drift(t, 1, 2), { size: 118, w: 500, ls: -0.045 }));
+  rise(c, t, t0 + 0.2, () => runs(c, [{ s: `${a} `, col: F.carbon }, { s: b, col: MARCA === 'lumbre' ? F.naranja : F.grisResalte }], 96, 520 + drift(t, 1, 2), { size: 118, w: 500, ls: -0.045 }));
   hline(c, 96, 610, 1100, fe((t - t0 - 0.5) / 1.2), F.gris2, 2);
   rise(c, t, t0 + 0.7, () => {
     ft(c, FACTORUNO.credito, 96, 690, { w: 400, size: 36, col: F.grisTexto });
-    tag(c, FACTORUNO.web, 96, 760, { col: F.carbon, size: 26, brackets: false });
+    if (FACTORUNO.web) tag(c, FACTORUNO.web, 96, 760, { col: F.carbon, size: 26, brackets: false });
   });
   if (ICESI) {
     const h = 74, w = (ICESI.width / ICESI.height) * h;

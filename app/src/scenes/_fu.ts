@@ -5,24 +5,32 @@
 //
 // Fuente: si copias los archivos de Satoshi a app/public/fonts/satoshi/ (Satoshi-Regular, -Medium y -Bold,
 // en .woff2, .woff, .otf o .ttf), el video los usa solos. Mientras no estén, usa Geist (muy parecida).
-// Logo: app/public/logos/factoruno/logo.svg (blanco) y logo-oscuro.svg (carbón). Si no están, dibuja el nombre.
+// Logo: app/public/logos/<marca>/logo.svg (blanco) y logo-oscuro.svg (oscuro). Si no están, dibuja el nombre.
 // Fotos: app/public/fotos/banner.jpg (planta / ingeniero con el banco). Si no está, dibuja una planta ilustrada.
 import { Plate, Script, clamp, lerp, loadImage, spoken, tinted } from './_kit';
+import { FACTORUNO, MARCA } from '../video.config';
 
 export { clamp, lerp, spoken };
 
 // ------------------------------------------------------------------ colores
+const LUMBRE = MARCA === 'lumbre';
+/**
+ * Paleta. FactorUno: lima sobre hueso y carbón. Lumbre: el mismo diseño con lima, cian y naranja sobre
+ * negro y blanco puros. `cian` y `naranja` solo se usan en los videos de Lumbre.
+ */
 export const F = {
   lima: '#DFFF5B',
-  hueso: '#FAFBF7',
-  carbon: '#222222',
-  negro: '#141414',
+  cian: '#91FDFF',
+  naranja: '#F5702D',
+  hueso: LUMBRE ? '#FFFCF5' : '#FAFBF7', // Lumbre: blanco cálido
+  carbon: LUMBRE ? '#1A1A1A' : '#222222',
+  negro: LUMBRE ? '#0B0B0B' : '#141414',
   limaSuave: '#F1FFC2',
-  gris1: '#F0F1EC',
-  gris2: '#E4E6DF',
-  grisTexto: '#62645E',
-  grisResalte: '#9D9F98',
-  grisClaro: '#A9ABA4',
+  gris1: LUMBRE ? '#F2F2F2' : '#F0F1EC',
+  gris2: LUMBRE ? '#E6E6E6' : '#E4E6DF',
+  grisTexto: LUMBRE ? '#5E5E5E' : '#62645E',
+  grisResalte: LUMBRE ? '#9B9B9B' : '#9D9F98',
+  grisClaro: LUMBRE ? '#A6A6A6' : '#A9ABA4',
 } as const;
 
 export function rgba(hex: string, a: number) {
@@ -307,7 +315,7 @@ let LOGO_W: HTMLImageElement | null = null, LOGO_D: HTMLImageElement | null = nu
 export async function loadLogoFU() {
   if (!LOGO_TRIED) {
     LOGO_TRIED = true;
-    [LOGO_W, LOGO_D] = await Promise.all([loadImage('logos/factoruno/logo.svg'), loadImage('logos/factoruno/logo-oscuro.svg')]);
+    [LOGO_W, LOGO_D] = await Promise.all([loadImage(`logos/${MARCA}/logo.svg`), loadImage(`logos/${MARCA}/logo-oscuro.svg`)]);
   }
 }
 /** Logo FactorUno con su alto en px; (x, y) = esquina superior izquierda (o centro con align 'center'). dark = versión carbón. */
@@ -322,11 +330,22 @@ export function logoFU(c: CanvasRenderingContext2D, x: number, y: number, h: num
   }
   // reemplazo mientras no esté el archivo del logo: ícono cuadrado + nombre
   const col = o.dark ? F.carbon : F.hueso;
-  const size = h * 0.78, tw = fw(c, 'FactorUno', 500, size, -0.035), w = h + h * 0.32 + tw;
+  const name = FACTORUNO.nombre;
+  const size = h * 0.78, tw = fw(c, name, 500, size, -0.035), w = h + h * 0.32 + tw;
   const x0 = o.align === 'center' ? x - w / 2 : x;
-  c.strokeStyle = col; c.lineWidth = Math.max(2, h * 0.07); c.strokeRect(x0 + c.lineWidth / 2, y + c.lineWidth / 2, h - c.lineWidth, h - c.lineWidth);
-  c.fillStyle = F.lima; c.fillRect(x0 + h * 0.28, y + h * 0.28, h * 0.44, h * 0.44);
-  ft(c, 'FactorUno', x0 + h * 1.32, y + h * 0.8, { w: 500, size, col, ls: -0.035 });
+  if (LUMBRE) {
+    // ícono de reemplazo: un sol naranja con rayos lima
+    const cx = x0 + h / 2, cy = y + h / 2;
+    c.fillStyle = F.naranja; c.beginPath(); c.arc(cx, cy, h * 0.26, 0, Math.PI * 2); c.fill();
+    c.strokeStyle = F.lima; c.lineWidth = Math.max(2, h * 0.07); c.lineCap = 'round';
+    c.beginPath();
+    for (let i = 0; i < 8; i++) { const a = (i / 8) * Math.PI * 2; c.moveTo(cx + Math.cos(a) * h * 0.38, cy + Math.sin(a) * h * 0.38); c.lineTo(cx + Math.cos(a) * h * 0.48, cy + Math.sin(a) * h * 0.48); }
+    c.stroke();
+  } else {
+    c.strokeStyle = col; c.lineWidth = Math.max(2, h * 0.07); c.strokeRect(x0 + c.lineWidth / 2, y + c.lineWidth / 2, h - c.lineWidth, h - c.lineWidth);
+    c.fillStyle = F.lima; c.fillRect(x0 + h * 0.28, y + h * 0.28, h * 0.44, h * 0.44);
+  }
+  ft(c, name, x0 + h * 1.32, y + h * 0.8, { w: 500, size, col, ls: -0.035 });
   c.restore();
   return w;
 }

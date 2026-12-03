@@ -2,1281 +2,711 @@
  "source": "align_vo.py (wav2vec2-base-960h CTC)",
  "lines": [
   {
-   "text": "¿Sabía que su factura de energía puede traer un cobro que nadie le ha explicado?",
+   "text": "En comunidades como Arusí, en el Chocó, la electricidad llega apenas unas horas durante la noche.",
    "start": 3.26,
-   "end": 7.63,
+   "end": 9.02,
    "words": [
     {
-     "w": "¿Sabía",
+     "w": "En",
      "start": 3.26,
-     "end": 3.72
+     "end": 3.42
     },
     {
-     "w": "que",
-     "start": 3.72,
-     "end": 3.86
+     "w": "comunidades",
+     "start": 3.42,
+     "end": 4.06
     },
     {
-     "w": "su",
-     "start": 3.86,
-     "end": 4.0
+     "w": "como",
+     "start": 4.06,
+     "end": 4.32
     },
     {
-     "w": "factura",
-     "start": 4.0,
-     "end": 4.44
+     "w": "Arusí,",
+     "start": 4.32,
+     "end": 4.96
     },
     {
-     "w": "de",
-     "start": 4.44,
-     "end": 4.52
+     "w": "en",
+     "start": 4.96,
+     "end": 5.08
     },
     {
-     "w": "energía",
-     "start": 4.52,
-     "end": 5.1
+     "w": "el",
+     "start": 5.08,
+     "end": 5.18
     },
     {
-     "w": "puede",
-     "start": 5.1,
-     "end": 5.38
+     "w": "Chocó,",
+     "start": 5.18,
+     "end": 5.58
     },
     {
-     "w": "traer",
-     "start": 5.38,
-     "end": 5.62
+     "w": "la",
+     "start": 5.83,
+     "end": 5.96
     },
     {
-     "w": "un",
-     "start": 5.62,
-     "end": 5.8
+     "w": "electricidad",
+     "start": 5.96,
+     "end": 6.64
     },
     {
-     "w": "cobro",
-     "start": 5.8,
-     "end": 6.14
-    },
-    {
-     "w": "que",
-     "start": 6.14,
-     "end": 6.44
-    },
-    {
-     "w": "nadie",
-     "start": 6.44,
-     "end": 6.84
-    },
-    {
-     "w": "le",
-     "start": 6.84,
+     "w": "llega",
+     "start": 6.64,
      "end": 6.94
     },
     {
-     "w": "ha",
+     "w": "apenas",
      "start": 6.94,
-     "end": 7.06
+     "end": 7.5
     },
     {
-     "w": "explicado?",
-     "start": 7.06,
-     "end": 7.63
-    }
-   ]
-  },
-  {
-   "text": "Se llama energía reactiva.",
-   "start": 8.01,
-   "end": 9.86,
-   "words": [
-    {
-     "w": "Se",
-     "start": 8.01,
-     "end": 8.22
+     "w": "unas",
+     "start": 7.5,
+     "end": 7.8
     },
     {
-     "w": "llama",
-     "start": 8.22,
-     "end": 8.59
+     "w": "horas",
+     "start": 7.8,
+     "end": 8.14
     },
     {
-     "w": "energía",
-     "start": 8.59,
-     "end": 9.16
-    },
-    {
-     "w": "reactiva.",
-     "start": 9.16,
-     "end": 9.86
-    }
-   ]
-  },
-  {
-   "text": "La generan los motores, los compresores y los hornos de su planta.",
-   "start": 10.14,
-   "end": 13.78,
-   "words": [
-    {
-     "w": "La",
-     "start": 10.14,
-     "end": 10.3
-    },
-    {
-     "w": "generan",
-     "start": 10.3,
-     "end": 10.68
-    },
-    {
-     "w": "los",
-     "start": 10.68,
-     "end": 10.84
-    },
-    {
-     "w": "motores,",
-     "start": 10.84,
-     "end": 11.49
-    },
-    {
-     "w": "los",
-     "start": 11.49,
-     "end": 11.68
-    },
-    {
-     "w": "compresores",
-     "start": 11.68,
-     "end": 12.44
-    },
-    {
-     "w": "y",
-     "start": 12.44,
-     "end": 12.56
-    },
-    {
-     "w": "los",
-     "start": 12.56,
-     "end": 12.8
-    },
-    {
-     "w": "hornos",
-     "start": 12.8,
-     "end": 13.12
-    },
-    {
-     "w": "de",
-     "start": 13.12,
-     "end": 13.24
-    },
-    {
-     "w": "su",
-     "start": 13.24,
-     "end": 13.36
-    },
-    {
-     "w": "planta.",
-     "start": 13.36,
-     "end": 13.78
-    }
-   ]
-  },
-  {
-   "text": "No hace trabajo útil, pero se paga.",
-   "start": 14.06,
-   "end": 16.32,
-   "words": [
-    {
-     "w": "No",
-     "start": 14.06,
-     "end": 14.34
-    },
-    {
-     "w": "hace",
-     "start": 14.34,
-     "end": 14.56
-    },
-    {
-     "w": "trabajo",
-     "start": 14.56,
-     "end": 15.1
-    },
-    {
-     "w": "útil,",
-     "start": 15.1,
-     "end": 15.37
-    },
-    {
-     "w": "pero",
-     "start": 15.5,
-     "end": 15.78
-    },
-    {
-     "w": "se",
-     "start": 15.78,
-     "end": 15.94
-    },
-    {
-     "w": "paga.",
-     "start": 15.94,
-     "end": 16.32
-    }
-   ]
-  },
-  {
-   "text": "Desde la resolución CREG cero quince de dos mil dieciocho, cada hora en que la reactiva pasa del cincuenta por ciento de la energía activa, ese exceso se cobra.",
-   "start": 16.65,
-   "end": 25.9,
-   "words": [
-    {
-     "w": "Desde",
-     "start": 16.65,
-     "end": 16.92
+     "w": "durante",
+     "start": 8.14,
+     "end": 8.52
     },
     {
      "w": "la",
-     "start": 16.92,
-     "end": 17.04
+     "start": 8.52,
+     "end": 8.62
     },
     {
-     "w": "resolución",
-     "start": 17.04,
-     "end": 17.72
+     "w": "noche.",
+     "start": 8.62,
+     "end": 9.02
+    }
+   ]
+  },
+  {
+   "text": "Pero la vida no puede ponerse en pausa.",
+   "start": 9.38,
+   "end": 11.69,
+   "words": [
+    {
+     "w": "Pero",
+     "start": 9.38,
+     "end": 9.58
     },
     {
-     "w": "CREG",
-     "start": 17.72,
-     "end": 18.08
+     "w": "la",
+     "start": 9.58,
+     "end": 9.7
     },
     {
-     "w": "cero",
-     "start": 18.08,
-     "end": 18.4
+     "w": "vida",
+     "start": 9.7,
+     "end": 10.1
     },
     {
-     "w": "quince",
-     "start": 18.4,
-     "end": 18.8
+     "w": "no",
+     "start": 10.1,
+     "end": 10.26
     },
     {
-     "w": "de",
-     "start": 18.8,
-     "end": 18.92
+     "w": "puede",
+     "start": 10.26,
+     "end": 10.72
+    },
+    {
+     "w": "ponerse",
+     "start": 10.72,
+     "end": 11.08
+    },
+    {
+     "w": "en",
+     "start": 11.08,
+     "end": 11.24
+    },
+    {
+     "w": "pausa.",
+     "start": 11.24,
+     "end": 11.69
+    }
+   ]
+  },
+  {
+   "text": "Por eso nace Lumbre.",
+   "start": 12.02,
+   "end": 13.56,
+   "words": [
+    {
+     "w": "Por",
+     "start": 12.02,
+     "end": 12.22
+    },
+    {
+     "w": "eso",
+     "start": 12.22,
+     "end": 12.58
+    },
+    {
+     "w": "nace",
+     "start": 12.58,
+     "end": 13.06
+    },
+    {
+     "w": "Lumbre.",
+     "start": 13.06,
+     "end": 13.56
+    }
+   ]
+  },
+  {
+   "text": "Nuestras estaciones comunitarias capturan y almacenan energía solar para recargar baterías portátiles.",
+   "start": 13.86,
+   "end": 19.71,
+   "words": [
+    {
+     "w": "Nuestras",
+     "start": 13.86,
+     "end": 14.26
+    },
+    {
+     "w": "estaciones",
+     "start": 14.26,
+     "end": 14.78
+    },
+    {
+     "w": "comunitarias",
+     "start": 14.78,
+     "end": 15.58
+    },
+    {
+     "w": "capturan",
+     "start": 15.58,
+     "end": 16.14
+    },
+    {
+     "w": "y",
+     "start": 16.14,
+     "end": 16.22
+    },
+    {
+     "w": "almacenan",
+     "start": 16.22,
+     "end": 16.78
+    },
+    {
+     "w": "energía",
+     "start": 16.78,
+     "end": 17.32
+    },
+    {
+     "w": "solar",
+     "start": 17.32,
+     "end": 17.7
+    },
+    {
+     "w": "para",
+     "start": 17.7,
+     "end": 17.94
+    },
+    {
+     "w": "recargar",
+     "start": 17.94,
+     "end": 18.46
+    },
+    {
+     "w": "baterías",
+     "start": 18.46,
+     "end": 19.0
+    },
+    {
+     "w": "portátiles.",
+     "start": 19.0,
+     "end": 19.71
+    }
+   ]
+  },
+  {
+   "text": "Cada mañana, las familias recogen una batería cargada por solo dos mil pesos, a través de un custodio de su propia comunidad.",
+   "start": 20.02,
+   "end": 27.36,
+   "words": [
+    {
+     "w": "Cada",
+     "start": 20.02,
+     "end": 20.3
+    },
+    {
+     "w": "mañana,",
+     "start": 20.3,
+     "end": 20.79
+    },
+    {
+     "w": "las",
+     "start": 20.94,
+     "end": 21.12
+    },
+    {
+     "w": "familias",
+     "start": 21.12,
+     "end": 21.6
+    },
+    {
+     "w": "recogen",
+     "start": 21.6,
+     "end": 22.09
+    },
+    {
+     "w": "una",
+     "start": 22.09,
+     "end": 22.3
+    },
+    {
+     "w": "batería",
+     "start": 22.3,
+     "end": 22.78
+    },
+    {
+     "w": "cargada",
+     "start": 22.78,
+     "end": 23.26
+    },
+    {
+     "w": "por",
+     "start": 23.26,
+     "end": 23.46
+    },
+    {
+     "w": "solo",
+     "start": 23.46,
+     "end": 23.8
     },
     {
      "w": "dos",
-     "start": 18.92,
-     "end": 19.1
+     "start": 23.8,
+     "end": 24.1
     },
     {
      "w": "mil",
-     "start": 19.1,
-     "end": 19.24
+     "start": 24.1,
+     "end": 24.35
     },
     {
-     "w": "dieciocho,",
-     "start": 19.24,
-     "end": 19.85
-    },
-    {
-     "w": "cada",
-     "start": 20.04,
-     "end": 20.36
-    },
-    {
-     "w": "hora",
-     "start": 20.36,
-     "end": 20.6
-    },
-    {
-     "w": "en",
-     "start": 20.6,
-     "end": 20.72
-    },
-    {
-     "w": "que",
-     "start": 20.72,
-     "end": 20.84
-    },
-    {
-     "w": "la",
-     "start": 20.84,
-     "end": 21.02
-    },
-    {
-     "w": "reactiva",
-     "start": 21.02,
-     "end": 21.54
-    },
-    {
-     "w": "pasa",
-     "start": 21.54,
-     "end": 21.84
-    },
-    {
-     "w": "del",
-     "start": 21.84,
-     "end": 22.0
-    },
-    {
-     "w": "cincuenta",
-     "start": 22.0,
-     "end": 22.64
-    },
-    {
-     "w": "por",
-     "start": 22.64,
-     "end": 22.84
-    },
-    {
-     "w": "ciento",
-     "start": 22.84,
-     "end": 23.2
-    },
-    {
-     "w": "de",
-     "start": 23.2,
-     "end": 23.32
-    },
-    {
-     "w": "la",
-     "start": 23.32,
-     "end": 23.38
-    },
-    {
-     "w": "energía",
-     "start": 23.38,
-     "end": 23.76
-    },
-    {
-     "w": "activa,",
-     "start": 23.76,
-     "end": 24.22
-    },
-    {
-     "w": "ese",
-     "start": 24.44,
+     "w": "pesos,",
+     "start": 24.35,
      "end": 24.78
     },
     {
-     "w": "exceso",
-     "start": 24.78,
-     "end": 25.3
+     "w": "a",
+     "start": 24.94,
+     "end": 25.04
     },
     {
-     "w": "se",
-     "start": 25.3,
-     "end": 25.51
-    },
-    {
-     "w": "cobra.",
-     "start": 25.51,
-     "end": 25.9
-    }
-   ]
-  },
-  {
-   "text": "Y si se repite, el cobro se puede multiplicar hasta por doce.",
-   "start": 26.19,
-   "end": 30.01,
-   "words": [
-    {
-     "w": "Y",
-     "start": 26.19,
-     "end": 26.28
-    },
-    {
-     "w": "si",
-     "start": 26.28,
-     "end": 26.42
-    },
-    {
-     "w": "se",
-     "start": 26.42,
-     "end": 26.56
-    },
-    {
-     "w": "repite,",
-     "start": 26.56,
-     "end": 27.05
-    },
-    {
-     "w": "el",
-     "start": 27.24,
-     "end": 27.45
-    },
-    {
-     "w": "cobro",
-     "start": 27.45,
-     "end": 27.76
-    },
-    {
-     "w": "se",
-     "start": 27.76,
-     "end": 27.92
-    },
-    {
-     "w": "puede",
-     "start": 27.92,
-     "end": 28.18
-    },
-    {
-     "w": "multiplicar",
-     "start": 28.18,
-     "end": 28.9
-    },
-    {
-     "w": "hasta",
-     "start": 28.9,
-     "end": 29.28
-    },
-    {
-     "w": "por",
-     "start": 29.28,
-     "end": 29.58
-    },
-    {
-     "w": "doce.",
-     "start": 29.58,
-     "end": 30.01
-    }
-   ]
-  },
-  {
-   "text": "Una planta mediana en Cali puede estar pagando más de ocho millones de pesos al mes.",
-   "start": 30.36,
-   "end": 35.06,
-   "words": [
-    {
-     "w": "Una",
-     "start": 30.36,
-     "end": 30.58
-    },
-    {
-     "w": "planta",
-     "start": 30.58,
-     "end": 30.9
-    },
-    {
-     "w": "mediana",
-     "start": 30.9,
-     "end": 31.3
-    },
-    {
-     "w": "en",
-     "start": 31.3,
-     "end": 31.44
-    },
-    {
-     "w": "Cali",
-     "start": 31.44,
-     "end": 31.8
-    },
-    {
-     "w": "puede",
-     "start": 31.8,
-     "end": 32.06
-    },
-    {
-     "w": "estar",
-     "start": 32.06,
-     "end": 32.3
-    },
-    {
-     "w": "pagando",
-     "start": 32.3,
-     "end": 32.74
-    },
-    {
-     "w": "más",
-     "start": 32.74,
-     "end": 32.94
+     "w": "través",
+     "start": 25.04,
+     "end": 25.38
     },
     {
      "w": "de",
-     "start": 32.94,
-     "end": 33.08
-    },
-    {
-     "w": "ocho",
-     "start": 33.18,
-     "end": 33.56
-    },
-    {
-     "w": "millones",
-     "start": 33.56,
-     "end": 34.08
-    },
-    {
-     "w": "de",
-     "start": 34.08,
-     "end": 34.26
-    },
-    {
-     "w": "pesos",
-     "start": 34.26,
-     "end": 34.62
-    },
-    {
-     "w": "al",
-     "start": 34.62,
-     "end": 34.74
-    },
-    {
-     "w": "mes.",
-     "start": 34.74,
-     "end": 35.06
-    }
-   ]
-  },
-  {
-   "text": "Todos los meses.",
-   "start": 35.46,
-   "end": 36.62,
-   "words": [
-    {
-     "w": "Todos",
-     "start": 35.46,
-     "end": 35.92
-    },
-    {
-     "w": "los",
-     "start": 35.92,
-     "end": 36.16
-    },
-    {
-     "w": "meses.",
-     "start": 36.16,
-     "end": 36.62
-    }
-   ]
-  },
-  {
-   "text": "Casi sin saberlo.",
-   "start": 37.05,
-   "end": 38.08,
-   "words": [
-    {
-     "w": "Casi",
-     "start": 37.05,
-     "end": 37.36
-    },
-    {
-     "w": "sin",
-     "start": 37.36,
-     "end": 37.52
-    },
-    {
-     "w": "saberlo.",
-     "start": 37.52,
-     "end": 38.08
-    }
-   ]
-  },
-  {
-   "text": "Somos FactorUno.",
-   "start": 38.49,
-   "end": 39.87,
-   "words": [
-    {
-     "w": "Somos",
-     "start": 38.49,
-     "end": 39.08
-    },
-    {
-     "w": "FactorUno.",
-     "start": 39.08,
-     "end": 39.87,
-     "syl": [
-      [
-       39.08,
-       39.58
-      ],
-      [
-       39.58,
-       39.87
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "text": "Encontramos ese cobro y lo eliminamos.",
-   "start": 40.09,
-   "end": 42.44,
-   "words": [
-    {
-     "w": "Encontramos",
-     "start": 40.09,
-     "end": 40.8
-    },
-    {
-     "w": "ese",
-     "start": 40.8,
-     "end": 41.02
-    },
-    {
-     "w": "cobro",
-     "start": 41.02,
-     "end": 41.45
-    },
-    {
-     "w": "y",
-     "start": 41.45,
-     "end": 41.6
-    },
-    {
-     "w": "lo",
-     "start": 41.6,
-     "end": 41.7
-    },
-    {
-     "w": "eliminamos.",
-     "start": 41.7,
-     "end": 42.44
-    }
-   ]
-  },
-  {
-   "text": "Usted sube sus últimas cinco facturas y en minutos sabe cuánto paga y cuánto ahorraría.",
-   "start": 42.77,
-   "end": 47.97,
-   "words": [
-    {
-     "w": "Usted",
-     "start": 42.77,
-     "end": 43.14
-    },
-    {
-     "w": "sube",
-     "start": 43.14,
-     "end": 43.4
-    },
-    {
-     "w": "sus",
-     "start": 43.4,
-     "end": 43.64
-    },
-    {
-     "w": "últimas",
-     "start": 43.64,
-     "end": 44.04
-    },
-    {
-     "w": "cinco",
-     "start": 44.04,
-     "end": 44.38
-    },
-    {
-     "w": "facturas",
-     "start": 44.38,
-     "end": 44.92
-    },
-    {
-     "w": "y",
-     "start": 44.92,
-     "end": 44.96
-    },
-    {
-     "w": "en",
-     "start": 45.1,
-     "end": 45.32
-    },
-    {
-     "w": "minutos",
-     "start": 45.32,
-     "end": 45.74
-    },
-    {
-     "w": "sabe",
-     "start": 45.74,
-     "end": 46.1
-    },
-    {
-     "w": "cuánto",
-     "start": 46.1,
-     "end": 46.5
-    },
-    {
-     "w": "paga",
-     "start": 46.5,
-     "end": 46.92
-    },
-    {
-     "w": "y",
-     "start": 46.92,
-     "end": 47.08
-    },
-    {
-     "w": "cuánto",
-     "start": 47.08,
-     "end": 47.4
-    },
-    {
-     "w": "ahorraría.",
-     "start": 47.4,
-     "end": 47.97
-    }
-   ]
-  },
-  {
-   "text": "Si le conviene, un ingeniero visita su planta e instalamos el banco de condensadores exacto.",
-   "start": 48.23,
-   "end": 53.62,
-   "words": [
-    {
-     "w": "Si",
-     "start": 48.23,
-     "end": 48.4
-    },
-    {
-     "w": "le",
-     "start": 48.4,
-     "end": 48.5
-    },
-    {
-     "w": "conviene,",
-     "start": 48.5,
-     "end": 48.97
+     "start": 25.38,
+     "end": 25.48
     },
     {
      "w": "un",
-     "start": 49.17,
-     "end": 49.3
+     "start": 25.48,
+     "end": 25.58
     },
     {
-     "w": "ingeniero",
-     "start": 49.3,
-     "end": 49.82
+     "w": "custodio",
+     "start": 25.58,
+     "end": 26.12
     },
     {
-     "w": "visita",
-     "start": 49.82,
-     "end": 50.22
+     "w": "de",
+     "start": 26.12,
+     "end": 26.24
     },
     {
      "w": "su",
-     "start": 50.22,
-     "end": 50.37
+     "start": 26.24,
+     "end": 26.44
     },
     {
-     "w": "planta",
-     "start": 50.37,
-     "end": 50.82
+     "w": "propia",
+     "start": 26.44,
+     "end": 26.78
+    },
+    {
+     "w": "comunidad.",
+     "start": 26.78,
+     "end": 27.36
+    }
+   ]
+  },
+  {
+   "text": "Durante el día, pueden cargar sus celulares, encender luces, utilizar radios e incluso alimentar computadores portátiles compatibles.",
+   "start": 27.7,
+   "end": 35.7,
+   "words": [
+    {
+     "w": "Durante",
+     "start": 27.7,
+     "end": 28.02
+    },
+    {
+     "w": "el",
+     "start": 28.02,
+     "end": 28.18
+    },
+    {
+     "w": "día,",
+     "start": 28.18,
+     "end": 28.62
+    },
+    {
+     "w": "pueden",
+     "start": 28.62,
+     "end": 28.9
+    },
+    {
+     "w": "cargar",
+     "start": 28.9,
+     "end": 29.3
+    },
+    {
+     "w": "sus",
+     "start": 29.3,
+     "end": 29.42
+    },
+    {
+     "w": "celulares,",
+     "start": 29.42,
+     "end": 30.22
+    },
+    {
+     "w": "encender",
+     "start": 30.22,
+     "end": 30.76
+    },
+    {
+     "w": "luces,",
+     "start": 30.76,
+     "end": 31.21
+    },
+    {
+     "w": "utilizar",
+     "start": 31.4,
+     "end": 31.98
+    },
+    {
+     "w": "radios",
+     "start": 31.98,
+     "end": 32.36
     },
     {
      "w": "e",
-     "start": 50.82,
-     "end": 50.92
+     "start": 32.36,
+     "end": 32.52
     },
     {
-     "w": "instalamos",
-     "start": 50.92,
-     "end": 51.54
+     "w": "incluso",
+     "start": 32.52,
+     "end": 33.18
     },
     {
-     "w": "el",
-     "start": 51.54,
-     "end": 51.7
+     "w": "alimentar",
+     "start": 33.18,
+     "end": 33.72
     },
     {
-     "w": "banco",
-     "start": 51.7,
-     "end": 52.02
+     "w": "computadores",
+     "start": 33.72,
+     "end": 34.38
     },
     {
-     "w": "de",
-     "start": 52.02,
-     "end": 52.14
+     "w": "portátiles",
+     "start": 34.38,
+     "end": 35.0
     },
     {
-     "w": "condensadores",
-     "start": 52.14,
-     "end": 52.95
-    },
-    {
-     "w": "exacto.",
-     "start": 52.95,
-     "end": 53.62
+     "w": "compatibles.",
+     "start": 35.0,
+     "end": 35.7
     }
    ]
   },
   {
-   "text": "Sin inversión inicial: el equipo se paga con el mismo ahorro.",
-   "start": 53.85,
-   "end": 57.54,
+   "text": "En la noche, cuando regresa la electricidad, devuelven la batería a la estación, donde se recarga con la energía solar almacenada durante el día.",
+   "start": 36.03,
+   "end": 43.97,
    "words": [
     {
-     "w": "Sin",
-     "start": 53.85,
-     "end": 54.18
+     "w": "En",
+     "start": 36.03,
+     "end": 36.18
     },
     {
-     "w": "inversión",
-     "start": 54.18,
-     "end": 54.66
+     "w": "la",
+     "start": 36.18,
+     "end": 36.28
     },
     {
-     "w": "inicial:",
-     "start": 54.66,
-     "end": 55.2
+     "w": "noche,",
+     "start": 36.28,
+     "end": 36.7
     },
     {
-     "w": "el",
-     "start": 55.42,
-     "end": 55.58
+     "w": "cuando",
+     "start": 36.84,
+     "end": 37.14
     },
     {
-     "w": "equipo",
-     "start": 55.58,
-     "end": 55.94
+     "w": "regresa",
+     "start": 37.14,
+     "end": 37.56
     },
     {
-     "w": "se",
-     "start": 55.94,
-     "end": 56.08
+     "w": "la",
+     "start": 37.56,
+     "end": 37.64
     },
     {
-     "w": "paga",
-     "start": 56.08,
-     "end": 56.4
+     "w": "electricidad,",
+     "start": 37.64,
+     "end": 38.38
     },
     {
-     "w": "con",
-     "start": 56.4,
-     "end": 56.6
+     "w": "devuelven",
+     "start": 38.55,
+     "end": 39.12
     },
     {
-     "w": "el",
-     "start": 56.6,
-     "end": 56.78
+     "w": "la",
+     "start": 39.12,
+     "end": 39.26
     },
     {
-     "w": "mismo",
-     "start": 56.78,
-     "end": 57.14
-    },
-    {
-     "w": "ahorro.",
-     "start": 57.14,
-     "end": 57.54
-    }
-   ]
-  },
-  {
-   "text": "Mientras lo paga, su empresa ya se queda con una parte de ese ahorro.",
-   "start": 57.82,
-   "end": 61.57,
-   "words": [
-    {
-     "w": "Mientras",
-     "start": 57.82,
-     "end": 58.18
-    },
-    {
-     "w": "lo",
-     "start": 58.18,
-     "end": 58.3
-    },
-    {
-     "w": "paga,",
-     "start": 58.3,
-     "end": 58.64
-    },
-    {
-     "w": "su",
-     "start": 58.8,
-     "end": 58.94
-    },
-    {
-     "w": "empresa",
-     "start": 58.94,
-     "end": 59.52
-    },
-    {
-     "w": "ya",
-     "start": 59.52,
-     "end": 59.64
-    },
-    {
-     "w": "se",
-     "start": 59.64,
-     "end": 59.78
-    },
-    {
-     "w": "queda",
-     "start": 59.78,
-     "end": 60.08
-    },
-    {
-     "w": "con",
-     "start": 60.08,
-     "end": 60.26
-    },
-    {
-     "w": "una",
-     "start": 60.26,
-     "end": 60.46
-    },
-    {
-     "w": "parte",
-     "start": 60.46,
-     "end": 60.84
-    },
-    {
-     "w": "de",
-     "start": 60.84,
-     "end": 61.0
-    },
-    {
-     "w": "ese",
-     "start": 61.0,
-     "end": 61.14
-    },
-    {
-     "w": "ahorro.",
-     "start": 61.14,
-     "end": 61.57
-    }
-   ]
-  },
-  {
-   "text": "Y el banco es suyo desde el primer día.",
-   "start": 61.8,
-   "end": 64.03,
-   "words": [
-    {
-     "w": "Y",
-     "start": 61.8,
-     "end": 61.92
-    },
-    {
-     "w": "el",
-     "start": 61.92,
-     "end": 62.04
-    },
-    {
-     "w": "banco",
-     "start": 62.04,
-     "end": 62.32
-    },
-    {
-     "w": "es",
-     "start": 62.32,
-     "end": 62.46
-    },
-    {
-     "w": "suyo",
-     "start": 62.46,
-     "end": 62.84
-    },
-    {
-     "w": "desde",
-     "start": 62.84,
-     "end": 63.18
-    },
-    {
-     "w": "el",
-     "start": 63.18,
-     "end": 63.26
-    },
-    {
-     "w": "primer",
-     "start": 63.26,
-     "end": 63.74
-    },
-    {
-     "w": "día.",
-     "start": 63.74,
-     "end": 64.03
-    }
-   ]
-  },
-  {
-   "text": "Después vigilamos su factor de potencia hora a hora y le avisamos antes de que el cobro vuelva.",
-   "start": 64.34,
-   "end": 69.85,
-   "words": [
-    {
-     "w": "Después",
-     "start": 64.34,
-     "end": 64.95
-    },
-    {
-     "w": "vigilamos",
-     "start": 64.95,
-     "end": 65.48
-    },
-    {
-     "w": "su",
-     "start": 65.48,
-     "end": 65.62
-    },
-    {
-     "w": "factor",
-     "start": 65.62,
-     "end": 66.0
-    },
-    {
-     "w": "de",
-     "start": 66.0,
-     "end": 66.1
-    },
-    {
-     "w": "potencia",
-     "start": 66.1,
-     "end": 66.67
-    },
-    {
-     "w": "hora",
-     "start": 66.78,
-     "end": 67.08
+     "w": "batería",
+     "start": 39.26,
+     "end": 39.66
     },
     {
      "w": "a",
-     "start": 67.08,
-     "end": 67.14
+     "start": 39.66,
+     "end": 39.76
     },
     {
-     "w": "hora",
-     "start": 67.14,
-     "end": 67.51
+     "w": "la",
+     "start": 39.76,
+     "end": 39.86
     },
     {
-     "w": "y",
-     "start": 67.66,
-     "end": 67.76
+     "w": "estación,",
+     "start": 39.86,
+     "end": 40.4
     },
     {
-     "w": "le",
-     "start": 67.76,
-     "end": 67.84
+     "w": "donde",
+     "start": 40.56,
+     "end": 40.84
     },
     {
-     "w": "avisamos",
-     "start": 67.84,
-     "end": 68.38
+     "w": "se",
+     "start": 40.84,
+     "end": 40.98
     },
     {
-     "w": "antes",
-     "start": 68.38,
-     "end": 68.74
+     "w": "recarga",
+     "start": 40.98,
+     "end": 41.46
     },
     {
-     "w": "de",
-     "start": 68.74,
-     "end": 68.88
+     "w": "con",
+     "start": 41.46,
+     "end": 41.62
     },
     {
-     "w": "que",
-     "start": 68.88,
-     "end": 68.98
+     "w": "la",
+     "start": 41.62,
+     "end": 41.84
+    },
+    {
+     "w": "energía",
+     "start": 41.84,
+     "end": 42.24
+    },
+    {
+     "w": "solar",
+     "start": 42.24,
+     "end": 42.56
+    },
+    {
+     "w": "almacenada",
+     "start": 42.56,
+     "end": 43.2
+    },
+    {
+     "w": "durante",
+     "start": 43.2,
+     "end": 43.54
     },
     {
      "w": "el",
-     "start": 68.98,
-     "end": 69.13
+     "start": 43.54,
+     "end": 43.66
     },
     {
-     "w": "cobro",
-     "start": 69.13,
-     "end": 69.5
-    },
-    {
-     "w": "vuelva.",
-     "start": 69.5,
-     "end": 69.85
+     "w": "día.",
+     "start": 43.66,
+     "end": 43.97
     }
    ]
   },
   {
-   "text": "Si vuelve por una falla nuestra, lo pagamos nosotros.",
-   "start": 70.14,
-   "end": 73.24,
+   "text": "Y así, el ciclo vuelve a comenzar.",
+   "start": 44.27,
+   "end": 46.62,
    "words": [
     {
-     "w": "Si",
-     "start": 70.14,
-     "end": 70.4
+     "w": "Y",
+     "start": 44.27,
+     "end": 44.38
+    },
+    {
+     "w": "así,",
+     "start": 44.38,
+     "end": 44.75
+    },
+    {
+     "w": "el",
+     "start": 44.91,
+     "end": 45.14
+    },
+    {
+     "w": "ciclo",
+     "start": 45.14,
+     "end": 45.64
     },
     {
      "w": "vuelve",
-     "start": 70.4,
-     "end": 70.72
+     "start": 45.64,
+     "end": 45.96
     },
     {
-     "w": "por",
-     "start": 70.72,
-     "end": 70.88
+     "w": "a",
+     "start": 45.96,
+     "end": 46.04
     },
     {
-     "w": "una",
-     "start": 70.88,
-     "end": 71.06
-    },
-    {
-     "w": "falla",
-     "start": 71.06,
-     "end": 71.3
-    },
-    {
-     "w": "nuestra,",
-     "start": 71.3,
-     "end": 71.77
-    },
-    {
-     "w": "lo",
-     "start": 71.89,
-     "end": 72.12
-    },
-    {
-     "w": "pagamos",
-     "start": 72.12,
-     "end": 72.62
-    },
-    {
-     "w": "nosotros.",
-     "start": 72.62,
-     "end": 73.24
+     "w": "comenzar.",
+     "start": 46.04,
+     "end": 46.62
     }
    ]
   },
   {
-   "text": "FactorUno.",
-   "start": 73.54,
-   "end": 74.42,
+   "text": "Sin comprar paneles.",
+   "start": 46.94,
+   "end": 48.17,
    "words": [
     {
-     "w": "FactorUno.",
-     "start": 73.54,
-     "end": 74.42,
-     "syl": [
-      [
-       73.54,
-       74.1
-      ],
-      [
-       74.1,
-       74.42
-      ]
-     ]
+     "w": "Sin",
+     "start": 46.94,
+     "end": 47.2
+    },
+    {
+     "w": "comprar",
+     "start": 47.2,
+     "end": 47.62
+    },
+    {
+     "w": "paneles.",
+     "start": 47.62,
+     "end": 48.17
     }
    ]
   },
   {
-   "text": "Lo que medimos es lo que usted deja de pagar.",
-   "start": 74.65,
-   "end": 77.22,
+   "text": "Sin grandes inversiones.",
+   "start": 48.37,
+   "end": 49.82,
    "words": [
     {
-     "w": "Lo",
-     "start": 74.65,
-     "end": 74.8
+     "w": "Sin",
+     "start": 48.37,
+     "end": 48.66
+    },
+    {
+     "w": "grandes",
+     "start": 48.66,
+     "end": 49.1
+    },
+    {
+     "w": "inversiones.",
+     "start": 49.1,
+     "end": 49.82
+    }
+   ]
+  },
+  {
+   "text": "Lumbre.",
+   "start": 50.17,
+   "end": 50.76,
+   "words": [
+    {
+     "w": "Lumbre.",
+     "start": 50.17,
+     "end": 50.76
+    }
+   ]
+  },
+  {
+   "text": "Energía que se comparte, oportunidades que se encienden.",
+   "start": 51.05,
+   "end": 54.73,
+   "words": [
+    {
+     "w": "Energía",
+     "start": 51.05,
+     "end": 51.62
     },
     {
      "w": "que",
-     "start": 74.8,
-     "end": 74.94
+     "start": 51.62,
+     "end": 51.74
     },
     {
-     "w": "medimos",
-     "start": 74.94,
-     "end": 75.47
+     "w": "se",
+     "start": 51.74,
+     "end": 51.88
     },
     {
-     "w": "es",
-     "start": 75.47,
-     "end": 75.64
+     "w": "comparte,",
+     "start": 51.88,
+     "end": 52.53
     },
     {
-     "w": "lo",
-     "start": 75.64,
-     "end": 75.76
+     "w": "oportunidades",
+     "start": 52.75,
+     "end": 53.74
     },
     {
      "w": "que",
-     "start": 75.76,
-     "end": 75.96
+     "start": 53.74,
+     "end": 53.9
     },
     {
-     "w": "usted",
-     "start": 75.96,
-     "end": 76.34
+     "w": "se",
+     "start": 53.9,
+     "end": 53.98
     },
     {
-     "w": "deja",
-     "start": 76.34,
-     "end": 76.68
-    },
-    {
-     "w": "de",
-     "start": 76.68,
-     "end": 76.82
-    },
-    {
-     "w": "pagar.",
-     "start": 76.82,
-     "end": 77.22
-    }
-   ]
-  },
-  {
-   "text": "¿Cuánto está perdiendo su empresa?",
-   "start": 77.5,
-   "end": 79.06,
-   "words": [
-    {
-     "w": "¿Cuánto",
-     "start": 77.5,
-     "end": 77.82
-    },
-    {
-     "w": "está",
-     "start": 77.82,
-     "end": 77.98
-    },
-    {
-     "w": "perdiendo",
-     "start": 77.98,
-     "end": 78.48
-    },
-    {
-     "w": "su",
-     "start": 78.48,
-     "end": 78.56
-    },
-    {
-     "w": "empresa?",
-     "start": 78.56,
-     "end": 79.06
-    }
-   ]
-  },
-  {
-   "text": "Haga hoy su diagnóstico gratis.",
-   "start": 79.39,
-   "end": 81.3,
-   "words": [
-    {
-     "w": "Haga",
-     "start": 79.39,
-     "end": 79.72
-    },
-    {
-     "w": "hoy",
-     "start": 79.72,
-     "end": 79.94
-    },
-    {
-     "w": "su",
-     "start": 79.94,
-     "end": 80.12
-    },
-    {
-     "w": "diagnóstico",
-     "start": 80.12,
-     "end": 80.76
-    },
-    {
-     "w": "gratis.",
-     "start": 80.76,
-     "end": 81.3
+     "w": "encienden.",
+     "start": 53.98,
+     "end": 54.73
     }
    ]
   }
