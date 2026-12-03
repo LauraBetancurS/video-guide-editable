@@ -4,7 +4,7 @@
 
 **Emprendimiento:** FactorUno · **Equipo:** 3 · **Contexto:** Tanque de Pensamiento en Energía, Universidad Icesi, 2026
 **Prototipo:** https://tanque-hackathon-energia-grupo-3.vercel.app/
-**Duración estimada:** ~2:20 de voz (unas 360 palabras) + carátulas · **Formato:** 16:9, 1920×1080, 30 fps
+**Duración estimada:** ~2:30 de voz (unas 385 palabras) + carátulas · **Formato:** 16:9, 1920×1080, 30 fps
 
 **Mensaje clave (1 frase):** en una sola web, una empresa descubre cuánto le cobran por energía reactiva, ve cómo eliminarlo sin inversión inicial y, ya instalado el banco, vigila su planta en vivo.
 
