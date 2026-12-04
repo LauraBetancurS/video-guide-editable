@@ -3,363 +3,363 @@
  "lines": [
   {
    "text": "Hay personas…",
-   "start": 0.8,
-   "end": 1.745,
+   "start": 0.6,
+   "end": 1.191,
    "words": [
     {
      "w": "Hay",
-     "start": 0.8,
-     "end": 1.088
+     "start": 0.6,
+     "end": 0.78
     },
     {
      "w": "personas…",
-     "start": 1.113,
-     "end": 1.745
+     "start": 0.795,
+     "end": 1.191
     }
    ]
   },
   {
    "text": "…que dejan huella.",
-   "start": 2.7,
-   "end": 4.151,
+   "start": 1.725,
+   "end": 2.632,
    "words": [
     {
      "w": "…que",
-     "start": 2.7,
-     "end": 3.076
+     "start": 1.725,
+     "end": 1.96
     },
     {
      "w": "dejan",
-     "start": 3.109,
-     "end": 3.548
+     "start": 1.981,
+     "end": 2.255
     },
     {
      "w": "huella.",
-     "start": 3.586,
-     "end": 4.151
+     "start": 2.279,
+     "end": 2.632
     }
    ]
   },
   {
    "text": "Clase tras clase,",
-   "start": 5.8,
-   "end": 7.254,
+   "start": 4.562,
+   "end": 5.471,
    "words": [
     {
      "w": "Clase",
-     "start": 5.8,
-     "end": 6.26
+     "start": 4.562,
+     "end": 4.85
     },
     {
      "w": "tras",
-     "start": 6.3,
-     "end": 6.694
+     "start": 4.875,
+     "end": 5.121
     },
     {
      "w": "clase,",
-     "start": 6.729,
-     "end": 7.254
+     "start": 5.143,
+     "end": 5.471
     }
    ]
   },
   {
    "text": "semestre tras semestre,",
-   "start": 8.2,
-   "end": 9.651,
+   "start": 6.0,
+   "end": 6.907,
    "words": [
     {
      "w": "semestre",
-     "start": 8.2,
-     "end": 8.711
+     "start": 6.0,
+     "end": 6.319
     },
     {
      "w": "tras",
-     "start": 8.756,
-     "end": 9.062
+     "start": 6.347,
+     "end": 6.539
     },
     {
      "w": "semestre,",
-     "start": 9.089,
-     "end": 9.651
+     "start": 6.556,
+     "end": 6.907
     }
    ]
   },
   {
    "text": "nos enseñaste a llegar lejos.",
-   "start": 10.6,
-   "end": 13.054,
+   "start": 7.438,
+   "end": 8.971,
    "words": [
     {
      "w": "nos",
-     "start": 10.6,
-     "end": 10.929
+     "start": 7.438,
+     "end": 7.643
     },
     {
      "w": "enseñaste",
-     "start": 10.957,
-     "end": 11.68
+     "start": 7.661,
+     "end": 8.113
     },
     {
      "w": "a",
-     "start": 11.743,
-     "end": 11.94
+     "start": 8.152,
+     "end": 8.275
     },
     {
      "w": "llegar",
-     "start": 11.957,
-     "end": 12.483
+     "start": 8.286,
+     "end": 8.614
     },
     {
      "w": "lejos.",
-     "start": 12.529,
-     "end": 13.054
+     "start": 8.643,
+     "end": 8.971
     }
    ]
   },
   {
    "text": "Helena,",
-   "start": 14.7,
-   "end": 15.16,
+   "start": 10.9,
+   "end": 11.188,
    "words": [
     {
      "w": "Helena,",
-     "start": 14.7,
-     "end": 15.16
+     "start": 10.9,
+     "end": 11.188
     }
    ]
   },
   {
    "text": "estas son algunas palabras",
-   "start": 16.1,
-   "end": 18.048,
+   "start": 11.713,
+   "end": 12.93,
    "words": [
     {
      "w": "estas",
-     "start": 16.1,
-     "end": 16.515
+     "start": 11.713,
+     "end": 11.972
     },
     {
      "w": "son",
-     "start": 16.552,
-     "end": 16.848
+     "start": 11.995,
+     "end": 12.18
     },
     {
      "w": "algunas",
-     "start": 16.874,
-     "end": 17.408
+     "start": 12.196,
+     "end": 12.53
     },
     {
      "w": "palabras",
-     "start": 17.455,
-     "end": 18.048
+     "start": 12.559,
+     "end": 12.93
     }
    ]
   },
   {
    "text": "de quienes más te quieren.",
-   "start": 19.0,
-   "end": 21.438,
+   "start": 13.463,
+   "end": 14.986,
    "words": [
     {
      "w": "de",
-     "start": 19.0,
-     "end": 19.288
+     "start": 13.463,
+     "end": 13.642
     },
     {
      "w": "quienes",
-     "start": 19.313,
-     "end": 19.959
+     "start": 13.658,
+     "end": 14.062
     },
     {
      "w": "más",
-     "start": 20.016,
-     "end": 20.375
+     "start": 14.097,
+     "end": 14.322
     },
     {
      "w": "te",
-     "start": 20.406,
-     "end": 20.694
+     "start": 14.341,
+     "end": 14.521
     },
     {
      "w": "quieren.",
-     "start": 20.719,
-     "end": 21.438
+     "start": 14.537,
+     "end": 14.986
     }
    ]
   },
   {
    "text": "Gracias por enseñarnos",
-   "start": 28.1,
-   "end": 29.545,
+   "start": 21.925,
+   "end": 22.828,
    "words": [
     {
      "w": "Gracias",
-     "start": 28.1,
-     "end": 28.578
+     "start": 21.925,
+     "end": 22.224
     },
     {
      "w": "por",
-     "start": 28.619,
-     "end": 28.885
+     "start": 22.25,
+     "end": 22.415
     },
     {
      "w": "enseñarnos",
-     "start": 28.908,
-     "end": 29.545
+     "start": 22.43,
+     "end": 22.828
     }
    ]
   },
   {
    "text": "con paciencia,",
-   "start": 30.5,
-   "end": 31.444,
+   "start": 23.362,
+   "end": 23.952,
    "words": [
     {
      "w": "con",
-     "start": 30.5,
-     "end": 30.771
+     "start": 23.362,
+     "end": 23.532
     },
     {
      "w": "paciencia,",
-     "start": 30.794,
-     "end": 31.444
+     "start": 23.546,
+     "end": 23.952
     }
    ]
   },
   {
    "text": "con pasión,",
-   "start": 32.4,
-   "end": 33.349,
+   "start": 24.487,
+   "end": 25.08,
    "words": [
     {
      "w": "con",
-     "start": 32.4,
-     "end": 32.729
+     "start": 24.487,
+     "end": 24.693
     },
     {
      "w": "pasión,",
-     "start": 32.757,
-     "end": 33.349
+     "start": 24.711,
+     "end": 25.08
     }
    ]
   },
   {
    "text": "con el corazón.",
-   "start": 34.3,
-   "end": 35.737,
+   "start": 25.612,
+   "end": 26.511,
    "words": [
     {
      "w": "con",
-     "start": 34.3,
-     "end": 34.663
+     "start": 25.612,
+     "end": 25.839
     },
     {
      "w": "el",
-     "start": 34.695,
-     "end": 34.985
+     "start": 25.859,
+     "end": 26.041
     },
     {
      "w": "corazón.",
-     "start": 35.011,
-     "end": 35.737
+     "start": 26.057,
+     "end": 26.511
     }
    ]
   },
   {
    "text": "Lo que sembraste",
-   "start": 37.4,
-   "end": 38.834,
+   "start": 28.45,
+   "end": 29.346,
    "words": [
     {
      "w": "Lo",
-     "start": 37.4,
-     "end": 37.676
+     "start": 28.45,
+     "end": 28.622
     },
     {
      "w": "que",
-     "start": 37.7,
-     "end": 38.045
+     "start": 28.637,
+     "end": 28.853
     },
     {
      "w": "sembraste",
-     "start": 38.075,
-     "end": 38.834
+     "start": 28.872,
+     "end": 29.346
     }
    ]
   },
   {
    "text": "se queda con nosotros.",
-   "start": 39.8,
-   "end": 41.735,
+   "start": 29.887,
+   "end": 31.097,
    "words": [
     {
      "w": "se",
-     "start": 39.8,
-     "end": 40.073
+     "start": 29.887,
+     "end": 30.058
     },
     {
      "w": "queda",
-     "start": 40.096,
-     "end": 40.573
+     "start": 30.073,
+     "end": 30.371
     },
     {
      "w": "con",
-     "start": 40.615,
-     "end": 40.956
+     "start": 30.397,
+     "end": 30.61
     },
     {
      "w": "nosotros.",
-     "start": 40.985,
-     "end": 41.735
+     "start": 30.628,
+     "end": 31.097
     }
    ]
   },
   {
    "text": "Gracias, Helena.",
-   "start": 43.4,
-   "end": 44.362,
+   "start": 33.037,
+   "end": 33.639,
    "words": [
     {
      "w": "Gracias,",
-     "start": 43.4,
-     "end": 43.884
+     "start": 33.037,
+     "end": 33.34
     },
     {
      "w": "Helena.",
-     "start": 43.926,
-     "end": 44.362
+     "start": 33.366,
+     "end": 33.639
     }
    ]
   },
   {
    "text": "Siempre serás parte de Icesi.",
-   "start": 45.3,
-   "end": 47.754,
+   "start": 34.162,
+   "end": 35.696,
    "words": [
     {
      "w": "Siempre",
-     "start": 45.3,
-     "end": 45.891
+     "start": 34.162,
+     "end": 34.532
     },
     {
      "w": "serás",
-     "start": 45.943,
-     "end": 46.403
+     "start": 34.564,
+     "end": 34.852
     },
     {
      "w": "parte",
-     "start": 46.443,
-     "end": 46.903
+     "start": 34.877,
+     "end": 35.164
     },
     {
      "w": "de",
-     "start": 46.943,
-     "end": 47.206
+     "start": 35.189,
+     "end": 35.354
     },
     {
      "w": "Icesi.",
-     "start": 47.229,
-     "end": 47.754
+     "start": 35.368,
+     "end": 35.696
     }
    ]
   }

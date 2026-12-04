@@ -1,12 +1,12 @@
 # 👉 AQUÍ SE REEMPLAZA ESTE CONTENIDO
 # Orden de los clips del video completo. Columnas separadas por TAB:
 # archivo (en clips/raw, sin .mp4)	nombre que aparece en pantalla	segunda línea (opcional)
+# Nombre "-" = sin nombre en pantalla.
 # Un archivo que empieza con "+" se pega al clip anterior sin transición ni nombre (p. ej. la segunda parte de alguien).
 Andres Lopez	Andrés López
 Julio Gomez	Julio Gómez
 Lorena Villegas	Lorena Villegas
 Lina Rivas	Lina Rivas
-+Lina Rivas 2
 Kleider	Kleider
 Maria Paola Segura	María Paola Segura
 Diana Peña	Diana Peña
@@ -17,5 +17,5 @@ Nelson Caicedo	Nelson Caicedo
 Carolina Mora	Carolina Mora
 Katherine Chavarriaga	Katherine Chavarriaga
 Flor Magnolia	Flor Magnolia
-Hermana Helena	Su hermana
-Esposo de Helena	Su esposo
+Hermana Helena	-
+Esposo de Helena	-

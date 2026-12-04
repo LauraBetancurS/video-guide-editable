@@ -1,13 +1,12 @@
 // 👉 AQUÍ SE REEMPLAZA ESTE CONTENIDO
 // INICIO — despedida de Helena (fondo azul → blanco → negro para el corte)
 // 1. "Hay personas… / …que dejan huella."  ("huella" en amarillo, con subrayado)
-// 2. "Clase tras clase, / semestre tras semestre, / nos enseñaste a llegar lejos."  (la cenefa avanza como un trayecto;
-//    "lejos" entra en un bloque blanco)
+// 2. "Clase tras clase, / semestre tras semestre, / nos enseñaste a llegar lejos."  ("lejos" entra en un bloque blanco)
 // 3. Círculo blanco: "Helena," letra por letra en azul + "estas son algunas palabras / de quienes más te quieren." + corazón
 // 4. Fundido a negro (aquí se corta para poner los videos) y, justo antes del cierre, el azul vuelve.
 import type { Frame, PostOverrides } from '../engine/scene';
 import { C, Plate, at, clamp, decor, doodle, ease, float, inn, kinetic, measureText, spoken, type KWordT } from './_kit';
-import { MX, cenefa, letras, salida } from './_monitoria';
+import { MX, letras, salida } from './_monitoria';
 
 export default class M1 extends Plate {
   override footer = false;
@@ -58,18 +57,14 @@ export default class M1 extends Plate {
     // 2 — Clase tras clase, semestre tras semestre, nos enseñaste a llegar lejos.
     if (t > this.outA && t < this.outB + 0.5) {
       at(c, 0, float(t, 1, 4, 0.9), salida(t, this.outB), () => {
-        kinetic(c, t, this.l3, MX, 330, { w: 700, size: 100, col: C.blanco });
-        kinetic(c, t, this.l4, MX, 460, { w: 700, size: 100, col: C.blanco });
-        const w5 = kinetic(c, t, this.l5, MX, 650, { w: 800, size: 112, col: C.blanco });
+        kinetic(c, t, this.l3, MX, 400, { w: 700, size: 100, col: C.blanco });
+        kinetic(c, t, this.l4, MX, 530, { w: 700, size: 100, col: C.blanco });
+        const w5 = kinetic(c, t, this.l5, MX, 720, { w: 800, size: 112, col: C.blanco });
         // "lejos." en un bloque blanco (logo positivo: azul sobre blanco)
         const xl = MX + w5 + measureText(c, ' ', 800, 112) + 30, wl = measureText(c, 'lejos.', 800, 112);
         const kb = ease.outCubic(clamp((t - this.l5b[0]!.at + 0.12) / 0.4));
-        if (kb > 0) { c.fillStyle = C.blanco; c.fillRect(xl - 22, 650 - 98, (wl + 44) * kb, 128); }
-        kinetic(c, t, this.l5b, xl, 650, { w: 800, size: 112, col: C.azul });
-        // la cenefa avanza con cada palabra: el trayecto
-        const ws = [...this.l3, ...this.l4, ...this.l5, ...this.l5b];
-        const k = ws.reduce((a, w) => a + inn(t, w.at, 0.6), 0) / ws.length;
-        cenefa(c, MX, 820, 1920 - 2 * MX, 70, k, C.blanco, 16, 7);
+        if (kb > 0) { c.fillStyle = C.blanco; c.fillRect(xl - 22, 720 - 98, (wl + 44) * kb, 128); }
+        kinetic(c, t, this.l5b, xl, 720, { w: 800, size: 112, col: C.azul });
       });
     }
 
@@ -85,7 +80,6 @@ export default class M1 extends Plate {
       kinetic(c, t, this.l7, MX, 660 + fy, { w: 500, size: 66, col: C.negro });
       const w8 = kinetic(c, t, this.l8, MX, 750 + fy, { w: 700, size: 66, col: C.azul });
       doodle(c, 'heart', MX + w8 + 60, 728 + fy, 30, C.naranja, ease.inOutCubic(clamp((t - this.tFin - 0.1) / 0.7)));
-      cenefa(c, MX, 860, 560, 40, inn(t, this.tHelena + 0.3, 0.9), C.azul, 10, 6);
       c.restore();
     }
 

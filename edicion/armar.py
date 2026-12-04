@@ -19,7 +19,16 @@ from PIL import ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 FPS = 30
 AZUL = '0x5454E9'
-INTRO_FIN, OUTRO_INICIO = 24.94, 26.4   # cortes dentro de out/video.mp4 (ver guion/voz.txt)
+def cortes_animacion():
+    """Dónde cortar out/video.mp4, a partir de los tiempos de data/lyrics.json (mismos cálculos que m1_inicio.ts):
+    el inicio termina cuando la pantalla ya está negra; el cierre empieza 1 s antes de que vuelva el azul."""
+    lines = json.loads((ROOT / 'data' / 'lyrics.json').read_text(encoding='utf-8'))['lines']
+    fin = next(l for l in lines if 'quienes más te quieren' in l['text'])['end']
+    gracias = next(l for l in lines if 'Gracias por enseñarnos' in l['text'])['start']
+    return round(fin + 2.8 + 0.75, 3), round(gracias - 0.7 - 1.0, 3)
+
+# Música de fondo: volumen en el inicio/cierre (ALTO) y debajo de las voces (BAJO), con rampas suaves
+MUSICA_ALTO, MUSICA_BAJO, RAMPA = 0.75, 0.11, 1.6
 ST_N, ST_CUBRE = 36, 19                 # la transición dura 36 cuadros; en el 19 la pantalla está toda azul
 NOMBRE_DESDE, NOMBRE_HASTA = 0.7, 5.4   # cuándo se ve el nombre (s desde el inicio del clip)
 
@@ -28,7 +37,7 @@ CORRECCIONES = {
     r'\bElena\b': 'Helena', r'\bIcessi\b': 'Icesi', r'\bIcesy\b': 'Icesi', r'\bICESI\b': 'Icesi',
     r'Universidad de Icesi': 'Universidad Icesi', r'\bProf\. Helena': 'Profe Helena',
     # errores puntuales de la transcripción
-    'parecen hartísimos': 'parecen áridos', 'a la ausencia en': 'a la docencia en', 'Rezas por inspirarme': 'Gracias por inspirarme',
+    'a la ausencia en': 'a la docencia en', 'Rezas por inspirarme': 'Gracias por inspirarme',
     'va a estar muy agradecido': 'voy a estar muy agradecido', 'muchas religiones': 'muchas bendiciones',
     'a forzar otros caminos': 'a forjar otros caminos', 'lo persona, lo profesional': 'la persona, la profesional',
     'para las que necesites': 'para lo que necesites', 'bendiga hoy siempre': 'bendiga hoy y siempre', 'Hola L,': 'Hola, Hele,',
@@ -136,13 +145,14 @@ def leer_orden():
         if p[0].startswith('+'):
             grupos[-1]['files'].append(p[0][1:])
         else:
-            grupos.append({'files': [p[0]], 'nombre': p[1] if len(p) > 1 else p[0], 'sub': p[2] if len(p) > 2 else ''})
+            grupos.append({'files': [p[0]], 'nombre': '' if len(p) > 1 and p[1].strip() == '-' else (p[1] if len(p) > 1 else p[0]), 'sub': p[2] if len(p) > 2 else ''})
     return grupos
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--clips', default=str(ROOT.parent / 'clips'))
+    ap.add_argument('--musica', default=None, help='mp3 de fondo (por defecto clips/musica.mp3 si existe)')
     ap.add_argument('--solo', type=int, nargs='*', help='armar solo estos clips (1 = el primero), para revisar')
     a = ap.parse_args()
     CL = Path(a.clips); fonts = CL / 'fonts'
@@ -152,6 +162,7 @@ def main():
     partes = []
 
     # inicio (termina en negro) y cierre (empieza en negro → azul), sin sonido
+    INTRO_FIN, OUTRO_INICIO = cortes_animacion()
     cortes = {'00_inicio': ['-i', str(video), '-t', str(INTRO_FIN)], '99_cierre': ['-ss', str(OUTRO_INICIO), '-i', str(video)]}
     for nombre, args in cortes.items():
         out = tmp / f'{nombre}.mp4'
@@ -174,7 +185,14 @@ def main():
         N = int(off * FPS)
         D = N / FPS
         ass = tmp / f'{gi + 1:02d}.ass'
+        antes = ass.read_text(encoding='utf-8') if ass.exists() else None
         hacer_ass(ass, words, g['nombre'], g['sub'], fonts)
+        firma = tmp / f'{gi + 1:02d}.firma'
+        clave = '|'.join(g['files']) + f'|{primero}|{ultimo}'
+        if out.exists() and antes == ass.read_text(encoding='utf-8') and firma.exists() and firma.read_text() == clave:
+            print(f'[{gi + 1}/{n}] {g["nombre"] or g["files"][0]}: sin cambios', flush=True)
+            partes.append(out); continue
+        firma.write_text(clave)
         # filtros
         fc = []
         for i in range(len(ins)):
@@ -218,7 +236,22 @@ def main():
     lst = tmp / 'lista.txt'
     lst.write_text(''.join(f"file '{p}'\n" for p in partes))
     final = ROOT / 'out' / ('video-completo.mp4' if not a.solo else 'video-prueba.mp4')
-    run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', str(lst), '-c', 'copy', '-movflags', '+faststart', str(final)])
+    voz = tmp / 'sin_musica.mp4'
+    run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', str(lst), '-c', 'copy', str(voz)])
+    musica = Path(a.musica) if a.musica else CL / 'musica.mp3'
+    if musica.exists():
+        D = dur(voz)
+        ti = dur(partes[0])                      # termina el inicio
+        to = D - dur(partes[-1])                 # empieza el cierre
+        k = f"max(clip(({ti}+{RAMPA / 2}-t)/{RAMPA},0,1),clip((t-({to}-{RAMPA / 2}))/{RAMPA},0,1))"
+        fc = (f"[1:a]loudnorm=I=-20:TP=-2:LRA=11,aresample=48000,aformat=channel_layouts=stereo,atrim=0:{D},"
+              f"volume=eval=frame:volume='{MUSICA_BAJO}+({MUSICA_ALTO}-{MUSICA_BAJO})*{k}',"
+              f"afade=t=in:d=1.5,afade=t=out:st={D - 4}:d=4[m];"
+              f"[0:a][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]")
+        run(['ffmpeg', '-y', '-v', 'error', '-i', str(voz), '-i', str(musica), '-filter_complex', fc,
+             '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', str(final)])
+    else:
+        run(['ffmpeg', '-y', '-v', 'error', '-i', str(voz), '-c', 'copy', '-movflags', '+faststart', str(final)])
     print(f'listo: {final} ({dur(final) / 60:.1f} min)')
 
 
