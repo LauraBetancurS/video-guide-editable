@@ -244,11 +244,11 @@ def main():
         ti = dur(partes[0])                      # termina el inicio
         to = D - dur(partes[-1])                 # empieza el cierre
         k = f"max(clip(({ti}+{RAMPA / 2}-t)/{RAMPA},0,1),clip((t-({to}-{RAMPA / 2}))/{RAMPA},0,1))"
-        fc = (f"[1:a]loudnorm=I=-20:TP=-2:LRA=11,aresample=48000,aformat=channel_layouts=stereo,atrim=0:{D},"
+        fc = (f"[1:a]atrim=0:{D},asetpts=PTS-STARTPTS,loudnorm=I=-20:TP=-2:LRA=11,aresample=48000,aformat=channel_layouts=stereo,"
               f"volume=eval=frame:volume='{MUSICA_BAJO}+({MUSICA_ALTO}-{MUSICA_BAJO})*{k}',"
               f"afade=t=in:d=1.5,afade=t=out:st={D - 4}:d=4[m];"
               f"[0:a][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]")
-        run(['ffmpeg', '-y', '-v', 'error', '-i', str(voz), '-i', str(musica), '-filter_complex', fc,
+        run(['ffmpeg', '-y', '-v', 'error', '-i', str(voz), '-stream_loop', '-1', '-i', str(musica), '-filter_complex', fc,
              '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', str(final)])
     else:
         run(['ffmpeg', '-y', '-v', 'error', '-i', str(voz), '-c', 'copy', '-movflags', '+faststart', str(final)])
