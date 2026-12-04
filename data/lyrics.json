@@ -1,1145 +1,365 @@
 {
- "source": "align_vo.py (wav2vec2-base-960h CTC)",
+ "source": "placeholder_vo.py (provisional, no voiceover yet)",
  "lines": [
   {
-   "text": "Imagina que le pides a un asistente de IA que te compre unos tiquetes.",
-   "start": 3.26,
-   "end": 7.02,
+   "text": "Hay personas…",
+   "start": 0.8,
+   "end": 1.745,
    "words": [
     {
-     "w": "Imagina",
-     "start": 3.26,
-     "end": 3.72
+     "w": "Hay",
+     "start": 0.8,
+     "end": 1.088
     },
     {
-     "w": "que",
-     "start": 3.72,
-     "end": 3.86
+     "w": "personas…",
+     "start": 1.113,
+     "end": 1.745
+    }
+   ]
+  },
+  {
+   "text": "…que dejan huella.",
+   "start": 2.7,
+   "end": 4.151,
+   "words": [
+    {
+     "w": "…que",
+     "start": 2.7,
+     "end": 3.076
     },
     {
-     "w": "le",
-     "start": 3.86,
-     "end": 3.98
+     "w": "dejan",
+     "start": 3.109,
+     "end": 3.548
     },
     {
-     "w": "pides",
-     "start": 3.98,
-     "end": 4.28
+     "w": "huella.",
+     "start": 3.586,
+     "end": 4.151
+    }
+   ]
+  },
+  {
+   "text": "Clase tras clase,",
+   "start": 5.8,
+   "end": 7.254,
+   "words": [
+    {
+     "w": "Clase",
+     "start": 5.8,
+     "end": 6.26
+    },
+    {
+     "w": "tras",
+     "start": 6.3,
+     "end": 6.694
+    },
+    {
+     "w": "clase,",
+     "start": 6.729,
+     "end": 7.254
+    }
+   ]
+  },
+  {
+   "text": "semestre tras semestre,",
+   "start": 8.2,
+   "end": 9.651,
+   "words": [
+    {
+     "w": "semestre",
+     "start": 8.2,
+     "end": 8.711
+    },
+    {
+     "w": "tras",
+     "start": 8.756,
+     "end": 9.062
+    },
+    {
+     "w": "semestre,",
+     "start": 9.089,
+     "end": 9.651
+    }
+   ]
+  },
+  {
+   "text": "nos enseñaste a llegar lejos.",
+   "start": 10.6,
+   "end": 13.054,
+   "words": [
+    {
+     "w": "nos",
+     "start": 10.6,
+     "end": 10.929
+    },
+    {
+     "w": "enseñaste",
+     "start": 10.957,
+     "end": 11.68
     },
     {
      "w": "a",
-     "start": 4.28,
-     "end": 4.34
+     "start": 11.743,
+     "end": 11.94
     },
     {
-     "w": "un",
-     "start": 4.34,
-     "end": 4.52
+     "w": "llegar",
+     "start": 11.957,
+     "end": 12.483
     },
     {
-     "w": "asistente",
-     "start": 4.52,
-     "end": 5.12
+     "w": "lejos.",
+     "start": 12.529,
+     "end": 13.054
+    }
+   ]
+  },
+  {
+   "text": "Helena,",
+   "start": 14.7,
+   "end": 15.16,
+   "words": [
+    {
+     "w": "Helena,",
+     "start": 14.7,
+     "end": 15.16
+    }
+   ]
+  },
+  {
+   "text": "estas son algunas palabras",
+   "start": 16.1,
+   "end": 18.048,
+   "words": [
+    {
+     "w": "estas",
+     "start": 16.1,
+     "end": 16.515
     },
+    {
+     "w": "son",
+     "start": 16.552,
+     "end": 16.848
+    },
+    {
+     "w": "algunas",
+     "start": 16.874,
+     "end": 17.408
+    },
+    {
+     "w": "palabras",
+     "start": 17.455,
+     "end": 18.048
+    }
+   ]
+  },
+  {
+   "text": "de quienes más te quieren.",
+   "start": 19.0,
+   "end": 21.438,
+   "words": [
     {
      "w": "de",
-     "start": 5.12,
-     "end": 5.28
+     "start": 19.0,
+     "end": 19.288
     },
     {
-     "w": "IA",
-     "start": 5.28,
-     "end": 5.64,
-     "syl": [
-      [
-       5.28,
-       5.46
-      ],
-      [
-       5.46,
-       5.64
-      ]
-     ]
+     "w": "quienes",
+     "start": 19.313,
+     "end": 19.959
     },
     {
-     "w": "que",
-     "start": 5.64,
-     "end": 5.78
+     "w": "más",
+     "start": 20.016,
+     "end": 20.375
     },
     {
      "w": "te",
-     "start": 5.78,
-     "end": 5.85
+     "start": 20.406,
+     "end": 20.694
     },
     {
-     "w": "compre",
-     "start": 5.94,
-     "end": 6.3
-    },
-    {
-     "w": "unos",
-     "start": 6.3,
-     "end": 6.5
-    },
-    {
-     "w": "tiquetes.",
-     "start": 6.5,
-     "end": 7.02
+     "w": "quieren.",
+     "start": 20.719,
+     "end": 21.438
     }
    ]
   },
   {
-   "text": "Sabes que es tu agente.",
-   "start": 7.29,
-   "end": 8.43,
+   "text": "Gracias por enseñarnos",
+   "start": 28.1,
+   "end": 29.545,
    "words": [
     {
-     "w": "Sabes",
-     "start": 7.29,
-     "end": 7.68
+     "w": "Gracias",
+     "start": 28.1,
+     "end": 28.578
     },
     {
-     "w": "que",
-     "start": 7.68,
-     "end": 7.86
+     "w": "por",
+     "start": 28.619,
+     "end": 28.885
     },
     {
-     "w": "es",
-     "start": 7.86,
-     "end": 7.94
-    },
-    {
-     "w": "tu",
-     "start": 7.94,
-     "end": 8.1
-    },
-    {
-     "w": "agente.",
-     "start": 8.1,
-     "end": 8.43
+     "w": "enseñarnos",
+     "start": 28.908,
+     "end": 29.545
     }
    ]
   },
   {
-   "text": "Pero, ¿sabes hasta dónde puede gastar, con qué tarjeta y si debía preguntarte antes?",
-   "start": 8.72,
-   "end": 14.45,
+   "text": "con paciencia,",
+   "start": 30.5,
+   "end": 31.444,
    "words": [
-    {
-     "w": "Pero,",
-     "start": 8.72,
-     "end": 9.24
-    },
-    {
-     "w": "¿sabes",
-     "start": 9.24,
-     "end": 9.68
-    },
-    {
-     "w": "hasta",
-     "start": 9.68,
-     "end": 10.04
-    },
-    {
-     "w": "dónde",
-     "start": 10.04,
-     "end": 10.43
-    },
-    {
-     "w": "puede",
-     "start": 10.43,
-     "end": 10.74
-    },
-    {
-     "w": "gastar,",
-     "start": 10.74,
-     "end": 11.22
-    },
     {
      "w": "con",
-     "start": 11.48,
-     "end": 11.73
+     "start": 30.5,
+     "end": 30.771
     },
     {
-     "w": "qué",
-     "start": 11.73,
-     "end": 11.92
-    },
-    {
-     "w": "tarjeta",
-     "start": 11.92,
-     "end": 12.57
-    },
-    {
-     "w": "y",
-     "start": 12.57,
-     "end": 12.78
-    },
-    {
-     "w": "si",
-     "start": 12.78,
-     "end": 13.12
-    },
-    {
-     "w": "debía",
-     "start": 13.12,
-     "end": 13.42
-    },
-    {
-     "w": "preguntarte",
-     "start": 13.42,
-     "end": 14.06
-    },
-    {
-     "w": "antes?",
-     "start": 14.06,
-     "end": 14.45
+     "w": "paciencia,",
+     "start": 30.794,
+     "end": 31.444
     }
    ]
   },
   {
-   "text": "Identificar a un agente ya no es suficiente.",
-   "start": 14.74,
-   "end": 17.19,
+   "text": "con pasión,",
+   "start": 32.4,
+   "end": 33.349,
    "words": [
     {
-     "w": "Identificar",
-     "start": 14.74,
-     "end": 15.24
+     "w": "con",
+     "start": 32.4,
+     "end": 32.729
     },
     {
-     "w": "a",
-     "start": 15.24,
-     "end": 15.44
-    },
-    {
-     "w": "un",
-     "start": 15.44,
-     "end": 15.62
-    },
-    {
-     "w": "agente",
-     "start": 15.62,
-     "end": 16.18
-    },
-    {
-     "w": "ya",
-     "start": 16.18,
-     "end": 16.44
-    },
-    {
-     "w": "no",
-     "start": 16.44,
-     "end": 16.58
-    },
-    {
-     "w": "es",
-     "start": 16.58,
-     "end": 16.68
-    },
-    {
-     "w": "suficiente.",
-     "start": 16.68,
-     "end": 17.19
+     "w": "pasión,",
+     "start": 32.757,
+     "end": 33.349
     }
    ]
   },
   {
-   "text": "Según Experian, en 2026 el fraude a través de agentes de IA es el riesgo número uno.",
-   "start": 17.67,
-   "end": 23.85,
+   "text": "con el corazón.",
+   "start": 34.3,
+   "end": 35.737,
    "words": [
     {
-     "w": "Según",
-     "start": 17.67,
-     "end": 18.04
-    },
-    {
-     "w": "Experian,",
-     "start": 18.04,
-     "end": 18.75
-    },
-    {
-     "w": "en",
-     "start": 18.75,
-     "end": 18.9
-    },
-    {
-     "w": "2026",
-     "start": 18.9,
-     "end": 20.04,
-     "syl": [
-      [
-       18.9,
-       19.1
-      ],
-      [
-       19.1,
-       19.32
-      ],
-      [
-       19.32,
-       20.04
-      ]
-     ]
+     "w": "con",
+     "start": 34.3,
+     "end": 34.663
     },
     {
      "w": "el",
-     "start": 20.04,
-     "end": 20.21
+     "start": 34.695,
+     "end": 34.985
     },
     {
-     "w": "fraude",
-     "start": 20.21,
-     "end": 20.66
-    },
-    {
-     "w": "a",
-     "start": 20.66,
-     "end": 20.72
-    },
-    {
-     "w": "través",
-     "start": 20.72,
-     "end": 21.08
-    },
-    {
-     "w": "de",
-     "start": 21.08,
-     "end": 21.24
-    },
-    {
-     "w": "agentes",
-     "start": 21.24,
-     "end": 21.62
-    },
-    {
-     "w": "de",
-     "start": 21.62,
-     "end": 21.78
-    },
-    {
-     "w": "IA",
-     "start": 21.78,
-     "end": 22.17,
-     "syl": [
-      [
-       21.78,
-       21.98
-      ],
-      [
-       21.98,
-       22.17
-      ]
-     ]
-    },
-    {
-     "w": "es",
-     "start": 22.17,
-     "end": 22.32
-    },
-    {
-     "w": "el",
-     "start": 22.32,
-     "end": 22.54
-    },
-    {
-     "w": "riesgo",
-     "start": 22.54,
-     "end": 23.08
-    },
-    {
-     "w": "número",
-     "start": 23.08,
-     "end": 23.64
-    },
-    {
-     "w": "uno.",
-     "start": 23.64,
-     "end": 23.85
+     "w": "corazón.",
+     "start": 35.011,
+     "end": 35.737
     }
    ]
   },
   {
-   "text": "Los deepfakes son el número dos.",
-   "start": 24.13,
-   "end": 26.13,
-   "words": [
-    {
-     "w": "Los",
-     "start": 24.13,
-     "end": 24.34
-    },
-    {
-     "w": "deepfakes",
-     "start": 24.34,
-     "end": 25.01,
-     "syl": [
-      [
-       24.34,
-       24.51
-      ],
-      [
-       24.62,
-       25.01
-      ]
-     ]
-    },
-    {
-     "w": "son",
-     "start": 25.01,
-     "end": 25.3
-    },
-    {
-     "w": "el",
-     "start": 25.3,
-     "end": 25.44
-    },
-    {
-     "w": "número",
-     "start": 25.44,
-     "end": 25.8
-    },
-    {
-     "w": "dos.",
-     "start": 25.8,
-     "end": 26.13
-    }
-   ]
-  },
-  {
-   "text": "Y grandes comercios como Amazon ya están bloqueando a los agentes de terceros.",
-   "start": 26.32,
-   "end": 30.22,
-   "words": [
-    {
-     "w": "Y",
-     "start": 26.32,
-     "end": 26.48
-    },
-    {
-     "w": "grandes",
-     "start": 26.48,
-     "end": 26.9
-    },
-    {
-     "w": "comercios",
-     "start": 26.9,
-     "end": 27.38
-    },
-    {
-     "w": "como",
-     "start": 27.38,
-     "end": 27.72
-    },
-    {
-     "w": "Amazon",
-     "start": 27.72,
-     "end": 28.18
-    },
-    {
-     "w": "ya",
-     "start": 28.18,
-     "end": 28.38
-    },
-    {
-     "w": "están",
-     "start": 28.38,
-     "end": 28.64
-    },
-    {
-     "w": "bloqueando",
-     "start": 28.64,
-     "end": 29.12
-    },
-    {
-     "w": "a",
-     "start": 29.12,
-     "end": 29.2
-    },
-    {
-     "w": "los",
-     "start": 29.2,
-     "end": 29.36
-    },
-    {
-     "w": "agentes",
-     "start": 29.36,
-     "end": 29.76
-    },
-    {
-     "w": "de",
-     "start": 29.76,
-     "end": 29.88
-    },
-    {
-     "w": "terceros.",
-     "start": 29.88,
-     "end": 30.22
-    }
-   ]
-  },
-  {
-   "text": "El reto pasa de autenticar a gobernar la delegación.",
-   "start": 30.8,
-   "end": 34.14,
-   "words": [
-    {
-     "w": "El",
-     "start": 30.8,
-     "end": 31.0
-    },
-    {
-     "w": "reto",
-     "start": 31.0,
-     "end": 31.3
-    },
-    {
-     "w": "pasa",
-     "start": 31.3,
-     "end": 31.6
-    },
-    {
-     "w": "de",
-     "start": 31.6,
-     "end": 31.72
-    },
-    {
-     "w": "autenticar",
-     "start": 31.72,
-     "end": 32.45
-    },
-    {
-     "w": "a",
-     "start": 32.56,
-     "end": 32.74
-    },
-    {
-     "w": "gobernar",
-     "start": 32.74,
-     "end": 33.18
-    },
-    {
-     "w": "la",
-     "start": 33.18,
-     "end": 33.34
-    },
-    {
-     "w": "delegación.",
-     "start": 33.34,
-     "end": 34.14
-    }
-   ]
-  },
-  {
-   "text": "Eso quiere decir definir qué puede hacer el agente: hasta qué monto, en qué comercios, en qué horarios y cuándo debe escalarle la decisión a la persona.",
-   "start": 34.47,
-   "end": 43.78,
-   "words": [
-    {
-     "w": "Eso",
-     "start": 34.47,
-     "end": 34.7
-    },
-    {
-     "w": "quiere",
-     "start": 34.7,
-     "end": 34.96
-    },
-    {
-     "w": "decir",
-     "start": 34.96,
-     "end": 35.34
-    },
-    {
-     "w": "definir",
-     "start": 35.34,
-     "end": 35.82
-    },
-    {
-     "w": "qué",
-     "start": 35.98,
-     "end": 36.14
-    },
-    {
-     "w": "puede",
-     "start": 36.14,
-     "end": 36.46
-    },
-    {
-     "w": "hacer",
-     "start": 36.46,
-     "end": 36.72
-    },
-    {
-     "w": "el",
-     "start": 36.72,
-     "end": 36.86
-    },
-    {
-     "w": "agente:",
-     "start": 36.86,
-     "end": 37.16
-    },
-    {
-     "w": "hasta",
-     "start": 37.55,
-     "end": 37.9
-    },
-    {
-     "w": "qué",
-     "start": 37.9,
-     "end": 38.12
-    },
-    {
-     "w": "monto,",
-     "start": 38.12,
-     "end": 38.6
-    },
-    {
-     "w": "en",
-     "start": 38.7,
-     "end": 38.92
-    },
-    {
-     "w": "qué",
-     "start": 38.92,
-     "end": 39.11
-    },
-    {
-     "w": "comercios,",
-     "start": 39.11,
-     "end": 39.77
-    },
-    {
-     "w": "en",
-     "start": 39.87,
-     "end": 40.1
-    },
-    {
-     "w": "qué",
-     "start": 40.1,
-     "end": 40.32
-    },
-    {
-     "w": "horarios",
-     "start": 40.32,
-     "end": 40.77
-    },
-    {
-     "w": "y",
-     "start": 41.04,
-     "end": 41.13
-    },
-    {
-     "w": "cuándo",
-     "start": 41.24,
-     "end": 41.68
-    },
-    {
-     "w": "debe",
-     "start": 41.68,
-     "end": 41.9
-    },
-    {
-     "w": "escalarle",
-     "start": 41.9,
-     "end": 42.46
-    },
-    {
-     "w": "la",
-     "start": 42.46,
-     "end": 42.6
-    },
-    {
-     "w": "decisión",
-     "start": 42.6,
-     "end": 43.12
-    },
-    {
-     "w": "a",
-     "start": 43.12,
-     "end": 43.2
-    },
-    {
-     "w": "la",
-     "start": 43.2,
-     "end": 43.3
-    },
-    {
-     "w": "persona.",
-     "start": 43.3,
-     "end": 43.78
-    }
-   ]
-  },
-  {
-   "text": "Y cada acción tiene que quedar registrada: qué pidió el usuario, qué interpretó el agente y qué ejecutó al final.",
-   "start": 44.02,
-   "end": 51.02,
-   "words": [
-    {
-     "w": "Y",
-     "start": 44.02,
-     "end": 44.11
-    },
-    {
-     "w": "cada",
-     "start": 44.24,
-     "end": 44.54
-    },
-    {
-     "w": "acción",
-     "start": 44.54,
-     "end": 45.08
-    },
-    {
-     "w": "tiene",
-     "start": 45.08,
-     "end": 45.4
-    },
-    {
-     "w": "que",
-     "start": 45.4,
-     "end": 45.54
-    },
-    {
-     "w": "quedar",
-     "start": 45.54,
-     "end": 45.9
-    },
-    {
-     "w": "registrada:",
-     "start": 45.9,
-     "end": 46.5
-    },
-    {
-     "w": "qué",
-     "start": 46.8,
-     "end": 47.0
-    },
-    {
-     "w": "pidió",
-     "start": 47.0,
-     "end": 47.26
-    },
-    {
-     "w": "el",
-     "start": 47.26,
-     "end": 47.4
-    },
-    {
-     "w": "usuario,",
-     "start": 47.4,
-     "end": 47.93
-    },
-    {
-     "w": "qué",
-     "start": 48.16,
-     "end": 48.28
-    },
-    {
-     "w": "interpretó",
-     "start": 48.28,
-     "end": 48.86
-    },
-    {
-     "w": "el",
-     "start": 48.86,
-     "end": 49.0
-    },
-    {
-     "w": "agente",
-     "start": 49.0,
-     "end": 49.58
-    },
-    {
-     "w": "y",
-     "start": 49.58,
-     "end": 49.6
-    },
-    {
-     "w": "qué",
-     "start": 49.84,
-     "end": 50.06
-    },
-    {
-     "w": "ejecutó",
-     "start": 50.06,
-     "end": 50.56
-    },
-    {
-     "w": "al",
-     "start": 50.56,
-     "end": 50.66
-    },
-    {
-     "w": "final.",
-     "start": 50.66,
-     "end": 51.02
-    }
-   ]
-  },
-  {
-   "text": "Para bancos y comercios hay dos extremos que evitar: bloquear toda la automatización o permitirla sin control.",
-   "start": 51.4,
-   "end": 57.92,
-   "words": [
-    {
-     "w": "Para",
-     "start": 51.4,
-     "end": 51.68
-    },
-    {
-     "w": "bancos",
-     "start": 51.68,
-     "end": 52.02
-    },
-    {
-     "w": "y",
-     "start": 52.02,
-     "end": 52.1
-    },
-    {
-     "w": "comercios",
-     "start": 52.1,
-     "end": 52.69
-    },
-    {
-     "w": "hay",
-     "start": 52.69,
-     "end": 52.92
-    },
-    {
-     "w": "dos",
-     "start": 52.92,
-     "end": 53.22
-    },
-    {
-     "w": "extremos",
-     "start": 53.22,
-     "end": 53.68
-    },
-    {
-     "w": "que",
-     "start": 53.68,
-     "end": 53.82
-    },
-    {
-     "w": "evitar:",
-     "start": 53.82,
-     "end": 54.15
-    },
-    {
-     "w": "bloquear",
-     "start": 54.47,
-     "end": 54.99
-    },
-    {
-     "w": "toda",
-     "start": 55.14,
-     "end": 55.34
-    },
-    {
-     "w": "la",
-     "start": 55.34,
-     "end": 55.48
-    },
-    {
-     "w": "automatización",
-     "start": 55.48,
-     "end": 56.46
-    },
-    {
-     "w": "o",
-     "start": 56.61,
-     "end": 56.72
-    },
-    {
-     "w": "permitirla",
-     "start": 56.72,
-     "end": 57.36
-    },
-    {
-     "w": "sin",
-     "start": 57.36,
-     "end": 57.52
-    },
-    {
-     "w": "control.",
-     "start": 57.52,
-     "end": 57.92
-    }
-   ]
-  },
-  {
-   "text": "Lo que se necesita son permisos granulares según el nivel de riesgo, y no listas binarias de \"humano o bot\".",
-   "start": 58.3,
-   "end": 64.9,
+   "text": "Lo que sembraste",
+   "start": 37.4,
+   "end": 38.834,
    "words": [
     {
      "w": "Lo",
-     "start": 58.3,
-     "end": 58.44
+     "start": 37.4,
+     "end": 37.676
     },
     {
      "w": "que",
-     "start": 58.44,
-     "end": 58.56
+     "start": 37.7,
+     "end": 38.045
     },
+    {
+     "w": "sembraste",
+     "start": 38.075,
+     "end": 38.834
+    }
+   ]
+  },
+  {
+   "text": "se queda con nosotros.",
+   "start": 39.8,
+   "end": 41.735,
+   "words": [
     {
      "w": "se",
-     "start": 58.56,
-     "end": 58.68
+     "start": 39.8,
+     "end": 40.073
     },
     {
-     "w": "necesita",
-     "start": 58.68,
-     "end": 59.28
-    },
-    {
-     "w": "son",
-     "start": 59.28,
-     "end": 59.44
-    },
-    {
-     "w": "permisos",
-     "start": 59.44,
-     "end": 60.0
-    },
-    {
-     "w": "granulares",
-     "start": 60.0,
-     "end": 60.78
-    },
-    {
-     "w": "según",
-     "start": 60.78,
-     "end": 61.2
-    },
-    {
-     "w": "el",
-     "start": 61.2,
-     "end": 61.3
-    },
-    {
-     "w": "nivel",
-     "start": 61.3,
-     "end": 61.6
-    },
-    {
-     "w": "de",
-     "start": 61.6,
-     "end": 61.76
-    },
-    {
-     "w": "riesgo,",
-     "start": 61.76,
-     "end": 62.15
-    },
-    {
-     "w": "y",
-     "start": 62.42,
-     "end": 62.58
-    },
-    {
-     "w": "no",
-     "start": 62.58,
-     "end": 62.78
-    },
-    {
-     "w": "listas",
-     "start": 62.78,
-     "end": 63.14
-    },
-    {
-     "w": "binarias",
-     "start": 63.14,
-     "end": 63.66
-    },
-    {
-     "w": "de",
-     "start": 63.66,
-     "end": 63.94
-    },
-    {
-     "w": "\"humano",
-     "start": 63.94,
-     "end": 64.47
-    },
-    {
-     "w": "o",
-     "start": 64.57,
-     "end": 64.72
-    },
-    {
-     "w": "bot\".",
-     "start": 64.72,
-     "end": 64.9
-    }
-   ]
-  },
-  {
-   "text": "El agente confiable no será el que demuestre su identidad una sola vez.",
-   "start": 65.34,
-   "end": 69.26,
-   "words": [
-    {
-     "w": "El",
-     "start": 65.34,
-     "end": 65.48
-    },
-    {
-     "w": "agente",
-     "start": 65.48,
-     "end": 65.86
-    },
-    {
-     "w": "confiable",
-     "start": 65.86,
-     "end": 66.58
-    },
-    {
-     "w": "no",
-     "start": 66.58,
-     "end": 66.76
-    },
-    {
-     "w": "será",
-     "start": 66.76,
-     "end": 66.94
-    },
-    {
-     "w": "el",
-     "start": 66.94,
-     "end": 67.06
-    },
-    {
-     "w": "que",
-     "start": 67.06,
-     "end": 67.28
-    },
-    {
-     "w": "demuestre",
-     "start": 67.28,
-     "end": 67.68
-    },
-    {
-     "w": "su",
-     "start": 67.68,
-     "end": 67.76
-    },
-    {
-     "w": "identidad",
-     "start": 67.76,
-     "end": 68.42
-    },
-    {
-     "w": "una",
-     "start": 68.42,
-     "end": 68.72
-    },
-    {
-     "w": "sola",
-     "start": 68.72,
-     "end": 68.98
-    },
-    {
-     "w": "vez.",
-     "start": 68.98,
-     "end": 69.26
-    }
-   ]
-  },
-  {
-   "text": "Será el que pueda probar, en cada acción, que actúa con un mandato vigente, limitado y revocable.",
-   "start": 69.45,
-   "end": 75.76,
-   "words": [
-    {
-     "w": "Será",
-     "start": 69.45,
-     "end": 69.66
-    },
-    {
-     "w": "el",
-     "start": 69.66,
-     "end": 69.8
-    },
-    {
-     "w": "que",
-     "start": 69.8,
-     "end": 69.96
-    },
-    {
-     "w": "pueda",
-     "start": 69.96,
-     "end": 70.26
-    },
-    {
-     "w": "probar,",
-     "start": 70.26,
-     "end": 70.64
-    },
-    {
-     "w": "en",
-     "start": 70.84,
-     "end": 71.02
-    },
-    {
-     "w": "cada",
-     "start": 71.12,
-     "end": 71.44
-    },
-    {
-     "w": "acción,",
-     "start": 71.44,
-     "end": 71.91
-    },
-    {
-     "w": "que",
-     "start": 72.16,
-     "end": 72.32
-    },
-    {
-     "w": "actúa",
-     "start": 72.32,
-     "end": 72.64
+     "w": "queda",
+     "start": 40.096,
+     "end": 40.573
     },
     {
      "w": "con",
-     "start": 72.64,
-     "end": 72.8
+     "start": 40.615,
+     "end": 40.956
     },
     {
-     "w": "un",
-     "start": 72.8,
-     "end": 72.92
+     "w": "nosotros.",
+     "start": 40.985,
+     "end": 41.735
+    }
+   ]
+  },
+  {
+   "text": "Gracias, Helena.",
+   "start": 43.4,
+   "end": 44.362,
+   "words": [
+    {
+     "w": "Gracias,",
+     "start": 43.4,
+     "end": 43.884
     },
     {
-     "w": "mandato",
-     "start": 72.92,
-     "end": 73.38
+     "w": "Helena.",
+     "start": 43.926,
+     "end": 44.362
+    }
+   ]
+  },
+  {
+   "text": "Siempre serás parte de Icesi.",
+   "start": 45.3,
+   "end": 47.754,
+   "words": [
+    {
+     "w": "Siempre",
+     "start": 45.3,
+     "end": 45.891
     },
     {
-     "w": "vigente,",
-     "start": 73.38,
-     "end": 74.08
+     "w": "serás",
+     "start": 45.943,
+     "end": 46.403
     },
     {
-     "w": "limitado",
-     "start": 74.18,
-     "end": 74.97
+     "w": "parte",
+     "start": 46.443,
+     "end": 46.903
     },
     {
-     "w": "y",
-     "start": 74.97,
-     "end": 75.14
+     "w": "de",
+     "start": 46.943,
+     "end": 47.206
     },
     {
-     "w": "revocable.",
-     "start": 75.14,
-     "end": 75.76
+     "w": "Icesi.",
+     "start": 47.229,
+     "end": 47.754
     }
    ]
   }

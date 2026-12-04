@@ -6,8 +6,9 @@ audio/voiceover.mp3 of the same length. The scenes find their words by content, 
 voice is recorded, run align_vo.py + audio_vo.py and everything re-times itself.
 
     python3 analysis/placeholder_vo.py
+    python3 analysis/placeholder_vo.py --wps 2 --pausa-linea 0.9 --inicio 0.8 --final 6.5   # más lento, sin carátulas
 """
-import json, re, subprocess
+import argparse, json, re, subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -16,8 +17,23 @@ LINE_GAP, SCENE_GAP, LEAD, TAIL = 0.35, 0.75, 3.2, 7.1   # LEAD/TAIL: silencio p
 
 
 def main():
+    global WPS, LINE_GAP, SCENE_GAP, LEAD, TAIL
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--wps", type=float, default=WPS, help="palabras por segundo")
+    ap.add_argument("--pausa-linea", type=float, default=LINE_GAP)
+    ap.add_argument("--pausa-escena", type=float, default=SCENE_GAP)
+    ap.add_argument("--inicio", type=float, default=LEAD, help="silencio al inicio (s)")
+    ap.add_argument("--final", type=float, default=TAIL, help="silencio al final (s)")
+    a = ap.parse_args()
+    WPS, LINE_GAP, SCENE_GAP, LEAD, TAIL = a.wps, a.pausa_linea, a.pausa_escena, a.inicio, a.final
     scenes, cur = [], None
     for raw in (ROOT / "guion" / "voz.txt").read_text(encoding="utf-8").splitlines():
+        # una línea con solo <break time="Xs"/> agrega X segundos de pausa antes de la línea siguiente
+        m = re.fullmatch(r'\s*<break\s+time="([\d.]+)s"\s*/>\s*', raw)
+        if m:
+            if cur is None:
+                cur = []; scenes.append(cur)
+            cur.append(float(m.group(1))); continue
         line = re.sub(r"<break[^>]*/>", "", raw).strip()
         if line.startswith("##"):
             cur = []; scenes.append(cur); continue
@@ -31,6 +47,8 @@ def main():
         if si:
             t += SCENE_GAP - LINE_GAP
         for text in sc:
+            if isinstance(text, float):
+                t += text; continue
             words = text.split(" ")
             total = sum(len(w) + 2 for w in words)
             dur = len(words) / WPS

@@ -17,18 +17,23 @@ export const CARATULA = {
   cliente: 'Futuros Vivos',
 };
 
+/**
+ * Mostrar las carátulas de inicio y cierre. En los videos de Foresight va SIEMPRE en true.
+ * En la rama video-monitoria (despedida de Helena) va en false: no es un video de insight.
+ */
+export const CARATULAS_ON = false;
+
 // 👉 AQUÍ SE REEMPLAZA ESTE CONTENIDO → cliente, trimestre, tendencia/aprendizaje e insight.
 /** Footer de identificación (pastilla abajo a la izquierda en todas las escenas). [] para ocultarlo. */
-export const FOOTER: string[] = ['Foresight', 'Futuros Vivos', 'Aprendizaje 5 · Insight 2'];
+export const FOOTER: string[] = [];
 
 /** Estilo: 'scrapbook' (papel, cinta, marcador) o 'limpio' (flat, colores exactos de la marca). */
-export const STYLE: 'scrapbook' | 'limpio' = 'scrapbook';
+export const STYLE: 'scrapbook' | 'limpio' = 'limpio';
 
 // 👉 AQUÍ SE REEMPLAZA ESTE CONTENIDO → agrega el logo del cliente (en app/public/logos/).
 /** Logos del cierre (archivos en app/public/logos/, blancos para fondo azul). Agrega aquí el del cliente. */
 export const LOGOS: { file: string; height: number }[] = [
-  { file: 'logos/innlab_logo.svg', height: 62 },
-  { file: 'logos/icesi_logo.svg', height: 115 },
+  { file: 'logos/icesi_logo.svg', height: 150 },
 ];
 
 // 👉 AQUÍ SE REEMPLAZA ESTE CONTENIDO → tus escenas y la primera frase de cada una (las d1…d7 son del demo y quedan como ejemplo).
@@ -38,12 +43,6 @@ export const LOGOS: { file: string; height: number }[] = [
  * el corte se hace justo antes de que la voz la diga (la primera escena no lo necesita).
  */
 export const SCENES: { file: string; from?: string }[] = [
-  { file: 'a1_gancho' },
-  { file: 'a2_riesgos', from: 'Identificar a un agente' },
-  { file: 'a3_amazon', from: 'grandes comercios como Amazon' },
-  { file: 'a4_giro', from: 'El reto pasa' },
-  { file: 'a5_reglas', from: 'Eso quiere decir' },
-  { file: 'a6_registro', from: 'cada acción tiene que quedar' },
-  { file: 'a7_implicacion', from: 'Para bancos y comercios' },
-  { file: 'a8_cierre', from: 'El agente confiable' },
+  { file: 'm1_inicio' },
+  { file: 'm2_cierre', from: 'Gracias por enseñarnos' },
 ];
