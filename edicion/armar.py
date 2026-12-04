@@ -37,7 +37,7 @@ CORRECCIONES = {
     r'\bElena\b': 'Helena', r'\bIcessi\b': 'Icesi', r'\bIcesy\b': 'Icesi', r'\bICESI\b': 'Icesi',
     r'Universidad de Icesi': 'Universidad Icesi', r'\bProf\. Helena': 'Profe Helena',
     # errores puntuales de la transcripción
-    'a la ausencia en': 'a la docencia en', 'Rezas por inspirarme': 'Gracias por inspirarme',
+    'a la ausencia': 'en esencia', 'Rezas por inspirarme': 'Gracias por inspirarme',
     'va a estar muy agradecido': 'voy a estar muy agradecido', 'muchas religiones': 'muchas bendiciones',
     'a forzar otros caminos': 'a forjar otros caminos', 'lo persona, lo profesional': 'la persona, la profesional',
     'para las que necesites': 'para lo que necesites', 'bendiga hoy siempre': 'bendiga hoy y siempre', 'Hola L,': 'Hola, Hele,',
