@@ -186,26 +186,32 @@ def main():
             fc.append('[v0]null[vc]'); fc.append('[a0]anull[ac]')
         assp = str(ass).replace(':', r'\:')
         fc.append(f"[vc]ass='{assp}':fontsdir='{fonts}'[vs]")
-        cur = 'vs'
-        k = len(ins)
-        stin = []
+        fc.append(f'[ac]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,afade=t=in:d=0.15,afade=t=out:st={D - 0.35}:d=0.35,apad,atrim=0:{D}[ao]')
+        print(f'[{gi + 1}/{n}] {g["nombre"]} ({D:.1f} s)', flush=True)
+        # paso 1: clip normalizado + nombre + subtítulos + audio nivelado
+        base = tmp / f'{gi + 1:02d}_base.mp4'
+        cmd = ['ffmpeg', '-y', '-v', 'error']
+        for f in ins: cmd += ['-i', str(f)]
+        cmd += ['-filter_complex', ';'.join(fc), '-map', '[vs]', '-map', '[ao]', '-frames:v', str(N),
+                '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '12', '-pix_fmt', 'yuv420p', '-r', str(FPS), '-c:a', 'aac', '-b:a', '256k', '-ar', '48000', '-ac', '2', str(base)]
+        run(cmd)
+        # paso 2: transiciones (en un paso aparte: junto con loudnorm el overlay se desincronizaba)
+        fc, stin, cur, k = [], [], '0:v', 1
         if not primero:   # la cenefa se abre al empezar
             stin += ['-framerate', str(FPS), '-start_number', str(ST_CUBRE), '-i', str(CL / 'stinger' / 's%03d.png')]
-            fc.append(f'[{k}:v]format=rgba[sh]'); fc.append(f'[{cur}][sh]overlay=eof_action=pass[vh]'); cur = 'vh'; k += 1
+            fc.append(f'[{k}:v]format=rgba[sh]'); fc.append(f'[{cur}][sh]overlay=eof_action=pass[vh]'); k += 1
         else:
-            fc.append(f'[{cur}]fade=t=in:st=0:d=0.6[vh]'); cur = 'vh'
+            fc.append(f'[{cur}]fade=t=in:st=0:d=0.6[vh]')
+        cur = 'vh'
         if not ultimo:    # y se cierra al terminar
             stin += ['-framerate', str(FPS), '-i', str(CL / 'stinger' / 's%03d.png')]
             fc.append(f'[{k}:v]trim=end_frame={ST_CUBRE},format=rgba,setpts=PTS-STARTPTS+{(N - ST_CUBRE) / FPS}/TB[st]')
-            fc.append(f'[{cur}][st]overlay=eof_action=pass[vt]'); cur = 'vt'; k += 1
+            fc.append(f'[{cur}][st]overlay=eof_action=pass,format=yuv420p[vt]')
         else:
-            fc.append(f'[{cur}]fade=t=out:st={D - 0.8}:d=0.8[vt]'); cur = 'vt'
-        fc.append(f'[ac]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,afade=t=in:d=0.15,afade=t=out:st={D - 0.35}:d=0.35,apad,atrim=0:{D}[ao]')
-        cmd = ['ffmpeg', '-y', '-v', 'error']
-        for f in ins: cmd += ['-i', str(f)]
-        cmd += stin + ['-filter_complex', ';'.join(fc), '-map', f'[{cur}]', '-map', '[ao]', '-frames:v', str(N), *ENC, str(out)]
-        print(f'[{gi + 1}/{n}] {g["nombre"]} ({D:.1f} s)', flush=True)
-        run(cmd)
+            fc.append(f'[{cur}]fade=t=out:st={D - 0.8}:d=0.8,format=yuv420p[vt]')
+        run(['ffmpeg', '-y', '-v', 'error', '-i', str(base), *stin, '-filter_complex', ';'.join(fc), '-map', '[vt]', '-map', '0:a',
+             '-frames:v', str(N), *ENC[:10], '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-ac', '2', str(out)])
+        base.unlink()
         partes.append(out)
 
     partes.append(tmp / '99_cierre.mp4')
