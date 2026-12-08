@@ -34,7 +34,7 @@ export default class M1 extends Plate {
     this.l7 = spoken(S, 'estas son algunas palabras');
     this.l8 = spoken(S, 'de quienes más te quieren');
     this.tFin = S.line('de quienes más te quieren').end;
-    this.tNegro = this.tFin + 2.8;
+    this.tNegro = this.tFin + 1.8;
     this.tAzul = S.line('Gracias por enseñarnos').start - 0.7;
   }
 

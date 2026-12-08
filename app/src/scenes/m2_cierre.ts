@@ -32,7 +32,7 @@ export default class M2 extends Plate {
     this.g1 = spoken(S, 'Gracias, Helena', 'Gracias,', 'Gracias,');
     this.tHelena = S.word('Gracias, Helena', 'Helena').start - 0.05;
     this.l9 = spoken(S, 'Siempre serás parte de Icesi');
-    this.tLogo = S.line('Siempre serás parte de Icesi').end + 1.6;
+    this.tLogo = S.line('Siempre serás parte de Icesi').end + 1.1;
   }
 
   draw(c: CanvasRenderingContext2D, t: number, _f: Frame): PostOverrides {

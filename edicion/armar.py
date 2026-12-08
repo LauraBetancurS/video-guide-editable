@@ -17,15 +17,16 @@ from pathlib import Path
 from PIL import ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
+RECORTES = json.loads((ROOT / 'edicion' / 'recortes.json').read_text(encoding='utf-8')) if (ROOT / 'edicion' / 'recortes.json').exists() else {}
 FPS = 30
 AZUL = '0x5454E9'
 def cortes_animacion():
     """Dónde cortar out/video.mp4, a partir de los tiempos de data/lyrics.json (mismos cálculos que m1_inicio.ts):
-    el inicio termina cuando la pantalla ya está negra; el cierre empieza 1 s antes de que vuelva el azul."""
+    el inicio termina cuando la pantalla ya está negra; el cierre empieza 0,4 s antes de que vuelva el azul."""
     lines = json.loads((ROOT / 'data' / 'lyrics.json').read_text(encoding='utf-8'))['lines']
     fin = next(l for l in lines if 'quienes más te quieren' in l['text'])['end']
     gracias = next(l for l in lines if 'Gracias por enseñarnos' in l['text'])['start']
-    return round(fin + 2.8 + 0.75, 3), round(gracias - 0.7 - 1.0, 3)
+    return round(fin + 1.8 + 0.75, 3), round(gracias - 0.7 - 0.4, 3)
 
 # Música de fondo: volumen en el inicio/cierre (ALTO) y debajo de las voces (BAJO), con rampas suaves
 MUSICA_ALTO, MUSICA_BAJO, RAMPA = 0.75, 0.11, 1.6
@@ -35,7 +36,7 @@ NOMBRE_DESDE, NOMBRE_HASTA = 0.7, 5.4   # cuándo se ve el nombre (s desde el in
 # Palabras que el transcriptor suele escribir mal
 CORRECCIONES = {
     r'\bElena\b': 'Helena', r'\bIcessi\b': 'Icesi', r'\bIcesy\b': 'Icesi', r'\bICESI\b': 'Icesi',
-    r'Universidad de Icesi': 'Universidad Icesi', r'\bProf\. Helena': 'Profe Helena',
+    r'Universidad de Icesi': 'Universidad Icesi', r'\bJohandy\b': 'Joandy', r'\bProf\. Helena': 'Profe Helena',
     # errores puntuales de la transcripción
     'a la ausencia': 'a la docencia', 'Rezas por inspirarme': 'Gracias por inspirarme',
     'va a estar muy agradecido': 'voy a estar muy agradecido', 'muchas religiones': 'muchas bendiciones',
@@ -103,10 +104,13 @@ def dos_lineas(s, maxc=42):
 
 def hacer_ass(path, words, nombre, sub, fonts):
     f800 = ImageFont.truetype(str(fonts / 'PJS-800.ttf'), 60)
-    f500 = ImageFont.truetype(str(fonts / 'PJS-500.ttf'), 34)
-    tw = max(f800.getlength(nombre), f500.getlength(sub) if sub else 0)
-    x0, y0, h = 96, 740 if sub else 750, 132 if sub else 104
-    x1, y1 = x0 + 64 + tw + 56, y0 + h
+    f500 = ImageFont.truetype(str(fonts / 'PJS-500.ttf'), 32)
+    rol = [x.strip() for x in sub.split(' / ') if x.strip()] if sub else []
+    tw = max([f800.getlength(nombre)] + [f500.getlength(r) for r in rol])
+    h = 104 + 42 * len(rol)
+    x0, y1 = 96, 826
+    y0 = y1 - h
+    x1 = x0 + 64 + tw + 56
     a, b = ass_time(NOMBRE_DESDE), ass_time(NOMBRE_HASTA)
     L = ['[Script Info]', 'ScriptType: v4.00+', 'PlayResX: 1920', 'PlayResY: 1080', 'WrapStyle: 2', 'ScaledBorderAndShadow: yes', '',
          '[V4+ Styles]',
@@ -114,7 +118,7 @@ def hacer_ass(path, words, nombre, sub, fonts):
          'Style: Sub,Plus Jakarta Sans Medium,52,&H00FFFFFF,&H00FFFFFF,&H26E95454,&H26E95454,0,0,0,0,100,100,0,0,3,14,0,2,200,200,60,1',
          'Style: Caja,Plus Jakarta Sans ExtraBold,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1',
          'Style: Nombre,Plus Jakarta Sans ExtraBold,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,0,0,0,1',
-         'Style: Rol,Plus Jakarta Sans Medium,34,&H0060EBE4,&H0060EBE4,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,0,0,0,1',
+         'Style: Rol,Plus Jakarta Sans Medium,32,&H0060EBE4,&H0060EBE4,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,0,0,0,1',
          '', '[Events]', 'Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text']
     if nombre:
         rect = lambda xa, ya, xb, yb: f'm {xa} {ya} l {xb} {ya} l {xb} {yb} l {xa} {yb}'
@@ -128,13 +132,42 @@ def hacer_ass(path, words, nombre, sub, fonts):
             w = 4 + i * 3
             bars += ' ' + rect(xs, y1 + 14, xs + w, y1 + 24); xs += w + 6
         L.append(f'Dialogue: 1,{ass_time(NOMBRE_DESDE + 0.3)},{b},Caja,,0,0,0,,{{\\pos(0,0)\\c&HFFFFFF&\\fad(300,350)\\p1}}{bars.strip()}{{\\p0}}')
-        ty = y0 + (72 if sub else (h + 44) // 2)
+        ty = y0 + 74
         L.append(f'Dialogue: 2,{ass_time(NOMBRE_DESDE + 0.15)},{b},Nombre,,0,0,0,,{{\\move({x0 + 36},{ty},{x0 + 64},{ty},0,450)\\fad(300,350)}}{nombre}')
-        if sub:
-            L.append(f'Dialogue: 2,{ass_time(NOMBRE_DESDE + 0.3)},{b},Rol,,0,0,0,,{{\\move({x0 + 36},{ty + 46},{x0 + 64},{ty + 46},0,450)\\fad(300,350)}}{sub}')
+        for i, r in enumerate(rol):
+            yy = ty + 44 + 42 * i
+            L.append(f'Dialogue: 2,{ass_time(NOMBRE_DESDE + 0.3 + 0.1 * i)},{b},Rol,,0,0,0,,{{\\move({x0 + 36},{yy},{x0 + 64},{yy},0,450)\\fad(300,350)}}{r}')
     for s, e, t in cues(words):
         L.append(f'Dialogue: 0,{ass_time(s)},{ass_time(e)},Sub,,0,0,0,,{{\\fad(120,120)}}{dos_lineas(t)}')
     path.write_text('\n'.join(L) + '\n', encoding='utf-8')
+
+
+def FOLD(x):
+    import unicodedata
+    x = re.sub(r'[\u0300-\u036f]', '', unicodedata.normalize('NFD', x)).lower()
+    return re.sub(r'[^a-z0-9ñ]', '', x)
+
+
+def tramos(words, recortes, total):
+    """Convierte [["frase inicial", "frase final"], ...] en tramos (inicio, fin, i0, i1) del archivo original."""
+    if not recortes:
+        return [(0.0, total, 0, len(words) - 1)]
+    toks = [FOLD(w['w']) for w in words]
+    def buscar(frase, desde, final=False):
+        q = [FOLD(x) for x in frase.split() if FOLD(x)]
+        for i in range(desde, len(toks) - len(q) + 1):
+            if toks[i:i + len(q)] == q:
+                return i + len(q) - 1 if final else i
+        raise SystemExit(f'no encontré "{frase}" en la transcripción')
+    out, desde = [], 0
+    for ini, fin in recortes:
+        i0 = buscar(ini, desde); i1 = buscar(fin, i0, final=True); desde = i1 + 1
+        prev_e = words[i0 - 1]['e'] if i0 > 0 else 0.0
+        next_s = words[i1 + 1]['s'] if i1 + 1 < len(words) else total
+        s0 = max(prev_e + 0.03, words[i0]['s'] - 0.25, 0.0)
+        s1 = min(next_s - 0.03, words[i1]['e'] + 0.4, total)
+        out.append((s0, s1, i0, i1))
+    return out
 
 
 def leer_orden():
@@ -176,32 +209,36 @@ def main():
         if a.solo and gi + 1 not in a.solo: continue
         out = tmp / f'{gi + 1:02d}.mp4'
         primero, ultimo = gi == 0, gi == n - 1
-        # palabras (con desfase si el grupo une varios archivos)
-        words, off, ins = [], 0.0, []
-        for f in g['files']:
-            for seg in json.loads((CL / 'subs' / f'{f}.json').read_text(encoding='utf-8')):
-                words += [{'w': w['w'], 's': w['s'] + off, 'e': w['e'] + off} for w in seg['words']]
-            ins.append(CL / 'raw' / f'{f}.mp4'); off += dur(CL / 'raw' / f'{f}.mp4')
+        # un archivo por persona; de él se toman los tramos de edicion/recortes.json (o todo si no hay)
+        f = g['files'][0]
+        src = CL / 'raw' / f'{f}.mp4'
+        allw = [w for seg in json.loads((CL / 'subs' / f'{f}.json').read_text(encoding='utf-8')) for w in seg['words']]
+        tr = tramos(allw, RECORTES.get(f), dur(src))
+        words, off = [], 0.0
+        for s0, s1, i0, i1 in tr:
+            words += [{'w': w['w'], 's': w['s'] - s0 + off, 'e': w['e'] - s0 + off} for w in allw[i0:i1 + 1]]
+            off += s1 - s0
         N = int(off * FPS)
         D = N / FPS
         ass = tmp / f'{gi + 1:02d}.ass'
         antes = ass.read_text(encoding='utf-8') if ass.exists() else None
         hacer_ass(ass, words, g['nombre'], g['sub'], fonts)
         firma = tmp / f'{gi + 1:02d}.firma'
-        clave = '|'.join(g['files']) + f'|{primero}|{ultimo}'
+        clave = f + '|' + json.dumps([t[:2] for t in tr]) + f'|{primero}|{ultimo}'
         if out.exists() and antes == ass.read_text(encoding='utf-8') and firma.exists() and firma.read_text() == clave:
-            print(f'[{gi + 1}/{n}] {g["nombre"] or g["files"][0]}: sin cambios', flush=True)
+            print(f'[{gi + 1}/{n}] {g["nombre"] or f}: sin cambios ({D:.1f} s)', flush=True)
             partes.append(out); continue
         firma.write_text(clave)
-        # filtros
-        fc = []
-        for i in range(len(ins)):
-            fc.append(f'[{i}:v]scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color={AZUL},setsar=1,fps={FPS},format=yuv420p[v{i}]')
-            fc.append(f'[{i}:a]aresample=48000,aformat=channel_layouts=stereo[a{i}]')
-        if len(ins) > 1:
-            fc.append(''.join(f'[v{i}][a{i}]' for i in range(len(ins))) + f'concat=n={len(ins)}:v=1:a=1[vc][ac]')
-        else:
-            fc.append('[v0]null[vc]'); fc.append('[a0]anull[ac]')
+        # filtros: cortar los tramos, unirlos (audio con micro-fundidos para que no chasquee) y normalizar a 1920x1080
+        K = len(tr)
+        fc = [f'[0:v]split={K}' + ''.join(f'[vs{i}]' for i in range(K)), f'[0:a]asplit={K}' + ''.join(f'[as{i}]' for i in range(K))]
+        for i, (s0, s1, _, _) in enumerate(tr):
+            fc.append(f'[vs{i}]trim=start={s0:.3f}:end={s1:.3f},setpts=PTS-STARTPTS[v{i}]')
+            fc.append(f'[as{i}]atrim=start={s0:.3f}:end={s1:.3f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,'
+                      f'afade=t=in:d=0.04,afade=t=out:st={max(0, s1 - s0 - 0.08):.3f}:d=0.08[a{i}]')
+        fc.append(''.join(f'[v{i}][a{i}]' for i in range(K)) + f'concat=n={K}:v=1:a=1[vraw][ac]')
+        fc.append(f'[vraw]scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color={AZUL},setsar=1,fps={FPS},format=yuv420p[vc]')
+        ins = [src]
         assp = str(ass).replace(':', r'\:')
         fc.append(f"[vc]ass='{assp}':fontsdir='{fonts}'[vs]")
         fc.append(f'[ac]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,afade=t=in:d=0.15,afade=t=out:st={D - 0.35}:d=0.35,apad,atrim=0:{D}[ao]')

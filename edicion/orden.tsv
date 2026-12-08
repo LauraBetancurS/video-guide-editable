@@ -1,21 +1,24 @@
 # 👉 AQUÍ SE REEMPLAZA ESTE CONTENIDO
 # Orden de los clips del video completo. Columnas separadas por TAB:
-# archivo (en clips/raw, sin .mp4)	nombre que aparece en pantalla	segunda línea (opcional)
-# Nombre "-" = sin nombre en pantalla.
-# Un archivo que empieza con "+" se pega al clip anterior sin transición ni nombre (p. ej. la segunda parte de alguien).
-Andres Lopez	Andrés López
-Julio Gomez	Julio Gómez
-Lorena Villegas	Lorena Villegas
-Lina Rivas	Lina Rivas
-Kleider	Kleider
-Maria Paola Segura	María Paola Segura
-Diana Peña	Diana Peña
-Felipe Potes	Felipe Potes
-Felipe Guzman	Felipe Guzmán
-Angelica Burbano	Angélica Burbano
-Nelson Caicedo	Nelson Caicedo
-Carolina Mora	Carolina Mora
-Katherine Chavarriaga	Katherine Chavarriaga
-Flor Magnolia	Flor Magnolia
-Hermana Helena	-
-Esposo de Helena	-
+# archivo (en clips/raw, sin .mp4)	nombre en pantalla	cargo (las partes separadas por " / " van en líneas distintas)
+# Qué parte de cada video se usa: edicion/recortes.json
+Nelson Caicedo	Nelson Caicedo	Director de Escuela Ciencias Aplicadas e Industria Sostenible
+Maria Paola Segura	María Paola Segura	Profesora Tiempo Completo / Directora Ingeniería Industrial
+Angelica Burbano	Angélica Burbano	Jefe del Departamento de Industria Sostenible
+Ana Judith	Ana Judith	Directora Oficina de Mejoramiento Continuo y Acreditación
+Carolina Mora	Carolina Mora	Directora del Programa de Química Farmacéutica / Dpto. Ciencias Farmacéuticas, Biomédicas y Veterinarias
+Diana Peña	Diana Peña	Profesora Tiempo Completo Departamento Industria Sostenible / Directora Maestría y Doctorado en Ingeniería
+Andres Lopez	Andrés López	Profesor Departamento de Industria Sostenible
+Lorena Villegas	Lorena Villegas	Coordinadora de Posgrados FIDCA
+Felipe Potes	Felipe Potes	Coordinador de Pregrado Ingeniería Industrial
+Flor Magnolia	Flor Magnolia	Coordinadora de Calidad y Soporte de Software / Syri Desarrollo de Sistemas
+Aleyda Ramirez	Aleyda Ramírez	Profesora Cátedra
+Andres Calderon	Andrés Calderón	Profesor Cátedra
+Katherine Chavarriaga	Katherine Chavarriaga	Profesora Cátedra
+Diego Ossa	Diego Ossa	Egresado Ingeniería Industrial
+Felipe Guzman	Felipe Guzmán	Egresado Ingeniería Industrial
+Kleider	Kleider Alexander Tello	Egresado Ingeniería Industrial / Estudiante de la Maestría en Ingeniería
+Lina Rivas	Lina Marcela Rivas	Egresada Ingeniería Industrial / Coordinadora de Formulación y Ejecución de Proyectos
+Julio Gomez	Julio Alejandro Gómez	Egresado Ingeniería Industrial / Profesor Tiempo Completo Departamento de Industria Sostenible
+Hermana Helena	Teresa Cancelado	Hermana de Helena
+Esposo de Helena	Joandy Criollo	Esposo de Helena
