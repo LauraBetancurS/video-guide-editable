@@ -104,9 +104,9 @@ def dos_lineas(s, maxc=42):
 
 def hacer_ass(path, words, nombre, sub, fonts):
     f800 = ImageFont.truetype(str(fonts / 'PJS-800.ttf'), 60)
-    f500 = ImageFont.truetype(str(fonts / 'PJS-500.ttf'), 32)
+    f500 = ImageFont.truetype(str(fonts / 'PJS-500.ttf'), 36)
     rol = [x.strip() for x in sub.split(' / ') if x.strip()] if sub else []
-    tw = max([f800.getlength(nombre)] + [f500.getlength(r) for r in rol])
+    tw = 0.61 * max([f800.getlength(nombre)] + [f500.getlength(r) for r in rol])   # libass dibuja el texto al ~61% del ancho que mide PIL
     h = 104 + 42 * len(rol)
     x0, y1 = 96, 826
     y0 = y1 - h
@@ -118,7 +118,7 @@ def hacer_ass(path, words, nombre, sub, fonts):
          'Style: Sub,Plus Jakarta Sans Medium,52,&H00FFFFFF,&H00FFFFFF,&H26E95454,&H26E95454,0,0,0,0,100,100,0,0,3,14,0,2,200,200,60,1',
          'Style: Caja,Plus Jakarta Sans ExtraBold,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1',
          'Style: Nombre,Plus Jakarta Sans ExtraBold,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,0,0,0,1',
-         'Style: Rol,Plus Jakarta Sans Medium,32,&H0060EBE4,&H0060EBE4,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,0,0,0,1',
+         'Style: Rol,Plus Jakarta Sans Medium,36,&H0060EBE4,&H0060EBE4,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,0,0,0,1',
          '', '[Events]', 'Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text']
     if nombre:
         rect = lambda xa, ya, xb, yb: f'm {xa} {ya} l {xb} {ya} l {xb} {yb} l {xa} {yb}'
