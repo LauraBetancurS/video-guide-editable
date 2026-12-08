@@ -102,7 +102,7 @@ def dos_lineas(s, maxc=42):
     return ' '.join(ws[:bi]) + r'\N' + ' '.join(ws[bi:])
 
 
-def hacer_ass(path, words, nombre, sub, fonts):
+def hacer_ass(path, words, nombre, sub, fonts, invertido=False):
     f800 = ImageFont.truetype(str(fonts / 'PJS-800.ttf'), 60)
     f500 = ImageFont.truetype(str(fonts / 'PJS-500.ttf'), 36)
     rol = [x.strip() for x in sub.split(' / ') if x.strip()] if sub else []
@@ -112,6 +112,7 @@ def hacer_ass(path, words, nombre, sub, fonts):
     y0 = y1 - h
     x1 = x0 + 64 + tw + 56
     a, b = ass_time(NOMBRE_DESDE), ass_time(NOMBRE_HASTA)
+    caja, tinta, tinta_rol = ('&HFFFFFF&', '\\c&HE95454&', '\\c&HE95454&') if invertido else ('&HE95454&', '', '')
     L = ['[Script Info]', 'ScriptType: v4.00+', 'PlayResX: 1920', 'PlayResY: 1080', 'WrapStyle: 2', 'ScaledBorderAndShadow: yes', '',
          '[V4+ Styles]',
          'Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding',
@@ -123,7 +124,7 @@ def hacer_ass(path, words, nombre, sub, fonts):
     if nombre:
         rect = lambda xa, ya, xb, yb: f'm {xa} {ya} l {xb} {ya} l {xb} {yb} l {xa} {yb}'
         # barra azul que se despliega de izquierda a derecha
-        L.append(f'Dialogue: 0,{a},{b},Caja,,0,0,0,,{{\\pos(0,0)\\c&HE95454&\\fad(0,350)\\clip({x0},{y0},{x0 + 1},{y1})\\t(0,500,0.6,\\clip({x0},{y0},{x1},{y1}))\\p1}}{rect(x0, y0, x1, y1)}{{\\p0}}')
+        L.append(f'Dialogue: 0,{a},{b},Caja,,0,0,0,,{{\\pos(0,0)\\c{caja}\\fad(0,350)\\clip({x0},{y0},{x0 + 1},{y1})\\t(0,500,0.6,\\clip({x0},{y0},{x1},{y1}))\\p1}}{rect(x0, y0, x1, y1)}{{\\p0}}')
         # acento amarillo a la izquierda
         L.append(f'Dialogue: 1,{a},{b},Caja,,0,0,0,,{{\\pos(0,0)\\c&H60EBE4&\\fad(150,350)\\p1}}{rect(x0, y0, x0 + 14, y1)}{{\\p0}}')
         # cenefa pequeña debajo (barras que engrosan)
@@ -133,10 +134,10 @@ def hacer_ass(path, words, nombre, sub, fonts):
             bars += ' ' + rect(xs, y1 + 14, xs + w, y1 + 24); xs += w + 6
         L.append(f'Dialogue: 1,{ass_time(NOMBRE_DESDE + 0.3)},{b},Caja,,0,0,0,,{{\\pos(0,0)\\c&HFFFFFF&\\fad(300,350)\\p1}}{bars.strip()}{{\\p0}}')
         ty = y0 + 74
-        L.append(f'Dialogue: 2,{ass_time(NOMBRE_DESDE + 0.15)},{b},Nombre,,0,0,0,,{{\\move({x0 + 36},{ty},{x0 + 64},{ty},0,450)\\fad(300,350)}}{nombre}')
+        L.append(f'Dialogue: 2,{ass_time(NOMBRE_DESDE + 0.15)},{b},Nombre,,0,0,0,,{{\\move({x0 + 36},{ty},{x0 + 64},{ty},0,450)\\fad(300,350){tinta}}}{nombre}')
         for i, r in enumerate(rol):
             yy = ty + 44 + 42 * i
-            L.append(f'Dialogue: 2,{ass_time(NOMBRE_DESDE + 0.3 + 0.1 * i)},{b},Rol,,0,0,0,,{{\\move({x0 + 36},{yy},{x0 + 64},{yy},0,450)\\fad(300,350)}}{r}')
+            L.append(f'Dialogue: 2,{ass_time(NOMBRE_DESDE + 0.3 + 0.1 * i)},{b},Rol,,0,0,0,,{{\\move({x0 + 36},{yy},{x0 + 64},{yy},0,450)\\fad(300,350){tinta_rol}}}{r}')
     for s, e, t in cues(words):
         L.append(f'Dialogue: 0,{ass_time(s)},{ass_time(e)},Sub,,0,0,0,,{{\\fad(120,120)}}{dos_lineas(t)}')
     path.write_text('\n'.join(L) + '\n', encoding='utf-8')
@@ -161,12 +162,17 @@ def tramos(words, recortes, total):
         raise SystemExit(f'no encontré "{frase}" en la transcripción')
     out, desde = [], 0
     for ini, fin in recortes:
-        i0 = buscar(ini, desde); i1 = buscar(fin, i0, final=True); desde = i1 + 1
+        i0 = buscar(ini, desde)
+        nq = lambda s: len([x for x in s.split() if FOLD(x)])
+        i1 = buscar(fin, max(i0, i0 + nq(ini) - nq(fin)), final=True); desde = i1 + 1
         prev_e = words[i0 - 1]['e'] if i0 > 0 else 0.0
         next_s = words[i1 + 1]['s'] if i1 + 1 < len(words) else total
         s0 = max(prev_e + 0.03, words[i0]['s'] - 0.25, 0.0)
         s1 = min(next_s - 0.03, words[i1]['e'] + 0.4, total)
         out.append((s0, s1, i0, i1))
+    s0, _, i0, i1 = out[-1]
+    next_s = words[i1 + 1]['s'] if i1 + 1 < len(words) else total
+    out[-1] = (s0, min(next_s - 0.03, words[i1]['e'] + 0.85, total), i0, i1)
     return out
 
 
@@ -222,7 +228,8 @@ def main():
         D = N / FPS
         ass = tmp / f'{gi + 1:02d}.ass'
         antes = ass.read_text(encoding='utf-8') if ass.exists() else None
-        hacer_ass(ass, words, g['nombre'], g['sub'], fonts)
+        wh = subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0', str(src)]).decode().split(',')
+        hacer_ass(ass, words, g['nombre'], g['sub'], fonts, invertido=int(wh[1]) > int(wh[0]))
         firma = tmp / f'{gi + 1:02d}.firma'
         clave = f + '|' + json.dumps([t[:2] for t in tr]) + f'|{primero}|{ultimo}'
         if out.exists() and antes == ass.read_text(encoding='utf-8') and firma.exists() and firma.read_text() == clave:
