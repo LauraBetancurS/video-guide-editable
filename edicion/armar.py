@@ -36,7 +36,7 @@ NOMBRE_DESDE, NOMBRE_HASTA = 0.7, 5.4   # cuándo se ve el nombre (s desde el in
 # Palabras que el transcriptor suele escribir mal
 CORRECCIONES = {
     r'\bElena\b': 'Helena', r'\bIcessi\b': 'Icesi', r'\bIcesy\b': 'Icesi', r'\bICESI\b': 'Icesi',
-    r'Universidad de Icesi': 'Universidad Icesi', r'\bJohandy\b': 'Joandy', r'\bProf\. Helena': 'Profe Helena',
+    r'Universidad de Icesi': 'Universidad Icesi', r'\bJohandy\b': 'Joandy', r'\bJohn Candy\b': 'Joandy', 'un hombre inolvidable': 'un nombre inolvidable', r'\bProf\. Helena': 'Profe Helena',
     # errores puntuales de la transcripción
     'a la ausencia': 'a la docencia', 'Rezas por inspirarme': 'Gracias por inspirarme',
     'va a estar muy agradecido': 'voy a estar muy agradecido', 'muchas religiones': 'muchas bendiciones',
